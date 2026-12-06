@@ -569,6 +569,75 @@ $$
 \begin{gathered}\min f=\frac32,\quad\max f=\frac52;\\\text{inflection abscissae}\\-\sqrt3,0,\sqrt3\end{gathered}
 $$
 
+### Exercise 9
+
+Study $$f(x)=\frac{x^3+x^2-2x-3}{x^2-3}.$$
+
+The domain excludes both roots of the denominator, ±√3. The function is neither even nor odd. The vertical intercept is (0,1). To locate a horizontal intercept, evaluate the numerator at 1 and 2. Its values are −3 and 5, so the intermediate value theorem gives a zero between them. The denominator is nonzero at this zero because the numerator at √3 equals √3.
+
+At each excluded point the left-hand limit is −∞ and the right-hand limit is +∞. Both vertical lines are asymptotes. At negative and positive infinity the function tends respectively to −∞ and +∞. The slope of its oblique asymptote is the limit of the ratio of the function to its argument, which equals 1. Its intercept is
+$$
+\lim_{x\to\pm\infty}(f(x)-x)=\lim_{x\to\pm\infty}\frac{x^2+x-3}{x^2-3}=1.
+$$
+Thus the oblique asymptote is $$y=x+1.$$ Differentiating gives
+$$
+f'(x)=\frac{x^4-7x^2+6}{(x^2-3)^2}=\frac{(x^2-1)(x^2-6)}{(x^2-3)^2}.
+$$
+The function increases on each of $$(-\infty,-\sqrt6),\quad(-1,1),\quad(\sqrt6,\infty)$$ and decreases on each of $$(-\sqrt6,-\sqrt3),\quad(-\sqrt3,-1),\quad(1,\sqrt3),\quad(\sqrt3,\sqrt6).$$
+The maxima are at (1,3/2) and at −√6, where the value is negative. The minima are at (−1,1/2) and at √6, where the value is positive. The source leaves the second-derivative study optional.
+
+<a href="/images/exercise-book/Ex4.png"><img src="/images/exercise-book/Ex4.png" alt="Cubic rational function and its oblique and vertical asymptotes" style="max-width:100%;height:auto;background:white"></a>
+
+### Exercise 10
+
+Study $$f(x)=\sqrt{x^3-2x+1}.$$
+
+Write $$a=(-1-\sqrt5)/2,\qquad b=(-1+\sqrt5)/2.$$ Factoring the radicand as $$(x-1)(x^2+x-1)$$ shows that the domain is $$[a,b]\cup[1,\infty).$$ The function is neither even nor odd. It meets the vertical axis at (0,1) and the horizontal axis at the three roots. Approaching a from the right, b from the left or 1 from the right gives limit zero. Hence there are no vertical asymptotes. Both the function and its ratio to x tend to +∞ as x tends to +∞, ruling out horizontal and oblique asymptotes.
+
+Inside the domain,
+$$
+f'(x)=\frac{3x^2-2}{2\sqrt{x^3-2x+1}}.
+$$
+Of the two zeros of the numerator, only −√6/3 lies in the domain. The function increases from a to −√6/3, decreases from there to b and increases again from 1 to infinity. Thus −√6/3 gives a local maximum. All three roots give absolute minima of value zero. The second-derivative study is optional.
+
+<a href="/images/exercise-book/Ex5.png"><img src="/images/exercise-book/Ex5.png" alt="Square root of the cubic on its two domain intervals" style="max-width:100%;height:auto;background:white"></a>
+
+### Exercise 11
+
+Study $$f(x)=\left|\frac{x^2+x-2}{x^2-2}\right|.$$
+
+The domain excludes ±√2. The function is neither even nor odd. Its intercepts are (0,1), (−2,0) and (1,0). At either excluded point both one-sided limits are +∞. At both infinities the limit is 1. The asymptotes are therefore the vertical lines through ±√2 and the horizontal line of height 1.
+
+Let R denote the quotient inside the absolute value. Away from its zeros, differentiating gives
+$$
+f'(x)=\frac{|R(x)|}{R(x)}\frac{(2x+1)(x^2-2)-2x(x^2+x-2)}{(x^2-2)^2}
+=|R(x)|\frac{-x^2-2}{(x^2+x-2)(x^2-2)}.
+$$
+The function decreases on each of $$(-\infty,-2),\quad(-\sqrt2,1),\quad(\sqrt2,\infty)$$ and increases on each of $$(-2,-\sqrt2),\quad(1,\sqrt2).$$
+Both zeros are absolute minima. Each is a corner because the inner quotient crosses zero with nonzero derivative. The second-derivative calculation is optional.
+
+<a href="/images/exercise-book/Ex8.png"><img src="/images/exercise-book/Ex8.png" alt="Absolute value of the rational function, showing both corner minima" style="max-width:100%;height:auto;background:white"></a>
+
+### Exercise 12
+
+Study $$f(x)=|1-\log^3 x|.$$
+
+The domain is the positive half-line, so there is no even or odd symmetry. First study $$g(x)=1-\log^3 x.$$ Its only intercept is (e,0). It tends to +∞ on approaching zero from the right, making the vertical axis an asymptote. It tends to −∞ at positive infinity and has no horizontal asymptote. Its first derivative is
+$$
+g'(x)=-\frac{3\log^2 x}{x}.
+$$
+It is decreasing throughout the domain. Its only stationary point is (1,1). Differentiating again yields
+$$
+g''(x)=\frac{-3(2\log x-\log^2 x)}{x^2}=\frac{3\log x}{x^2}(\log x-2).
+$$
+The curve is convex on (0,1) and beyond e², and concave between 1 and e². Its inflection points are (1,1), with a horizontal tangent, and (e²,−7). This gives the first graph.
+
+<a href="/images/exercise-book/Ex3a.png"><img src="/images/exercise-book/Ex3a.png" alt="Graph before taking the absolute value" style="max-width:100%;height:auto;background:white"></a>
+
+Reflect the portion below the horizontal axis, corresponding to x greater than e, across that axis. The corner at (e,0) is the absolute minimum and the reflected inflection point is (e²,7).
+
+<a href="/images/exercise-book/Ex3b.png"><img src="/images/exercise-book/Ex3b.png" alt="Final graph after reflecting the negative branch" style="max-width:100%;height:auto;background:white"></a>
+
 </div>
 <div class="content-box">
 
