@@ -1274,6 +1274,62 @@ $$
 $$
 
 
+### Exercise 11
+
+Find the limit of $$a_0=4,\quad a_{n+1}=\sqrt{(1+a_n)/2}.$$
+
+**Solution.** The radical is defined at every step. Indeed, \(1+a_0\ge0\), and if \(1+a_n\ge0\), then \(a_{n+1}\ge0\), giving the induction step. Since all terms are nonnegative, squaring the inequality for a decreasing step gives
+$$
+\sqrt{(1+a_n)/2}\le a_n
+\iff 1+a_n-2a_n^2\le0
+\iff a_n\le-1/2\ \text{or}\ a_n\ge1.
+$$
+The second interval is invariant. The initial value is 4, and \(a_n\ge1\) implies \(a_{n+1}=\sqrt{(1+a_n)/2}\ge1\). Thus the sequence decreases and stays between 1 and 4. Its limit satisfies
+$$
+\ell=\sqrt{(1+\ell)/2},\qquad 2\ell^2-\ell-1=0.
+$$
+Of the two roots, only **\(\ell=1\)** belongs to that interval.
+
+### Exercise 12
+
+Find the limit of $$a_0=\alpha\in\mathbb R,\qquad a_{n+1}=2a_n+1.$$
+
+**Solution.** Increasing steps satisfy \(2a_n+1>a_n\iff a_n>-1\). If \(\alpha>-1\), the initial value has this property, and \(a_n>-1\) implies \(2a_n+1>-1\). Induction therefore gives a strictly increasing sequence. Any finite limit would satisfy \(\ell=2\ell+1\), hence \(\ell=-1\). This is impossible because \(a_n\ge\alpha>-1\). The limit is **\(+\infty\)**.
+
+If \(\alpha<-1\), then \(a_0<-1\), and \(a_n<-1\) implies \(2a_n+1<-1\). By induction all terms stay below −1. Now \(2a_n+1<a_n\), so the sequence strictly decreases. Again the only candidate for a finite limit is −1, whereas every term is at most \(\alpha<-1\). The limit is **\(-\infty\)**.
+
+If \(\alpha=-1\), the sequence is constant and its limit is **−1**.
+
+### Exercise 13
+
+Find the limit of $$a_0=\tfrac34,\qquad a_{n+1}=\frac{2a_n^2+1}{4a_n}.$$
+
+**Solution.** Every term is positive by induction. Subtracting consecutive terms gives
+$$
+a_{n+1}-a_n=\frac{1-2a_n^2}{4a_n}.
+$$
+The numerator is nonpositive when \(a_n\le-\sqrt2/2\) or \(a_n\ge\sqrt2/2\). Positivity excludes the first interval. The initial value belongs to the second, and the induction step follows from
+$$
+a_{n+1}-\frac{\sqrt2}{2}
+=\frac{2a_n^2+1-2\sqrt2\,a_n}{4a_n}
+=\frac{(\sqrt2\,a_n-1)^2}{4a_n}\ge0.
+$$
+The decreasing sequence thus has a limit in \([\sqrt2/2,3/4]\). Passing to the limit gives \(4\ell^2=2\ell^2+1\), with roots \(\pm\sqrt2/2\). The interval selects **\(\ell=\sqrt2/2\)**.
+
+### Exercise 14
+
+Find the limit of $$a_0=\alpha>0,\qquad a_{n+1}=1/\sqrt{a_n}.$$
+
+**Solution.** For \(\alpha=2\), the first terms are approximately 2, 0.7071, 1.1892, 0.9170, 1.0443 and 0.9786. The even and odd terms approach 1 from opposite sides. Applying the recurrence twice gives \(a_{k+2}=a_k^{1/4}\).
+
+**Even indices when \(\alpha>1\).** For a positive term, \(a_{2n}\ge a_{2n}^{1/4}\iff a_{2n}(a_{2n}^3-1)\ge0\iff a_{2n}\ge1\). This lower bound holds initially and is preserved by the fourth root. Thus the even subsequence decreases and has a limit in \([1,\alpha]\). Its limit satisfies \(\ell=\ell^{1/4}\), or \(\ell(\ell^3-1)=0\). The lower bound excludes zero, so the even terms tend to 1.
+
+**Odd indices when \(\alpha>1\).** The initial odd term is \(1/\sqrt\alpha<1\). For a positive term \(x\), \(x^{1/4}\ge x\iff x(1-x^3)\ge0\iff x\le1\). The fourth root preserves the upper bound 1, so induction shows that the odd subsequence increases and remains in \([1/\sqrt\alpha,1]\). Its limit satisfies the same equation. The positive lower bound excludes zero, giving limit 1.
+
+**Recall.** If the even and odd subsequences converge to the same limit, the entire sequence converges to that limit. This gives convergence to 1 for \(\alpha>1\). For \(\alpha=1\), every term equals 1.
+
+**When \(0<\alpha<1\).** For \(\alpha=0.75\), the first terms are approximately 0.75, 1.15, 0.93, 1.0366, 0.98 and 1.009. The even terms now increase in \([\alpha,1]\), while the odd terms decrease in \([1,1/\sqrt\alpha]\). Applying the same fourth-root equation to each limit again excludes zero. Both subsequences tend to 1, so **\(\lim_{n\to\infty}a_n=1\)** for every positive initial value.
+
 </div>
 
 
