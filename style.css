@@ -350,3 +350,31 @@ header nav a:hover,
     min-width: max-content;
   }
 }
+
+@media (max-width: 900px) {
+  .content-box mjx-container[jax="SVG"] {
+    display: inline-block;
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    padding: .15em 0;
+    vertical-align: middle;
+  }
+
+  .content-box mjx-container[jax="SVG"]::-webkit-scrollbar {
+    display: none;
+  }
+
+  .content-box mjx-container[jax="SVG"] > svg {
+    display: block;
+    margin-inline: auto;
+    max-width: none;
+  }
+
+  .content-box mjx-container[jax="SVG"][display="true"] {
+    display: block;
+    margin: .65em 0;
+  }
+}

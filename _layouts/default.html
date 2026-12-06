@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   {% endif %}
 
-  <link rel="stylesheet" href="{{ '/style.css?v=20261206-mobile-math' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/style.css?v=20261206-mobile-equations' | relative_url }}">
   <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png">
 
   <!-- Google Analytics -->
@@ -138,9 +138,12 @@
     };
   </script>
 
-  <script
-    defer
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  <script>
+    const mathRenderer = window.matchMedia('(max-width: 900px)').matches
+      ? 'tex-svg' : 'tex-mml-chtml';
+    const mathScript = document.createElement('script');
+    mathScript.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/' + mathRenderer + '.js';
+    document.head.appendChild(mathScript);
   </script>
 
 </body>
