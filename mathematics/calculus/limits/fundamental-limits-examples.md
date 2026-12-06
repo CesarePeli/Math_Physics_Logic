@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-10-10
+last_modified_at: 2026-12-06
 date: 2026-10-10
 original_date: 2025-04-15
 title: "Notable Limits in Calculus — 14 Solved Examples"
@@ -952,6 +952,447 @@ $$
 $$
 
 </div>
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-15">Exercise 15</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2317. -->
+
+<div class="exercise-equation">\[\lim_{x\to 1}\frac{\cos (\frac{\pi}{2}x)}{x-1}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Set \(y=x-1\), so \(x=y+1\): </p>
+<div class="exercise-equation">\[\lim_{y \to 0}\frac{\cos(\frac{\pi}{2}y+\frac{\pi}{2})}{y}=\lim_{y \to 0}-\frac{\sin (\frac{\pi}{2}y)}{y}=\lim_{y \to 0} -\biggl(\frac{\sin(\frac{\pi}{2} y)}{\frac{\pi}{2}y}\biggl)\cdot \frac{\pi}{2}=-\frac{\pi}{2}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-16">Exercise 16</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2337. -->
+
+<div class="exercise-equation">\[\lim_{x\to 2}\frac{1-\cos (\pi x)}{\log (x^{2}+x-5)}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Set \(x-2=y\), so \(x=y+2:\) </p>
+<div class="exercise-equation">\[\lim_{y \to 0}\frac{1-\cos(\pi y)}{\log(y^{2}+5y+1)}=\lim_{y \to 0}\frac{1-\cos(\pi y)}{\log(y^{2}+5y+1)} \cdot \frac{\pi^{2} y^{2}}{\pi^{2} y^{2}}\cdot \frac{y^{2}+5y}{y^{2}+5y}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0 }\frac{1-\cos(\pi y)}{\pi^{2} y^{2}}\cdot \frac{y^{2}+5y}{\log(y^{2}+5y+1)}\cdot \frac{\pi ^{2}y^{2}}{y(y+5)}=\frac{1}{2}\cdot 1 \cdot 0=0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-17">Exercise 17</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2348. -->
+
+<div class="exercise-equation">\[\lim_{x\to 1^{+}}\frac{\sqrt{x}-1-\sqrt{x-1}}{\sqrt{x^{2}-1}}\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 1^{+}}\frac{\sqrt{x}-1-\sqrt{x-1}}{\sqrt{x^{2}-1}}=\lim_{x\to 1^{+}}\frac{\sqrt{x}-1-\sqrt{x-1}}{\sqrt{x-1}\cdot \sqrt{x+1}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1^{+}}\frac{\sqrt{x-1}\biggl( \frac{\sqrt{x}-1}{\sqrt{x-1}}-1 \biggl)}{\sqrt{x-1}\sqrt{x+1}}=-\frac{1}{\sqrt{2}}=-\frac{\sqrt{2}}{2}.\]</div>
+<p> To justify this step, compute </p>
+<div class="exercise-equation">\[\lim_{x \to 1^{+}}\frac{\sqrt{x}-1}{\sqrt{x-1}}.\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1^{+}}\frac{\sqrt{x}-1}{\sqrt{x-1}}\cdot \frac{\sqrt{x}+1}{\sqrt{x}+1}=\lim_{x \to 1^{+}}\frac{x-1}{(\sqrt{x-1})(\sqrt{x}+1)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1^{+}}\frac{(\sqrt{x-1})^{2}}{(\sqrt{x-1})(\sqrt{x}+1)}=\lim_{x \to 1^{+}}\frac{\sqrt{x-1}}{\sqrt{x}+1}=0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-18">Exercise 18</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2362. -->
+
+<div class="exercise-equation">\[\lim_{x\to +\infty}\biggl(\frac{x^{3}+x^{2}}{x^{3}+3}\biggl)^{x^{2}}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to +\infty}\biggl(\frac{x^{3}+x^{2}}{x^{3}+3}\biggl)^{x^{2}}=\lim_{x\to +\infty}\biggl(1+\frac{x^{2}-3}{x^{3}+3}\biggl)^{x^{2}}= \lim_{x \to +\infty}\biggl(1+\frac{x^{2}-3}{x^{3}+3}\biggl)^{\frac{x^{3}+3}{x^{2}-3}\cdot \frac{(x^{2}-3)}{x^{3}+3}\cdot x^{2}}.\]</div>
+<p> Since </p>
+<div class="exercise-equation">\[\lim_{x \to +\infty}\biggl(1+\frac{x^{2}-3}{x^{3}+3}\biggl)^{\frac{x^{3}+3}{x^{2}-3}}= e,\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to +\infty}\frac{(x^{2}-3)}{x^{3}+3} \cdot x^{2} = +\infty.\]</div>
+<p> we obtain </p>
+<div class="exercise-equation">\[\lim_{x\to +\infty}\biggl(\frac{x^{3}+x^{2}}{x^{3}+3}\biggl)^{x^{2}}=+\infty\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-19">Exercise 19</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2376. -->
+
+<div class="exercise-equation">\[\lim_{x\to + \infty}x\log\biggl(\frac{x^{2}+1}{x^{2}+7}\biggl).\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to +\infty}x\log\biggl(\frac{x^{2}+1}{x^{2}+7}\biggl)=\lim_{ x \to +\infty }\log \biggl(1+\frac{(-6)}{x^{2}+7}\biggl)^{x}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to +\infty}\log \biggl(1+\frac{(-6)}{x^{2}+7}\biggl)^{\frac{x^{2}+7}{(-6)}\cdot \frac{(-6)}{x^{2}+7}\cdot x}=0\]</div>
+<p> Since </p>
+<div class="exercise-equation">\[\lim_{x \to +\infty}\log \biggl(1+\frac{(-6)}{x^{2}+7}\biggl)^{\frac{x^{2}+7}{(-6)}} \rightarrow e,\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to +\infty} \frac{-6x}{x^{2}+7} \rightarrow 0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-20">Exercise 20</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2401. -->
+
+<div class="exercise-equation">\[\lim_{x\to -\infty} (\sqrt{4x^{2}-5x-2}+2x).\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to -\infty} \frac{(\sqrt{4x^{2}-5x-2}+2x)((\sqrt{4x^{2}-5x-2}-2x))}{(\sqrt{4x^{2}-5x-2}-2x)}=\lim_{x\to -\infty}\frac{4x^{2}-5x-2-4x^{2}}{-x\sqrt{4-\frac{5}{x}-\frac{2}{x^{2}}}-2x}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to -\infty}\frac{-x\biggl(5+\frac{2}{x}\biggl)}{-x\biggl(\sqrt{4-\frac{5}{x}-\frac{2}{x^{2}}}+2 \biggl)}=\frac{5}{4}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-21">Exercise 21</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2411. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sin x  \cdot \log(1+x)}{\sqrt{1+x}-\sqrt{1-x}}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sin x  \cdot \log(1+x)}{\sqrt{1+x}-\sqrt{1-x}}=\lim_{x\to 0}\frac{\sin x  \cdot \log(1+x)(\sqrt{1+x}+\sqrt{1-x})}{(\sqrt{1+x}-\sqrt{1-x}) \cdot (\sqrt{1+x}+\sqrt{1-x})}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sin x  \cdot \log(1+x)(\sqrt{1+x}+\sqrt{1-x})}{1+x-1+x}=\lim_{x \to 0}\frac{\sin x  \cdot \log(1+x)(\sqrt{1+x}+\sqrt{1-x})}{2x}=\]</div>
+
+<div class="exercise-equation">\[\lim_{ x \to 0} \frac{\sin x}{2} \cdot \frac{\log(1+x)}{x}\cdot (\sqrt{1+x}+\sqrt{1-x})=0 \cdot 1 \cdot 2=0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-22">Exercise 22</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2434. -->
+<p>Let \(\alpha &gt;0\): </p>
+<div class="exercise-equation">\[\lim_{x\to \alpha}\frac{x \sin \alpha -\alpha \sin x}{x-\alpha}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Set \(y = x-\alpha\), so \(x=y+\alpha\): </p>
+<div class="exercise-equation">\[\lim_{y \to 0}=\frac{(y+\alpha) \sin \alpha -\alpha \sin(y+\alpha)}{y}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0}\frac{y \sin \alpha +\alpha \sin \alpha-\alpha(\sin y \cos \alpha+\cos y \sin \alpha)}{y}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0}\biggl[ \sin \alpha +\alpha \sin \alpha \cdot \frac{(1-\cos y)}{y^{2}} \cdot y-\alpha \cos \alpha \frac{\sin y }{y}  \biggl]=\sin \alpha -\alpha \cos \alpha.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-23">Exercise 23</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2463. -->
+
+<div class="exercise-equation">\[\lim_{x\to 1^{+}}\frac{(x^{3}-6x^{2}+11x-6)(1+\log x)}{(x-1)(\sqrt{x}-\sqrt{x-1})}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\begin{aligned}
+		\lim_{x \to 1^{+}}\frac{(x-1)(x-2)(x-3)(1+\log x)}{(x-1)(\sqrt{x}-\sqrt{x-1})}&amp;=&amp; \lim_{x \to 1^{+}}\frac{(x-2)(x-3)(1+\log x)(\sqrt{x}+\sqrt{x-1})}{(\sqrt{x}-\sqrt{x-1}) \cdot (\sqrt{x}+\sqrt{x-1})}\\
+		&amp;=&amp;\lim_{x \to 1^{+}} \frac{(x-2)(x-3)(1+\log x)(\sqrt{x}+\sqrt{x-1})}{x-x+1}\\
+		&amp;=&amp; \lim_{x \to 1^{+}} (x-2)(x-3)(1+\log x)(\sqrt{x}+\sqrt{x-1})=2.
+	\end{aligned}\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-24">Exercise 24</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2477. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}\frac{\log(\log (x+1))}{\log x}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Set \(\log (x+1)=y\), so \(x=e^{y}-1:\) </p>
+<div class="exercise-equation">\[\lim_{y \to 0^{+}} \frac{\log y}{\log(e^{y}-1)}=\lim_{y \to 0^{+}} \frac{\log y}{\log \biggl(\frac{e^{y}-1}{y}\cdot y \biggl)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0^{+}}\frac{\log(y)}{\log y+\log\biggl( \frac{e^{y}-1}{y} \biggl)}=\lim_{y \to 0^{+}}\frac{\log y}{\log y \biggl( 1+ \biggl(\frac{\log(\frac{e^{y}-1}{y})}{\log y} \biggl)\biggl)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0^{+}}\frac{1}{1+\frac{\log\biggl( \frac{e^{y}-1}{y} \biggl)}{\log y}}=1.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-25">Exercise 25</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2489. -->
+
+<div class="exercise-equation">\[\lim_{x\to 1^{+}}\frac{\sin (\sqrt{x^{2}-1})}{\log (x+3\sqrt{x^{2}-1})}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 1^{+}}\frac{\sin (\sqrt{x^{2}-1})}{\log (x+3x\sqrt{1-\frac{1}{x^{2}}})}=\lim_{x\to 1^{+}}\frac{\sin (\sqrt{x^{2}-1})}{\log [x(1+3\sqrt{1-\frac{1}{x^{2}}})]}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x\to 1^{+}}\frac{\sin (\sqrt{x^{2}-1})}{\log (x)+ \log (1+3\sqrt{1-\frac{1}{x^{2}}})}.\]</div>
+<p> Set \(y=x-1\), so \(x=y+1\): </p>
+<div class="exercise-equation">\[\lim_{y \to 0^{+}}\frac{\sin \sqrt{y^{2}+2y}}{\log (y+1)+\log(1+3 \sqrt{\frac{y^{2}+2y}{y^{2}+2y+1}})}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0^{+}}\frac{\frac{\sin \sqrt{y^{2}+2y}}{\sqrt{y^{2}+2y}}}{\frac{\log(1+y)}{\sqrt{y^{2}+2y}}+\frac{\log(1+3 \sqrt{\frac{y^{2}+2y}{y^{2}+2y+1}})}{\sqrt{y^{2}+2y}}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0^{+}} \frac{\frac{\sin \sqrt{y^{2}+2y}}{\sqrt{y^{2}+2y}}}{\frac{\log (1+y)}{y \sqrt{1+\frac{2}{y}}}+\frac{\log(1+\frac{3 \sqrt{y^{2}+2y}}{y+1})}{\frac{3 \sqrt{y^{2}+2y}}{y+1} \cdot \frac{y+1}{3}} }=\frac{1}{0+\frac{1}{\frac{1}{3}}}=\frac{1}{3}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-26">Exercise 26</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2503. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sqrt{x^{3}+x^{2}+4}-2}{1-\cos (3x)}\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sqrt{x^{3}+x^{2}+4}-2}{1-\cos (3x)}\cdot \frac{\sqrt{x^{3}+x^{2}+4}+2}{\sqrt{x^{3}+x^{2}+4}+2}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{x^{3}+x^{2}+4-4}{(1-\cos(3x))(\sqrt{x^{3}+x^{2}+4}+2)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0} \frac{x^{2}(1+x)}{(1-\cos(3x))(\sqrt{x^{3}+x^{2}+4}+2)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{\frac{x^{2}(1+x)}{9x^{2}}}{\frac{1-\cos 3x}{9x^{2}} \cdot (\sqrt{x^{3}+x^{2}+4}+2) }=\frac{\frac{1}{9}}{\frac{1}{2}\cdot 4}=\frac{1}{18}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-27">Exercise 27</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2515. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\cos x \cdot \sin(x^{2}+x^{3})}{\sqrt{1-x^{2}}-1}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\cos x \cdot \sin(x^{2}+x^{3})}{\sqrt{1-x^{2}}-1} \cdot \frac{\sqrt{1-x^{2}}+1}{\sqrt{1-x^{2}}+1}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{[\cos x \cdot \sin(x^{2}+x^{3})]\cdot (\sqrt{1-x^{2}}+1) }{1-x^{2}-1}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{\cos x \sin(x^{2}+x^{3})+\cos x \cdot \sin(x^{2}+x^{3})\cdot (\sqrt{1-x^{2}})}{-x^{2}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{\cos x \frac{\sin(x^{2}+x^{3})}{x^{2}+x^{3}}+\cos x \frac{\sin(x^{2}+x^{3})}{x^{2}+x^{3}}\cdot (\sqrt{1-x^{2})}}{-\frac{x^{2}}{x^{2}(1+x)}}=\frac{1+1}{-1}=-2.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-28">Exercise 28</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2527. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}\frac{\sin x -\log (\cos x)}{x^{2}}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}\frac{\sin x -\log (\cos x)}{x^{2}}=\lim_{x\to 0^{+}}\frac{\sin x -\log (\sqrt{1-\sin ^{2} x})}{x^{2}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}\frac{\sin x -\frac{1}{2}\log \left(1-\sin ^{2} x)\right)}{x^{2}}= \lim_{x \to 0^{+}}\frac{\frac{\sin x}{-\sin^{2} x}-\frac{1}{2}\cdot \frac{\log\left( 1+(-\sin^{2} x)\right)}{- \sin^{2} x}}{-\frac{x^{2}}{\sin^{2}(x)}}=+\infty.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-29">Exercise 29</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2537. -->
+
+<div class="exercise-equation">\[\lim_{x\to +\infty}\frac{\log(1+e^{x})}{\sqrt{1+x^{2}}}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to +\infty}\frac{\log(1+e^{x})}{\sqrt{1+x^{2}}}=\lim_{x \to +\infty}\frac{\log\biggl( e^{x}(1+\frac{1}{e^{x}}) \biggl)}{x \sqrt{1+	\frac{1}{x^{2}}}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x\to +\infty} \frac{\log e^{x}+\log \biggl( 1+\frac{1}{e^{x}}\biggl)}{x \sqrt{1+	\frac{1}{x^{2}}}}=\lim_{x \to +\infty}\frac{x+\log \biggl( 1+\frac{1}{e^{x}}\biggl)}{x \sqrt{1+\frac{1}{x^{2}}}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to +\infty} \frac{x}{x \sqrt{1+\frac{1}{x^{2}}}}+\frac{\log \biggl( 1+\frac{1}{e^{x}}\biggl)}{x \sqrt{1+\frac{1}{x^{2}}}}=\lim_{x \to +\infty} \frac{1}{\sqrt{1+\frac{1}{x^{2}}}}+\frac{\log \biggl( 1+\frac{1}{e^{x}}\biggl)}{x \sqrt{1+\frac{1}{x^{2}}}}=1+0=1\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-30">Exercise 30</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2548. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}
+	\frac{\log_{e^{2}}(1+\sin^{3}x)}{x^{3}}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Apply the change-of-base formula for logarithms. </p>
+<div class="exercise-equation">\[\log_{e^{2}}(1+\sin^{3}x)=\frac{\log(1+\sin^{3}x)}{\log e^{2}}.\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{\frac{1}{2}\cdot \log(1+\sin^{3}x)}{x^{3}}=\frac{\frac{1}{2}\frac{\log (1+\sin^{3}x)}{\sin ^{3}x}}{\frac{x^{3}}{\sin^{3}x}}=\frac{1}{2}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-31">Exercise 31</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2560. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sqrt{1-x^{2}}-\cos (2x)}{x \sin (3x)}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{\sqrt{1-x^{2}}-\cos (2x)}{x \sin (3x)}\cdot \frac{\sqrt{1-x^{2}}+\cos (2x)}{\sqrt{1-x^{2}}+\cos (2x)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x\to 0} \frac{1-x^{2}-\cos^{2}2x}{x \sin (3x)(\sqrt{1-x^{2}}+\cos (2x))}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{1-x^{2}-1+\sin^{2}2x}{ x\sin (3x)(\sqrt{1-x^{2}}+\cos (2x))}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{\sin^{2}2x-x^{2}}{ x\sin (3x)(\sqrt{1-x^{2}}+\cos (2x))}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 0}\frac{\frac{1}{3}\cdot \frac{\sin ^{2} 2x}{4x^{2}}-\frac{x^{2}}{12 x^{2}}}{\frac{x}{4x}\cdot \frac{\sin (3x)}{3x}\cdot(\sqrt{1-x^{2}}+\cos (2x))}=\frac{\frac{1}{3}-\frac{1}{12}}{\frac{1}{2}}=\frac{1}{2}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-32">Exercise 32</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2573. -->
+
+<div class="exercise-equation">\[\lim_{x\to 1}\frac{\sqrt{3+x}-2}{\sqrt[3]{7+x}-2}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 1} \frac{\sqrt{3+x}-2}{\sqrt[3]{7+x}-\sqrt[3]{8}}=\lim_{x\to 1} \frac{\sqrt{3+x}-2}{\sqrt[3]{7+x}-\sqrt[3]{8}} \cdot \frac{\sqrt[3]{(7+x)^{2}}+\sqrt{8(7+x)}+\sqrt[3]{64}}{\sqrt[3]{(7+x)^{2}}+\sqrt{8(7+x)}+\sqrt[3]{64}}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1}\frac{({\sqrt{3+x}-2)(\sqrt[3]{(7+x)^{2}}+\sqrt{8(7+x)}}+\sqrt[3]{64})}{7+x-8}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1} \frac{\sqrt{3+x}-2}{x-1}\cdot (\sqrt[3]{(7+x)^{2}}+\sqrt{8(7+x)}+\sqrt[3]{64})=3.\]</div>
+<p> To justify the last equality, compute </p>
+<div class="exercise-equation">\[\lim_{x \to 1}\frac{\sqrt{3+x}-2}{x-1}.\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1}\frac{\sqrt{3+x}-2}{x-1} \cdot \frac{\sqrt{3+x}+2}{\sqrt{3+x}+2}= \lim_{x \to 1} \frac{x-1}{(x-1)(\sqrt{3+x}+2)}=\]</div>
+
+<div class="exercise-equation">\[\lim_{x \to 1} \frac{1}{\sqrt{3+x}+2}=\frac{1}{4}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-33">Exercise 33</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2588. -->
+
+<div class="exercise-equation">\[\lim_{x\to \pi} \frac{\sin x}{|x-\pi|}\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>We know that \(\sin x=-\sin (x-\pi):\) </p>
+<div class="exercise-equation">\[\lim_{x\to \pi} -\frac{\sin (x-\pi)}{|x-\pi|}.\]</div>
+<p> Set \(x-\pi=y\), so \(x=y+\pi\): </p>
+<div class="exercise-equation">\[\lim_{y \to 0}-\frac{\sin y}{|y|}.\]</div>
+<p> Consider the one-sided limits separately. </p>
+<div class="exercise-equation">\[\lim_{y \to 0^{+}}-\frac{\sin y}{y}=-1,\]</div>
+
+<div class="exercise-equation">\[\lim_{y \to 0^{-}}\frac{\sin y}{y}=1.\]</div>
+<p> The one-sided limits differ, so the two-sided limit does not exist.</p>
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-34">Exercise 34</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2604. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{e^{\sin x}-1}{\tan x}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0} \cos x \cdot \frac{e^{\sin x}-1}{\sin x}.\]</div>
+<p> Set \(x=\arcsin y\), which is valid when \(x\) is sufficiently close to zero. \(-\frac{\pi}{2}&lt;x&lt;\frac{\pi}{2}\): </p>
+<div class="exercise-equation">\[\lim_{x \to 0} \cos x \lim_{y \to 0}\frac{e^{y}-1}{y}=1 \cdot 1=1.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-35">Exercise 35</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2615. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}(\cot x)^ \frac{1}{\log (\sin x)}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}(\cot x)^ \frac{1}{\log (\sin x)}= e^{\lim_{x \to 0^{+}}\frac{\log(\cot x)}{\log (\sin x)}}.\]</div>
+<p> Compute </p>
+<div class="exercise-equation">\[\lim_{x \to 0^{+}}\frac{\log(\cot x)}{\log (\sin x)}=\lim_{x \to 0^{+}} \frac{\log(\cos x)-\log(\sin x)}{\log (\sin x)}\]</div>
+
+<div class="exercise-equation">\[-1+\lim_{x \to 0^{+}}\frac{\log (\cos x)}{\log (\sin x)}=-1+0=-1.\]</div>
+<p> Hence </p>
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}(\cot x)^ \frac{1}{\log (\sin x)}=\frac{1}{e}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-36">Exercise 36</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2629. -->
+
+<div class="exercise-equation">\[\lim_{x\to +\infty}x \sin (e^{-x}).\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Set \(-x=\log y\): </p>
+<div class="exercise-equation">\[\lim_{x\to +\infty}x \sin (e^{-x})=-\lim_{y\to 0^{+}} \sin (y) \log(y)=-\lim_{y\to 0^{+}} \frac{\sin y}{y} \cdot y \log y=-1 \cdot 0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-37">Exercise 37</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2639. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{e^{\arcsin x}-e^{\arctan x}}{\arcsin x  -\arctan x}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{e^{\arcsin x}-e^{\arctan x}}{\arcsin x  -\arctan x}=\lim_{x \to 0}\frac{-e^{\arctan x}(1-e^{\arcsin x- \arctan x})}{\arcsin x- \arctan x}.\]</div>
+<p> Set \(y=\arcsin x- \arctan x\): </p>
+<div class="exercise-equation">\[\lim_{x \to 0}-e^{\arctan x} \lim_{y \to 0}\frac{1-e^{y}}{y}=(-1)\cdot (-1)=1.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-38">Exercise 38</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 2661. -->
+
+<div class="exercise-equation">\[\lim_{x\to 0}\frac{2+ \sin(\frac{\pi}{x})}{x}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>The limit does not exist. Indeed, </p>
+<div class="exercise-equation">\[\lim_{x\to 0^{+}}\frac{2+ \sin(\frac{\pi}{x})}{x}=+ \infty,\]</div>
+<p> and </p>
+<div class="exercise-equation">\[\lim_{x\to 0^{-}}\frac{2+ \sin(\frac{\pi}{x})}{x}=- \infty,\]</div>
+
+</div>
+{% endraw %}
 
 <div class="content-box">
 
