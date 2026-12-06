@@ -25,7 +25,7 @@ last_modified_at: 2026-10-10
 
 # Differential Equations and Cauchy Problems
 
-*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini, Eserciziario 2.1. The original exercises and source theory are presented here in English for Logic & Motion.*
+*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini.*
 
 ## ODE Topics and General Solution Methods
 

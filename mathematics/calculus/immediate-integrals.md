@@ -16,7 +16,7 @@ content_type: solved-exercises
 
 # Immediate Integrals: Formulas and Worked Examples
 
-*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini, Eserciziario 2.1. The original exercises and source theory are presented here in English for Logic & Motion.*
+*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini.*
 
 </div>
 

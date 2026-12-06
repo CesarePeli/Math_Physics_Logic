@@ -21,7 +21,7 @@ content_type: solved-exercises
 
 # Differentiability: Original Exercises and Parameter Cases
 
-*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini, Eserciziario 2.1. The original exercises and source theory are presented here in English for Logic & Motion.*
+*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini.*
 
 </div>
 

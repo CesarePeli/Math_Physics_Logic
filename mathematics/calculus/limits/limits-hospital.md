@@ -23,7 +23,7 @@ last_modified_at: 2026-10-10
 
 # Limits with L’Hôpital’s Rule
 
-*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini, Eserciziario 2.1. The original exercises and source theory are presented here in English for Logic & Motion.*
+*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini.*
 
 ## L’Hôpital’s Theorem
 

@@ -19,7 +19,7 @@ author: "Antonino De Martino and Luana Manfredini"
 
 # Numerical Series: Convergence Tests and Solved Exercises
 
-*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini, Eserciziario 2.1. The original exercises and source theory are presented here in English for Logic & Motion.*
+*Exercise editors and source: Prof. Antonino De Martino and Dr. Luana Manfredini.*
 
 The theoretical introduction covers convergence, necessary conditions, and the principal tests for numerical series. Ten worked exercises apply these tests, including conditional and absolute convergence.
 
