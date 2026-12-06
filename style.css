@@ -332,3 +332,21 @@ header nav a:hover,
     padding-left: 1rem !important;
   }
 }
+@media (max-width: 900px) {
+  .content-box mjx-container[jax="CHTML"]:not([display="true"]) {
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+  .content-box mjx-container[jax="CHTML"][display="true"] {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    padding-block: .2em;
+  }
+  .content-box mjx-container[jax="CHTML"][display="true"] > mjx-math {
+    min-width: max-content;
+  }
+}
