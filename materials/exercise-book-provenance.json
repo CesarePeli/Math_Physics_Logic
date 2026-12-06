@@ -468,21 +468,21 @@
       "source_line": 6733,
       "problem": "Evaluate the integral:\n\n$$\n\\int x e^{4 x^{2}} \\, dx.\n$$\n\n",
       "page": "mathematics/calculus/immediate-integrals.md",
-      "source_kind": "unsolved-list item"
+      "source_kind": "proposed"
     },
     {
       "number": 7,
       "source_line": 6734,
       "problem": "Evaluate the integral:\n\n$$\n\\int \\frac{3^{\\tan x}}{1+\\cos 2x} \\,dx.\n$$\n\n",
       "page": "mathematics/calculus/immediate-integrals.md",
-      "source_kind": "unsolved-list item"
+      "source_kind": "proposed"
     },
     {
       "number": 8,
       "source_line": 6737,
       "problem": "Evaluate the integral:\n\n$$\n\\int \\frac{\\cos x (1+\\sin x)}{\\sqrt{\\sin x}} \\, dx.\n$$\n\n",
       "page": "mathematics/calculus/immediate-integrals.md",
-      "source_kind": "unsolved-list item"
+      "source_kind": "proposed"
     },
     {
       "number": 7,
@@ -567,14 +567,14 @@
       "source_line": 6738,
       "problem": "Evaluate the integral:\n\n$$\n\\int \\frac{1}{x^{3}+1} \\, dx.\n$$\n\n",
       "page": "mathematics/calculus/rational-integrals.md",
-      "source_kind": "unsolved-list item"
+      "source_kind": "proposed"
     },
     {
       "number": 8,
       "source_line": 6736,
       "problem": "Evaluate the integral:\n\n$$\n\\int \\frac{x-1}{x^{2}-4x+5} \\, dx.\n$$\n\n",
       "page": "mathematics/calculus/rational-integrals.md",
-      "source_kind": "unsolved-list item"
+      "source_kind": "proposed"
     },
     {
       "number": 4,
@@ -605,9 +605,930 @@
       "source_line": 5655,
       "problem": "Analyze and sketch the following function:\n\n$$\nf(x)= \\frac{2x^{2}+x+2}{x^{2}+1}.\n$$\n\n",
       "page": "mathematics/calculus/function-analysis.md"
+    },
+    {
+      "number": 9,
+      "source_line": 194,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 10,
+      "source_line": 257,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 11,
+      "source_line": 278,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 12,
+      "source_line": 293,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 13,
+      "source_line": 309,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 14,
+      "source_line": 326,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 15,
+      "source_line": 342,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 16,
+      "source_line": 370,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 17,
+      "source_line": 385,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 18,
+      "source_line": 404,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 19,
+      "source_line": 420,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 20,
+      "source_line": 476,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 21,
+      "source_line": 495,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 22,
+      "source_line": 512,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 23,
+      "source_line": 531,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 24,
+      "source_line": 548,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 25,
+      "source_line": 574,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 26,
+      "source_line": 591,
+      "page": "mathematics/calculus/mathematical-induction.md"
+    },
+    {
+      "number": 11,
+      "source_line": 1175,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 12,
+      "source_line": 1296,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 13,
+      "source_line": 1310,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 14,
+      "source_line": 1336,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 15,
+      "source_line": 1364,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 16,
+      "source_line": 1435,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 17,
+      "source_line": 1466,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 18,
+      "source_line": 1494,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 19,
+      "source_line": 1526,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 20,
+      "source_line": 1576,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 15,
+      "source_line": 2317,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 16,
+      "source_line": 2337,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 17,
+      "source_line": 2348,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 18,
+      "source_line": 2362,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 19,
+      "source_line": 2376,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 20,
+      "source_line": 2401,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 21,
+      "source_line": 2411,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 22,
+      "source_line": 2434,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 23,
+      "source_line": 2463,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 24,
+      "source_line": 2477,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 25,
+      "source_line": 2489,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 26,
+      "source_line": 2503,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 27,
+      "source_line": 2515,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 28,
+      "source_line": 2527,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 29,
+      "source_line": 2537,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 30,
+      "source_line": 2548,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 31,
+      "source_line": 2560,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 32,
+      "source_line": 2573,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 33,
+      "source_line": 2588,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 34,
+      "source_line": 2604,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 35,
+      "source_line": 2615,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 36,
+      "source_line": 2629,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 37,
+      "source_line": 2639,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 38,
+      "source_line": 2661,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 11,
+      "source_line": 6996,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 12,
+      "source_line": 7006,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 13,
+      "source_line": 7027,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 14,
+      "source_line": 7037,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 15,
+      "source_line": 7051,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 16,
+      "source_line": 7064,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 17,
+      "source_line": 7078,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 18,
+      "source_line": 7091,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 19,
+      "source_line": 7105,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 20,
+      "source_line": 7117,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 21,
+      "source_line": 7131,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 22,
+      "source_line": 7141,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 23,
+      "source_line": 7160,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 24,
+      "source_line": 7172,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 25,
+      "source_line": 7187,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 26,
+      "source_line": 7203,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 27,
+      "source_line": 7220,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 28,
+      "source_line": 7237,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 29,
+      "source_line": 7258,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 30,
+      "source_line": 7278,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 31,
+      "source_line": 7288,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 32,
+      "source_line": 7308,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 33,
+      "source_line": 7331,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 34,
+      "source_line": 7355,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 35,
+      "source_line": 7385,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 36,
+      "source_line": 7400,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 37,
+      "source_line": 7415,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 38,
+      "source_line": 7433,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 39,
+      "source_line": 7461,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 11,
+      "source_line": 8919,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 12,
+      "source_line": 8933,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 13,
+      "source_line": 8951,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 14,
+      "source_line": 8990,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 15,
+      "source_line": 9005,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 16,
+      "source_line": 9028,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 17,
+      "source_line": 9046,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 18,
+      "source_line": 9064,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 19,
+      "source_line": 9085,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 20,
+      "source_line": 9103,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 21,
+      "source_line": 9122,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 22,
+      "source_line": 9144,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 23,
+      "source_line": 9163,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 24,
+      "source_line": 9181,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 25,
+      "source_line": 9202,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 26,
+      "source_line": 9213,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 27,
+      "source_line": 9230,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 28,
+      "source_line": 9244,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 29,
+      "source_line": 9260,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 30,
+      "source_line": 9277,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 31,
+      "source_line": 9377,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 1,
+      "source_line": 952,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 2,
+      "source_line": 970,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 3,
+      "source_line": 990,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 4,
+      "source_line": 1040,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 5,
+      "source_line": 1064,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 6,
+      "source_line": 1095,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 7,
+      "source_line": 1133,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 8,
+      "source_line": 1212,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 9,
+      "source_line": 1247,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 10,
+      "source_line": 1768,
+      "page": "mathematics/algebra/complex-numbers.md"
+    },
+    {
+      "number": 1,
+      "source_line": 2161,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 2,
+      "source_line": 2187,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 3,
+      "source_line": 2209,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 4,
+      "source_line": 2224,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 5,
+      "source_line": 2244,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 6,
+      "source_line": 2261,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 7,
+      "source_line": 2273,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 8,
+      "source_line": 2284,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 9,
+      "source_line": 2296,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 10,
+      "source_line": 2306,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 11,
+      "source_line": 2389,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 12,
+      "source_line": 2327,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 13,
+      "source_line": 2422,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 14,
+      "source_line": 2447,
+      "page": "mathematics/calculus/limits/fundamental-limits-examples.md"
+    },
+    {
+      "number": 1,
+      "source_line": 2808,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 2,
+      "source_line": 2818,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 3,
+      "source_line": 2831,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 4,
+      "source_line": 2838,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 5,
+      "source_line": 2845,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 6,
+      "source_line": 2862,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 7,
+      "source_line": 2871,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 8,
+      "source_line": 2914,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 9,
+      "source_line": 2938,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 10,
+      "source_line": 3109,
+      "page": "mathematics/calculus/limits/limits-hospital.md"
+    },
+    {
+      "number": 1,
+      "source_line": 3617,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 2,
+      "source_line": 3666,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 3,
+      "source_line": 3708,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 4,
+      "source_line": 3763,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 5,
+      "source_line": 3806,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 6,
+      "source_line": 3867,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 7,
+      "source_line": 3903,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 8,
+      "source_line": 3941,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 9,
+      "source_line": 3994,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 10,
+      "source_line": 4035,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 11,
+      "source_line": 4063,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 12,
+      "source_line": 4107,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 13,
+      "source_line": 4157,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 14,
+      "source_line": 4194,
+      "page": "mathematics/calculus/sequences.md"
+    },
+    {
+      "number": 9,
+      "source_line": 5300,
+      "page": "mathematics/calculus/function-analysis.md"
+    },
+    {
+      "number": 10,
+      "source_line": 5332,
+      "page": "mathematics/calculus/function-analysis.md"
+    },
+    {
+      "number": 11,
+      "source_line": 5408,
+      "page": "mathematics/calculus/function-analysis.md"
+    },
+    {
+      "number": 12,
+      "source_line": 5677,
+      "page": "mathematics/calculus/function-analysis.md"
+    },
+    {
+      "number": 1,
+      "source_line": 6860,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 2,
+      "source_line": 6871,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 3,
+      "source_line": 6882,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 4,
+      "source_line": 6894,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 5,
+      "source_line": 6904,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 6,
+      "source_line": 6915,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 7,
+      "source_line": 6929,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 8,
+      "source_line": 6947,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 9,
+      "source_line": 6960,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 10,
+      "source_line": 6970,
+      "page": "mathematics/calculus/numerical-series.md"
+    },
+    {
+      "number": 1,
+      "source_line": 8085,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 2,
+      "source_line": 8114,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 3,
+      "source_line": 8143,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 4,
+      "source_line": 8231,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 5,
+      "source_line": 8298,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 6,
+      "source_line": 8314,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 7,
+      "source_line": 8390,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 8,
+      "source_line": 8429,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 9,
+      "source_line": 8484,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 10,
+      "source_line": 8651,
+      "page": "mathematics/calculus/odes-general.md"
+    },
+    {
+      "number": 1,
+      "source_line": 8812,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 2,
+      "source_line": 8832,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 3,
+      "source_line": 8865,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 4,
+      "source_line": 8881,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 5,
+      "source_line": 8903,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 6,
+      "source_line": 8967,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 7,
+      "source_line": 9295,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 8,
+      "source_line": 9338,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 9,
+      "source_line": 9355,
+      "page": "mathematics/calculus/series.md"
+    },
+    {
+      "number": 10,
+      "source_line": 9592,
+      "page": "mathematics/calculus/series.md"
     }
   ],
   "files": [
+    "mathematics/algebra/complex-numbers.md",
     "mathematics/calculus/continuity.md",
     "mathematics/calculus/definite-integrals.md",
     "mathematics/calculus/differentiability.md",
@@ -618,17 +1539,17 @@
     "mathematics/calculus/integrals.md",
     "mathematics/calculus/integration-by-parts.md",
     "mathematics/calculus/integration-by-sostitution.md",
+    "mathematics/calculus/limits/fundamental-limits-examples.md",
+    "mathematics/calculus/limits/index.md",
+    "mathematics/calculus/limits/intro-to-limits.md",
+    "mathematics/calculus/limits/limits-hospital.md",
+    "mathematics/calculus/limits/limits-taylor.md",
     "mathematics/calculus/mathematical-induction.md",
     "mathematics/calculus/numerical-series.md",
     "mathematics/calculus/odes-general.md",
     "mathematics/calculus/rational-integrals.md",
     "mathematics/calculus/sequences.md",
-    "mathematics/calculus/series.md",
-    "mathematics/calculus/limits/fundamental-limits-examples.md",
-    "mathematics/calculus/limits/index.md",
-    "mathematics/calculus/limits/intro-to-limits.md",
-    "mathematics/calculus/limits/limits-hospital.md",
-    "mathematics/calculus/limits/limits-taylor.md"
+    "mathematics/calculus/series.md"
   ],
   "source_title": "Eserciziario 2.1",
   "authors": [
@@ -661,6 +1582,48 @@
       "/mathematics/calculus/series/"
     ]
   },
-  "updated": "2026-10-10",
-  "exercise_selection_policy": "At least eight original exercises per exercise page; the five Cauchy problems are combined with ten general differential equations."
+  "updated": "2026-12-06",
+  "exercise_selection_policy": "At least 60 percent of each topic’s worked source exercises. Unsolved exercise lists are excluded from coverage.",
+  "worked_exercise_counts": {
+    "Principio di induzione": {
+      "represented": 26,
+      "source": 43
+    },
+    "I numeri complessi": {
+      "represented": 20,
+      "source": 32
+    },
+    "Calcolo dei limiti": {
+      "represented": 63,
+      "source": 105
+    },
+    "Successioni definite per ricorrenza": {
+      "represented": 14,
+      "source": 22
+    },
+    "Studio continuità e derivabilità": {
+      "represented": 16,
+      "source": 17
+    },
+    "Studi di funzione": {
+      "represented": 12,
+      "source": 20
+    },
+    "Integrali": {
+      "represented": 43,
+      "source": 50
+    },
+    "Serie numeriche": {
+      "represented": 39,
+      "source": 65
+    },
+    "Equazioni differenziali ordinarie": {
+      "represented": 15,
+      "source": 16
+    },
+    "Successioni e serie di funzioni": {
+      "represented": 31,
+      "source": 51
+    }
+  }
 }

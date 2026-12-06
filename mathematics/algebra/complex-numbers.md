@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-10-10
+last_modified_at: 2026-12-06
 date: 2026-10-10
 original_date: 2025-04-20
 title: "Solved Exercises on Complex Numbers"
@@ -336,6 +336,359 @@ z=\tfrac{1}{2}\ \ \text{or}\ \ x^{2}+y^{2}-x=\tfrac{1}{4}.
 $$
 
 </div>
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-11">Exercise 11</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1175. -->
+<p>Let \(z \in \mathbb{C}\) have the form \(z=1+ix\). Determine the values of \(x \in \mathbb{R}, x \neq 0\) for which </p>
+<div class="exercise-equation">\[\biggl| \frac{z+\bar{z}^{2}}{2i}\biggl| &lt; \frac{(Imz)^{2}}{4}+1\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; \biggl|\frac{1+ix+(1-ix)^{2}}{2i} \biggl| &lt; \frac{x^{2}}{4}+1\\
+	&amp; \frac{|1+ix+1-x^{2}-2ix|}{2} &lt; \frac{x^{2}}{4}+1\\
+	&amp; \frac{|-x^{2}-ix+2|}{2} &lt; \frac{x^{2}}{4}+1\\
+	\end{aligned}\]</div>
+
+<div class="exercise-equation">\[|-x^{2}-ix+2| &lt; \frac{x^{2}}{2}+2.\]</div>
+<p> By the definition of complex modulus, </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; \sqrt{(-x^{2}+2)^{2}+(-x)^{2}} &lt;\frac{x^{2}+4}{2}\\
+	&amp; \sqrt{x^{4}+4-4x^{2}+x^{2}} &lt; \frac{x^{2}+4}{2}\\
+	&amp; \sqrt{x^{4}-3x^{2}+4}&lt; \frac{x^{2}+4}{2}\\
+	&amp; x^{4}-3x^{2}+4&lt;\biggl( \frac{x^{2}+4}{2} \biggl)^{2}\\
+	&amp; x^{4}-3x^{2}+4&lt; \frac{x^{4}+16+8x^{2}}{4}\\
+	&amp; 4x^{4}-12x^{2}+16 &lt; x^{4}+16+8x^{2}\\
+	&amp; 3x^{4}-20x^{2}&lt;0\\
+	&amp; x^{2}(3x^{2}-20)&lt;0\\
+	\end{aligned}\]</div>
+
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		3x^{2}-20&lt;0\\
+		x\neq 0\\
+	\end{array}\]</div>
+
+<div class="exercise-equation">\[-2\sqrt{\frac{5}{3}}&lt;x&lt;2\sqrt{\frac{5}{3}}, \,\, x\neq 0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-12">Exercise 12</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1296. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[z+\bar{z}=|z|^{2}.\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[x+iy+x-iy=x^{2}+y^{2},\]</div>
+
+<div class="exercise-equation">\[2x=x^{2}+y^{2},\]</div>
+
+<div class="exercise-equation">\[x^{2}+y^{2}-2x=0,\]</div>
+
+<div class="exercise-equation">\[(x-1)^{2}+y^{2}=1.\]</div>
+<p> The solution set is the circle with centre (1,0) and radius 1.</p>
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-13">Exercise 13</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1310. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[|z|^{2}-z^{2}-2iz=0\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[z\cdot \bar{z}-z^{2}-2iz=0\]</div>
+
+<div class="exercise-equation">\[z(\bar{z}-z-2i)=0.\]</div>
+<p> Setting each factor equal to zero gives </p>
+<div class="exercise-equation">\[z=0\]</div>
+
+<div class="exercise-equation">\[\bar{z}-z-2i=0.\]</div>
+<p> Let \(z=x+iy\): </p>
+<div class="exercise-equation">\[x-iy-x-iy=2i,\]</div>
+
+<div class="exercise-equation">\[-2iy=2i,\]</div>
+
+<div class="exercise-equation">\[y=-1.\]</div>
+<p> Hence the solutions are </p>
+<div class="exercise-equation">\[z=x-i \qquad \forall  x \in \mathbb{R} \qquad \text{and} \qquad z=0.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-14">Exercise 14</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1336. -->
+<p>Prove the following assertion. </p>
+<div class="exercise-equation">\[z^{3}=i z \bar{z}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Taking absolute values gives </p>
+<div class="exercise-equation">\[|z|^{3}=|i||z||\bar{z}|,\]</div>
+
+<div class="exercise-equation">\[|z|^{3}=|z|^{2},\]</div>
+
+<div class="exercise-equation">\[|z|^{2}(|z|-1)=0.\]</div>
+<p> Setting each factor equal to zero gives \(z=0\), \(|z|=1\). Substituting into the original equation gives </p>
+<div class="exercise-equation">\[z^{3}=i.\]</div>
+<p> Apply the formula for complex roots. </p>
+<div class="exercise-equation">\[z_{k}=\sqrt[3]{1}\left[\cos\biggl(\frac{\frac{\pi}{2}+2k\pi}{3}\biggl)+i\sin\biggl(\frac{\frac{\pi}{2}+2k\pi}{3}\biggl) \right], \qquad k=0,1,2.\]</div>
+<p> The solutions are </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; z_{0}=\frac{\sqrt{3}}{2}+\frac{i}{2},\\
+	&amp; z_{1}=- \frac{\sqrt{3}}{2}+ \frac{i}{2},\\
+	&amp; z_{2}=-i,\\
+	&amp; z_{3}=0.
+	\end{aligned}\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-15">Exercise 15</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1364. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[|z|^{2}+\bar{z}=\bar{z}^{3},\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[z \cdot \bar{z}+\bar{z}-\bar{z}^{3}=0\]</div>
+
+<div class="exercise-equation">\[\bar{z}(z+1-\bar{z}^{2}).\]</div>
+<p> Setting each factor equal to zero gives </p>
+<div class="exercise-equation">\[\bar{z}=0\]</div>
+
+<div class="exercise-equation">\[z+1-\bar{z}^{2}=0.\]</div>
+<p> It follows that \(z_{0}=0\) is a solution. For the other factor, set \(z=x+iy\): </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; \bar{z}^{2}-z-1=0,\\
+	&amp; x^{2}-y^{2}-2ixy-x-iy=1,\\
+	&amp; x^{2}-y^{2}-x -i(2xy+y)=0.\\
+	\end{aligned}\]</div>
+<p> Equating real and imaginary parts gives </p>
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		x^{2}-y^{2}-x=1\\
+		y(2x+1)=0\\
+	\end{array}\]</div>
+<p> This yields two systems. </p>
+<div class="exercise-equation">\[\bigg \{
+		\begin{array}{rl}
+			x^{2}-y^{2}-x=1\\
+			y=0
+		\end{array}\]</div>
+
+<div class="exercise-equation">\[\vee\]</div>
+
+<div class="exercise-equation">\[\bigg \{
+		\begin{array}{rl}
+			x^{2}-y^{2}-x=1\\
+			2x+1=0\\
+		\end{array}\]</div>
+<p> The first system has solutions </p>
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		x=\frac{1+\sqrt{5}}{2}\\
+		y=0
+	\end{array}\]</div>
+
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		x=\frac{1-\sqrt{5}}{2}\\
+		y=0
+	\end{array}\]</div>
+<p> The second system has no solutions, since </p>
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		y^{2}=-\frac{1}{4}\\
+		x=-\frac{1}{2}
+	\end{array}\]</div>
+<p> Thus the solutions are </p>
+<div class="exercise-equation">\[z_{1}=\frac{1+\sqrt{5}}{2},\]</div>
+
+<div class="exercise-equation">\[z_{2}=\frac{1-\sqrt{5}}{2}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-16">Exercise 16</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1435. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[(2z+3)^{3}=-27i.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Set \(\omega =2z+3\). The original equation becomes </p>
+<div class="exercise-equation">\[\omega^{3}=-27i\]</div>
+<p> The formula for complex roots gives </p>
+<div class="exercise-equation">\[\omega_{k}=\sqrt[3]{27}\biggl[\cos\biggl(\frac{\frac{3}{2}\pi+2k\pi}{3}\biggl)-i\sin\biggl(\frac{\frac{3}{2}\pi+2k\pi}{3}\biggl)\biggl] \qquad k=0,1,2.\]</div>
+<p> The solutions of the transformed equation are </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; \omega_{0}=3i,\\
+	&amp; \omega_{1}=-\frac{3 \sqrt{3}}{2}-\frac{3}{2}i,\\
+	&amp; \omega_{2}=\frac{3 \sqrt{3}}{2}-\frac{3}{2}i.
+	\end{aligned}\]</div>
+<p> Reversing the initial substitution gives </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; z_{0}=\frac{3}{2}(-1+i),\\
+	&amp; z_{1}=- \frac{3}{4}(\sqrt{3}+2+i),\\
+	&amp; z_{2}= \frac{3}{4}(\sqrt{3}-2-i).
+	\end{aligned}\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-17">Exercise 17</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1466. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[z+|z|=2.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Write z in polar form. \(z=\rho(\cos\theta +i\sin \theta)\). </p>
+<div class="exercise-equation">\[\rho(\cos\theta +i\sin \theta)+\rho=\rho(\cos \theta +1)+\rho \sin \theta=2\]</div>
+<p> Equating real and imaginary parts gives </p>
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		\rho(\cos \theta +1)=2\\
+		\rho \sin \theta=0
+	\end{array}\]</div>
+<p> The second equation of the system gives \(\rho=0\) and \(\theta= k \pi\), where \(k \in \mathbb{Z}.\) However, the candidate \(\rho =0\) is incompatible with the first equation. Substitution of the other candidate gives </p>
+<div class="exercise-equation">\[\rho((cos(k \pi)+1)=2,\]</div>
+
+<div class="exercise-equation">\[\rho((-1)^{k}+1)=2,\]</div>
+
+<div class="exercise-equation">\[\rho(-1)^{k}+\rho=2.\]</div>
+<p> Odd k is incompatible with the first equation. Hence \(k=2h\) where \(h \in \mathbb{Z}\) and \(\rho=1\). In conclusion, </p>
+<div class="exercise-equation">\[z=1(\cos(2h \pi)+i\sin(2h \pi))=1(1+0)=1.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-18">Exercise 18</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1494. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[z^{6}=-i\bar{z}^{3}.\]</div>
+
+<p><strong>Solution.</strong></p>
+<p>Take absolute values on both sides. </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; |z|^{6}=|-i||\bar{z}^{3}|,\\
+	&amp; |z|^{6}=|z|^{3}.\\
+	\end{aligned}\]</div>
+
+<div class="exercise-equation">\[|z|^{3}(|z|^{3}-1)=0.\]</div>
+<p> The solutions are \(z=0\) and \(|z|=1\). Multiplying both sides by \(z^{3}\) gives </p>
+<div class="exercise-equation">\[z^{6}\cdot z^{3}=-i\bar{z}^{3}\cdot z^{3},\]</div>
+
+<div class="exercise-equation">\[z^{9}=-i|z|^{6},\]</div>
+
+<div class="exercise-equation">\[z^{9}=-i\]</div>
+<p> The transformed equation has solutions </p>
+<div class="exercise-equation">\[z_{k}=\sqrt[9]{1} \left[\cos\biggl(\frac{\frac{3}{2}\pi+2k\pi}{9}\biggl)-i\sin\biggl(\frac{\frac{3}{2}\pi+2k\pi}{9}\biggl) \right] \qquad k=0,1,2,3,4,5,6,7,8.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-19">Exercise 19</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1526. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[(z^{2}+|z|^{2})^{3}+2iz(z^{4}-|z|^{4})=0\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; (z^{2}+|z|^{2})^{3}+2iz(z^{2}-|z|^{2})(z^{2}+|z|^{2})=0,\\
+	&amp; (z^{2}+|z|^{2})[(z^{2}+|z|^{2})^{2}+2iz(z^{2}-|z|^{2})]=0.\\
+	\end{aligned}\]</div>
+<p> Setting each factor equal to zero gives </p>
+<div class="exercise-equation">\[z^{2}+|z|^{2}=0,\]</div>
+
+<div class="exercise-equation">\[(z^{2}+|z|^{2})^{2}+2iz(z^{2}-|z|^{2})=0.\]</div>
+<p> The first factor gives </p>
+<div class="exercise-equation">\[x^{2}-y^{2}+2ixy+x^{2}+y^{2}=0,\]</div>
+
+<div class="exercise-equation">\[2x^{2}+2ixy=0.\]</div>
+<p> Equating real and imaginary parts gives </p>
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		2x^{2}=0\\
+		2xy=0
+	\end{array}\]</div>
+
+<div class="exercise-equation">\[\bigg \{
+	\begin{array}{rl}
+		x=0\\
+		0\cdot y=0
+	\end{array}\]</div>
+<p> Thus one solution is \(z_{0}=iy, y \in \mathbb{R}.\) The second factor gives </p>
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; (x^{2}-y^{2}+2ixy+x^{2}+y^{2})+2i(x+iy)(x^{2}-y^{2}+2ixy-x^{2}-y^{2})=0\\
+	&amp; (2x^{2}+2ixy)^{2}+2i(x+iy)(2ixy-2y^{2})=0\\
+	&amp; 4x^{2}(x+iy)+4i(x+iy)(ixy-y^{2})=0\\
+	&amp; (x+iy)(x^{2}-xy-iy^{2})=0\\
+	\end{aligned}\]</div>
+<p> Setting each factor equal to zero gives </p>
+<div class="exercise-equation">\[x+iy=0,\]</div>
+
+<div class="exercise-equation">\[y=x^{2}.\]</div>
+<p> Hence the remaining solutions are </p>
+<div class="exercise-equation">\[z_{1}=0,\]</div>
+
+<div class="exercise-equation">\[z_{2}=x+ix^{2} \qquad x \in \mathbb{R}.\]</div>
+
+</div>
+{% endraw %}
+
+{% raw %}
+<div class="content-box" markdown="0">
+<h3 id="exercise-20">Exercise 20</h3>
+<!-- Source: Eserciziario 2.1.tex, Ex beginning at line 1576. -->
+<p>Solve the equation. </p>
+<div class="exercise-equation">\[Re(z^{5}\bar{z}-z^{4})=0\]</div>
+
+<p><strong>Solution.</strong></p>
+
+<div class="exercise-equation">\[\begin{aligned}
+	&amp; Re[z^{4}(z\bar{z}-1)]=0,\\
+	&amp; Re[z^{4}(|z|^{2}-1)]=0,\\
+	&amp; (|z|^{2}-1) Re(z^{4})=0.
+	\end{aligned}\]</div>
+<p> Setting each factor equal to zero gives </p>
+<div class="exercise-equation">\[|z|=1\]</div>
+<p> or </p>
+<div class="exercise-equation">\[Re(z^{4})=0.\]</div>
+<p> The first equation describes all points of the unit circle centred at the origin. For the other factor, solve </p>
+<div class="exercise-equation">\[\rho^{4}\cos(4 \gamma)=0.\]</div>
+<p> Setting each factor equal to zero gives </p>
+<div class="exercise-equation">\[\rho=0,\]</div>
+
+<div class="exercise-equation">\[\cos(4\gamma)=0.\]</div>
+<p> The first condition gives \(z=0\). The second condition gives </p>
+<div class="exercise-equation">\[4\gamma=\frac{\pi}{2}+k \pi, k \in \mathbb{Z}\]</div>
+
+<div class="exercise-equation">\[\gamma=\frac{\pi}{8}+\frac{k \pi}{4}.\]</div>
+<p> Hence the solution set is </p>
+<div class="exercise-equation">\[z= \rho \left[ \cos\biggl(\frac{\pi}{8}+\frac{k \pi}{4} \biggl)+i \sin\biggl(\frac{\pi}{8}+\frac{k \pi}{4}\biggl) \right].\]</div>
+
+</div>
+{% endraw %}
 
 ---
 
