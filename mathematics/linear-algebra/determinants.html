@@ -11,7 +11,7 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=exercise-panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
 <div class="content-box linear-algebra-intro">
 <h1>Determinants and Invertibility</h1>
@@ -26,15 +26,20 @@ date: 2026-12-07
 </nav>
 </div>
 <article class="linear-algebra-notes">
-  <section class="content-box">
-  <h2 id="the-determinant-in-two-dimensions">The Determinant in Two Dimensions</h2>
-  <p>For a matrix \(A\in M_{2\times2}\) of the form \(A=\begin{pmatrix}a_1&amp;b_1\\a_2&amp;b_2\end{pmatrix}\), the determinant is defined by \(\det(A)=a_1b_2-a_2b_1\). Show that this is the signed area of the parallelogram with sides \(\vec A=(a_1,a_2)\) and \(\vec B=(b_1,b_2)\).</p>
+  <section class="content-box"><h2 id="the-determinant-in-two-dimensions">The Determinant in Two Dimensions</h2>
+  <p>For a matrix \(A\in M_{2\times2}\) of the form \(A=\begin{pmatrix}a_1&amp;b_1\\a_2&amp;b_2\end{pmatrix}\), the determinant is defined by \(\det(A)=a_1b_2-a_2b_1\).</p>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">The determinant as signed area</h3>
+  <p>Show that the determinant equals the signed area of the parallelogram with sides \(\vec A=(a_1,a_2)\) and \(\vec B=(b_1,b_2)\).</p>
   <figure>
     <img src="{{ '/images/determinant-area.svg' | relative_url }}" alt="The parallelogram spanned by two vectors, with its surrounding rectangles and triangles." width="600" height="428" style="max-width:100%;height:auto">
   </figure>
   <p>The sign depends on the orientation of the ordered pair of vectors. The geometric area is \(|a_1b_2-a_2b_1|\).</p>
-  <p><strong>Solution.</strong> When \(\vec A\ne0\), a unit normal pointing to the left of \(\vec A\) is \((-a_2,a_1)/\|\vec A\|\). The signed height is the dot product of \(\vec B\) with that normal. Multiplying by the base length \(\|\vec A\|\) gives \(-a_2b_1+a_1b_2\). If \(\vec A=0\), both the determinant and the area vanish.</p>
-  <h2 id="the-determinant-as-a-generalization-of-area">The Determinant as a Generalization of Area</h2>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>When \(\vec A\ne0\), a unit normal pointing to the left of \(\vec A\) is \((-a_2,a_1)/\|\vec A\|\). The signed height is the dot product of \(\vec B\) with that normal. Multiplying by the base length \(\|\vec A\|\) gives \(-a_2b_1+a_1b_2\). If \(\vec A=0\), both the determinant and the area vanish.</p>
+  </div>
+  </section>
+  <section class="content-box"><h2 id="the-determinant-as-a-generalization-of-area">The Determinant as a Generalization of Area</h2>
   <p>To generalize area, we seek a function \(\det\colon M_{n\times n}(\mathbb{R})\to\mathbb{R}\) satisfying the following properties.</p>
   <ol>
   <li>
@@ -77,8 +82,7 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 \]
   </div>
   </section>
-  <section class="content-box">
-  <h2 id="laplace-expansion">Laplace Expansion</h2>
+  <section class="content-box"><h2 id="laplace-expansion">Laplace Expansion</h2>
   <p>Let \(A\in M_{n\times n}\). For every \(i\in\{1,\ldots,n\}\),</p>
   <div class="exercise-equation">
 \[
@@ -97,27 +101,30 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
   <p>Adding a linear combination of the other rows to one row leaves the determinant unchanged. The same holds for columns.</p>
   <h2 id="the-determinant-tests-linear-independence">The Determinant Tests Linear Independence</h2>
   <p>The last two propositions give a test for linear independence of \(n\) vectors in a vector space of dimension \(n\). The \(n\) vectors are linearly independent if and only if their coordinate matrix has nonzero determinant.</p>
-  <ol>
-  <li>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Expansion along the first row</h3>
   <p>Compute the determinant of</p>
   <div class="exercise-equation">
 \[A=\begin{pmatrix}0&amp;1&amp;2\\-3&amp;0&amp;1\\-1&amp;1&amp;1\end{pmatrix}.
 
 \]
   </div>
-  <p><strong>Solution.</strong> Expand along the first row. The entry in column \(2\) contributes \(-(-2)=2\), and the entry in column \(3\) contributes \(2(-3)=-6\). The determinant is \(-4\).</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Expand along the first row. The entry in column \(2\) contributes \(-(-2)=2\), and the entry in column \(3\) contributes \(2(-3)=-6\). The determinant is \(-4\).</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">A determinant with a parameter</h3>
   <p>For which values of \(h\) does the following matrix satisfy \(\det(B)=0\)?</p>
   <div class="exercise-equation">
 \[B=\begin{pmatrix}1&amp;2&amp;3\\4&amp;h&amp;6\\2&amp;3&amp;5\end{pmatrix}\]
   </div>
-  <p><strong>Solution.</strong> Expansion along the first row gives \(5h-18-8+3(12-2h)\), which simplifies to \(2-h\). Thus the determinant vanishes only for \(h=2\).</p>
-  </li>
-  </ol>
-  <h3>Further Determinant Exercise</h3>
-  <ol>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Expansion along the first row gives \(5h-18-8+3(12-2h)\), which simplifies to \(2-h\). Thus the determinant vanishes only for \(h=2\).</p>
+  </div>
+  </section>
+  <section class="content-box"><h3>Further Determinant Exercise</h3>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">A sparse determinant</h4>
   <p>Compute the determinant of</p>
   <div class="exercise-equation">
 \[A=\begin{pmatrix}
@@ -126,12 +133,11 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 
 \]
   </div>
-  <p><strong>Solution.</strong> Rows \(1,2,3\) force columns \(4,1,2\), respectively. Among the remaining columns, row \(4\) forces column \(5\), leaving column \(3\) for row \(5\). The resulting permutation \((4,1,2,5,3)\) has four inversions, so its sign is positive. The product of the selected entries is \(-27\).</p>
-  </li>
-  </ol>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Rows \(1,2,3\) force columns \(4,1,2\), respectively. Among the remaining columns, row \(4\) forces column \(5\), leaving column \(3\) for row \(5\). The resulting permutation \((4,1,2,5,3)\) has four inversions, so its sign is positive. The product of the selected entries is \(-27\).</p>
+  </div>
   </section>
-  <section class="content-box">
-  <h2 id="invertible-matrices">Invertible Matrices</h2>
+  <section class="content-box"><h2 id="invertible-matrices">Invertible Matrices</h2>
   <p>A square matrix \(A\in M_{n\times n}\) is invertible if and only if \(\exists B\in M_{n\times n}\) such that \(AB=I_n\). In that case \(B:=A^{-1}\).</p>
   <h2 id="invertibility-and-the-determinant">Invertibility and the Determinant</h2>
   <p>A linear map \(f_A\) is invertible if and only if \(\det(A)\ne0\).</p>
@@ -151,29 +157,32 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 \]
   </div>
   </section>
-  <section class="content-box">
-  <h2 id="computing-rank-with-bordered-minors">Computing Rank with Bordered Minors</h2>
+  <section class="content-box"><h2 id="computing-rank-with-bordered-minors">Computing Rank with Bordered Minors</h2>
   <p>For a matrix \(A\) of any size, a minor of order \(p\) is the determinant of a submatrix \(A'\) of size \(p\times p\). A border of \(A'\) is a submatrix of order \(p+1\) formed by adjoining one row and one column to \(A'\). The bordered-minor criterion says that \(A\) has rank \(p\) exactly when there is a square submatrix \(A'\) of \(A\) of order \(p\) with nonzero determinant and every border of that submatrix has determinant zero.</p>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Rank using bordered minors</h3>
   <p><strong>Example.</strong> Use bordered minors to find the rank of</p>
   <div class="exercise-equation">
 \[A=\begin{pmatrix}1&amp;-1&amp;2&amp;1\\3&amp;2&amp;1&amp;-1\\-7&amp;-8&amp;1&amp;5\end{pmatrix}.\]
   </div>
-  <p><strong>Solution.</strong> The upper-left \(2\times2\) minor is \(5\). In the full matrix the third row is twice the first row minus three times the second. Thus both \(3\times3\) borders vanish and the rank is \(2\).</p>
-  <h3>Further Bordered-Minor Exercise</h3>
-  <ol>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The upper-left \(2\times2\) minor is \(5\). In the full matrix the third row is twice the first row minus three times the second. Thus both \(3\times3\) borders vanish and the rank is \(2\).</p>
+  </div>
+  </section>
+  <section class="content-box"><h3>Further Bordered-Minor Exercise</h3>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Rank from a nonzero minor</h4>
   <p>Use bordered minors to find the rank of</p>
   <div class="exercise-equation">
 \[A=\begin{pmatrix}7&amp;1&amp;2&amp;2&amp;0\\2&amp;0&amp;1&amp;1&amp;1\\9&amp;1&amp;-4&amp;3&amp;1\\5&amp;1&amp;2&amp;1&amp;-1\end{pmatrix}.
 
 \]
   </div>
-  <p><strong>Solution.</strong> Take the minor on the first three rows and first three columns. Its determinant is \(14\). There are two \(4\times4\) borders, obtained by adding row \(4\) and either column \(4\) or column \(5\). In the full matrix, \(7R_4=8R_1-6R_2-R_3\), so both borders vanish and the rank is \(3\).</p>
-  </li>
-  </ol>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Take the minor on the first three rows and first three columns. Its determinant is \(14\). There are two \(4\times4\) borders, obtained by adding row \(4\) and either column \(4\) or column \(5\). In the full matrix, \(7R_4=8R_1-6R_2-R_3\), so both borders vanish and the rank is \(3\).</p>
+  </div>
   </section>
-  <section class="content-box">
-  <h2 id="the-gauss-jordan-algorithm-for-the-inverse">The Gauss–Jordan Algorithm for the Inverse</h2>
+  <section class="content-box"><h2 id="the-gauss-jordan-algorithm-for-the-inverse">The Gauss–Jordan Algorithm for the Inverse</h2>
   <p>Given a square matrix \(A\), form the augmented matrix \((A\mid I_n)\). If there are fewer than \(n\) pivots in the left block, \(A\) is singular. Apply row operations to the entire augmented matrix as follows.</p>
   <ol>
   <li>
@@ -187,14 +196,19 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
   </li>
   </ol>
   <p>The right block \(B\) of the resulting matrix \((I_n\mid B)\) is the inverse of \(A\).</p>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Computing an inverse by row reduction</h3>
   <p><strong>Example.</strong> Find the inverse of</p>
   <div class="exercise-equation">
 \[A=\begin{pmatrix}1&amp;2&amp;0\\1&amp;0&amp;-1\\0&amp;1&amp;1\end{pmatrix}.
 
 \]
   </div>
-  <p><strong>Solution.</strong> In \((A\mid I_3)\), first subtract row \(1\) from row \(2\). Add twice row \(3\) to row \(2\) to obtain the third pivot \(1\), and swap rows \(2\) and \(3\). Use the third row to clear the last entry of row \(2\), then use row \(2\) to clear the second entry of row \(1\). The right block is</p>
-  <div class="exercise-equation">
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>In \((A\mid I_3)\), first subtract row \(1\) from row \(2\). Add twice row \(3\) to row \(2\) to obtain the third pivot \(1\), and swap rows \(2\) and \(3\). Use the third row to clear the last entry of row \(2\), then use row \(2\) to clear the second entry of row \(1\). The right block is</p>
+  </div>
+  </section>
+  <section class="content-box"><div class="exercise-equation">
 \[
 A^{-1}=\begin{pmatrix}-1&amp;2&amp;2\\1&amp;-1&amp;-1\\-1&amp;1&amp;2\end{pmatrix}.
 \]
@@ -216,8 +230,8 @@ B=RI=R=A^{-1}.
 \]
   </div>
   <h3>Further Invertibility Exercise</h3>
-  <ol>
-  <li>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Invertibility and the inverse</h4>
   <p>Let</p>
   <div class="exercise-equation">
 \[M=\begin{pmatrix}2&amp;1&amp;1\\0&amp;-1&amp;0\\1&amp;3&amp;1\end{pmatrix}.
@@ -225,14 +239,14 @@ B=RI=R=A^{-1}.
 \]
   </div>
   <p>Determine whether \(M\) is invertible and, if so, compute \(M^{-1}\).</p>
-  <p><strong>Solution.</strong> Expanding along row \(2\) gives \(\det M=-1(2-1)=-1\). To find the inverse, solve \(M(x,y,z)^T=(a,b,c)^T\). The second row gives \(y=-b\), and the other rows reduce to \(2x+z=a+b\) and \(x+z=c+3b\). Thus \(x=a-2b-c\) and \(z=-a+5b+2c\). The coefficients give</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Expanding along row \(2\) gives \(\det M=-1(2-1)=-1\). To find the inverse, solve \(M(x,y,z)^T=(a,b,c)^T\). The second row gives \(y=-b\), and the other rows reduce to \(2x+z=a+b\) and \(x+z=c+3b\). Thus \(x=a-2b-c\) and \(z=-a+5b+2c\). The coefficients give</p>
   <div class="exercise-equation">
 \[
 M^{-1}=\begin{pmatrix}1&amp;-2&amp;-1\\0&amp;-1&amp;0\\-1&amp;5&amp;2\end{pmatrix}.
 \]
 </div>
-  </li>
-  </ol>
+  </div>
   </section>
-</article>
+  </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>
