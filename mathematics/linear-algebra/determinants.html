@@ -15,7 +15,6 @@ date: 2026-12-07
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
 <div class="content-box linear-algebra-intro">
 <h1>Determinants and Invertibility</h1>
-<p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
   <ul>
     <li><a href="#the-determinant-in-two-dimensions">The Determinant in Two Dimensions</a></li>
@@ -34,6 +33,7 @@ date: 2026-12-07
     <img src="{{ '/images/determinant-area.svg' | relative_url }}" alt="The parallelogram spanned by two vectors, with its surrounding rectangles and triangles." width="600" height="428" style="max-width:100%;height:auto">
   </figure>
   <p>The sign depends on the orientation of the ordered pair of vectors. The geometric area is \(|a_1b_2-a_2b_1|\).</p>
+  <p><strong>Solution.</strong> When \(\vec A\ne0\), a unit normal pointing to the left of \(\vec A\) is \((-a_2,a_1)/\|\vec A\|\). The signed height is the dot product of \(\vec B\) with that normal. Multiplying by the base length \(\|\vec A\|\) gives \(-a_2b_1+a_1b_2\). If \(\vec A=0\), both the determinant and the area vanish.</p>
   <h2 id="the-determinant-as-a-generalization-of-area">The Determinant as a Generalization of Area</h2>
   <p>To generalize area, we seek a function \(\det\colon M_{n\times n}(\mathbb{R})\to\mathbb{R}\) satisfying the following properties.</p>
   <ol>
@@ -105,14 +105,14 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 
 \]
   </div>
-  <p><strong>Note.</strong> \(-4\)</p>
+  <p><strong>Solution.</strong> Expand along the first row. The entry in column \(2\) contributes \(-(-2)=2\), and the entry in column \(3\) contributes \(2(-3)=-6\). The determinant is \(-4\).</p>
   </li>
   <li>
   <p>For which values of \(h\) does the following matrix satisfy \(\det(B)=0\)?</p>
   <div class="exercise-equation">
 \[B=\begin{pmatrix}1&amp;2&amp;3\\4&amp;h&amp;6\\2&amp;3&amp;5\end{pmatrix}\]
   </div>
-  <p><strong>Note.</strong> 2</p>
+  <p><strong>Solution.</strong> Expansion along the first row gives \(5h-18-8+3(12-2h)\), which simplifies to \(2-h\). Thus the determinant vanishes only for \(h=2\).</p>
   </li>
   </ol>
   <h3>Further Determinant Exercise</h3>
@@ -126,7 +126,7 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 
 \]
   </div>
-  <p><strong>Note.</strong> \(-27\)</p>
+  <p><strong>Solution.</strong> Rows \(1,2,3\) force columns \(4,1,2\), respectively. Among the remaining columns, row \(4\) forces column \(5\), leaving column \(3\) for row \(5\). The resulting permutation \((4,1,2,5,3)\) has four inversions, so its sign is positive. The product of the selected entries is \(-27\).</p>
   </li>
   </ol>
   </section>
@@ -158,7 +158,7 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
   <div class="exercise-equation">
 \[A=\begin{pmatrix}1&amp;-1&amp;2&amp;1\\3&amp;2&amp;1&amp;-1\\-7&amp;-8&amp;1&amp;5\end{pmatrix}.\]
   </div>
-  <p><strong>Note.</strong> 2</p>
+  <p><strong>Solution.</strong> The upper-left \(2\times2\) minor is \(5\). In the full matrix the third row is twice the first row minus three times the second. Thus both \(3\times3\) borders vanish and the rank is \(2\).</p>
   <h3>Further Bordered-Minor Exercise</h3>
   <ol>
   <li>
@@ -168,7 +168,7 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 
 \]
   </div>
-  <p><strong>Note.</strong> 3</p>
+  <p><strong>Solution.</strong> Take the minor on the first three rows and first three columns. Its determinant is \(14\). There are two \(4\times4\) borders, obtained by adding row \(4\) and either column \(4\) or column \(5\). In the full matrix, \(7R_4=8R_1-6R_2-R_3\), so both borders vanish and the rank is \(3\).</p>
   </li>
   </ol>
   </section>
@@ -193,6 +193,12 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 
 \]
   </div>
+  <p><strong>Solution.</strong> In \((A\mid I_3)\), first subtract row \(1\) from row \(2\). Add twice row \(3\) to row \(2\) to obtain the third pivot \(1\), and swap rows \(2\) and \(3\). Use the third row to clear the last entry of row \(2\), then use row \(2\) to clear the second entry of row \(1\). The right block is</p>
+  <div class="exercise-equation">
+\[
+A^{-1}=\begin{pmatrix}-1&amp;2&amp;2\\1&amp;-1&amp;-1\\-1&amp;1&amp;2\end{pmatrix}.
+\]
+</div>
   <p><strong>Proof.</strong> Each row operation is multiplication on the left by an elementary matrix \(R_i\). Denote the product of those matrices by \(R=R_nR_{n-1}\cdots R_1\).</p>
   <div class="exercise-equation">
 \[
@@ -219,6 +225,12 @@ B=RI=R=A^{-1}.
 \]
   </div>
   <p>Determine whether \(M\) is invertible and, if so, compute \(M^{-1}\).</p>
+  <p><strong>Solution.</strong> Expanding along row \(2\) gives \(\det M=-1(2-1)=-1\). To find the inverse, solve \(M(x,y,z)^T=(a,b,c)^T\). The second row gives \(y=-b\), and the other rows reduce to \(2x+z=a+b\) and \(x+z=c+3b\). Thus \(x=a-2b-c\) and \(z=-a+5b+2c\). The coefficients give</p>
+  <div class="exercise-equation">
+\[
+M^{-1}=\begin{pmatrix}1&amp;-2&amp;-1\\0&amp;-1&amp;0\\-1&amp;5&amp;2\end{pmatrix}.
+\]
+</div>
   </li>
   </ol>
   </section>

@@ -15,7 +15,6 @@ date: 2026-12-07
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
 <div class="content-box linear-algebra-intro">
 <h1>Eigenvalues and Diagonalization</h1>
-<p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
   <ul>
     <li><a href="#change-of-basis">Change of Basis</a></li>
@@ -31,6 +30,7 @@ date: 2026-12-07
   <section class="content-box">
   <h2 id="diagonal-matrices">Diagonal Matrices</h2>
   <p>A square matrix is diagonal if all entries off the main diagonal are zero. Its determinant is the product of the diagonal entries. Choose a diagonal matrix and compute the images of the standard basis vectors. Observe that \(f(e_i)=\lambda_i e_i\), where \(\lambda_i\) is the diagonal entry in column \(i\) and can be \(0\).</p>
+  <p><strong>Solution.</strong> For example, take \(D=\operatorname{diag}(2,0,-1)\). Its columns give \(De_1=2e_1\), \(De_2=0\), and \(De_3=-e_3\).</p>
   <h2 id="diagonalizability">Diagonalizability</h2>
   <p>An endomorphism \(f\) is diagonalizable if there is a basis of \(V\) in which the matrix representing \(f\) is diagonal.</p>
   <h2 id="similar-matrices">Similar Matrices</h2>
@@ -78,18 +78,7 @@ date: 2026-12-07
   <ol>
   <li>
   <p>\(0_V\in V_\lambda\). Why?</p>
-  <p><strong>Note.</strong></p>
-  <div class="exercise-equation">
-\[
-\begin{gathered}
-v+0=v\\[.4em]
-\Rightarrow f(v)+f(0)=f(v)\\[.4em]
-\Rightarrow
- f(v)+f(0)=f(v)+0\\[.4em]
-\Rightarrow f(0)=0
-\end{gathered}
-\]
-  </div>
+  <p><strong>Solution.</strong> Linearity gives \(f(0)=0\), and \(\lambda 0=0\) for every \(\lambda\). Thus \(f(0)=\lambda 0\), which is the defining equation of \(V_\lambda\).</p>
   </li>
   <li>
   <p>If \(v,w\in V_\lambda\), then \(v+w\in V_\lambda\) by linearity.</p>
@@ -145,7 +134,7 @@ B=M^{-1}AM\\[.4em]
   <ol>
   <li>
   <p>Find the eigenvalues and eigenspaces of \(A=\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix}\).</p>
-  <p><strong>Note.</strong> \(\lambda_1=1\) with multiplicity \(2\) since the matrix is triangular. Its eigenspace is \(\langle(1,0)\rangle\).</p>
+  <p><strong>Solution.</strong> The matrix is triangular, so the only eigenvalue is \(1\), with algebraic multiplicity \(2\). Solving \((A-I)(x,y)^T=0\) gives \(2y=0\), with \(x\) free. Hence \(V_1=\langle(1,0)\rangle\).</p>
   </li>
   <li>
   <p>Find the eigenvalues and eigenspaces of</p>
@@ -154,7 +143,8 @@ B=M^{-1}AM\\[.4em]
 
 \]
   </div>
-  <p><strong>Note.</strong> \((2-\lambda)(\lambda^2-6\lambda+8)\). The eigenvalue \(\lambda_1=2\) has multiplicity \(2\), and \(\lambda_2=4\) has multiplicity \(1\). The eigenspace \(V_2=\langle(1,1,0),(-1,0,1)\rangle\) has dimension \(2\), and \(V_4=\langle(1,0,1)\rangle\).</p>
+  <p><strong>Solution.</strong> Expansion in the second row gives \(p_B(\lambda)=(2-\lambda)[(3-\lambda)^2-1]\). The roots are \(2\) with algebraic multiplicity \(2\) and \(4\) with multiplicity \(1\).</p>
+  <p>For \(\lambda=2\), the equations reduce to \(x-y+z=0\), so \(V_2=\langle(1,1,0),(-1,0,1)\rangle\). For \(\lambda=4\), the second row gives \(y=0\), and the others give \(x=z\), so \(V_4=\langle(1,0,1)\rangle\).</p>
   </li>
   </ol>
   <h2 id="from-eigenvectors-to-a-diagonal-matrix">From Eigenvectors to a Diagonal Matrix</h2>
@@ -162,6 +152,7 @@ B=M^{-1}AM\\[.4em]
   <h2 id="factoring-the-characteristic-polynomial">Factoring the Characteristic Polynomial</h2>
   <p>If \(A\) is diagonalizable over \(\mathbb{K}\), its characteristic polynomial factors into terms of the form \(t-\lambda_i\) with \(\lambda_i\in\mathbb{K}\), up to the leading coefficient \((-1)^n\). For a diagonal matrix, \(p_A(t)=\prod_i(\lambda_i-t)\).</p>
   <p>For example, compute the characteristic polynomial of \(B=\begin{pmatrix}2&amp;3\\-3&amp;-2\end{pmatrix}\). The result is \(t^2+5\). Over \(\mathbb{R}\) it has no roots. Over \(\mathbb C\) it factors as \((t-i\sqrt5)(t+i\sqrt5)\) and has two distinct eigenvalues.</p>
+  <p><strong>Solution.</strong> The diagonal entries of \(B-tI_2\) are \(2-t\) and \(-2-t\). Their product is \(t^2-4\). The product of the off-diagonal entries is \(-9\), so subtracting it gives \(t^2+5\).</p>
   <h2 id="algebraic-and-geometric-multiplicity">Algebraic and Geometric Multiplicity</h2>
   <p>The algebraic multiplicity \(m_a(\lambda)\) is the exponent of the factor \(t-\lambda\) in the characteristic polynomial. The geometric multiplicity \(m_g(\lambda)\) is \(\dim V_\lambda\). We have \(1\le m_g(\lambda)\le m_a(\lambda)\). To see this, extend a basis of \(V_\lambda\) to a basis of \(V\). In that basis the matrix has a block \(\lambda I_{m_g(\lambda)}\) in the upper left and a zero block below it. The determinant of \(A-tI_n\) therefore contains the factor \((\lambda-t)^{m_g(\lambda)}\).</p>
   <h2 id="eigenspaces-for-distinct-eigenvalues-form-a-direct-sum">Eigenspaces for Distinct Eigenvalues Form a Direct Sum</h2>
@@ -182,12 +173,17 @@ B=M^{-1}AM\\[.4em]
 \]
   </div>
   <p>find a diagonal matrix \(D\) and an invertible matrix \(P\) such that \(A=PDP^{-1}\).</p>
-  <p><strong>Note.</strong> \(p_A(t)=-(t+6)(t+3)(t-3)\). One choice is \(D=\operatorname{diag}(-6,-3,3)\) and</p>
+  <p><strong>Solution.</strong> The characteristic polynomial is \(-(t+6)(t+3)(t-3)\). Solving \((A-\lambda I_3)v=0\) gives the following relations. For \(\lambda=-6\), \(y=-2x\) and \(z=x\). For \(\lambda=-3\), \(y=-x\) and \(z=0\). For \(\lambda=3\), \(y=0\) and \(z=2x\).</p>
+  <p>Choose one eigenvector from each line and use them as columns of \(P\) in the same order as the diagonal entries of \(D\).</p>
   <div class="exercise-equation">
-\[P=\begin{pmatrix}1&amp;-1&amp;1\\-2&amp;1&amp;0\\1&amp;0&amp;2\end{pmatrix}.
-
+\[
+\begin{gathered}
+D=\operatorname{diag}(-6,-3,3),\\[.4em]
+P=\begin{pmatrix}1&amp;-1&amp;1\\-2&amp;1&amp;0\\1&amp;0&amp;2\end{pmatrix}.
+\end{gathered}
 \]
-  </div>
+</div>
+  <p>Distinct eigenvalues give independent columns, so \(P\) is invertible. Column by column, \(AP=PD\), hence \(A=PDP^{-1}\).</p>
   </li>
   </ol>
   </section>
@@ -211,7 +207,7 @@ v_1\ne0.
 
 \]
   </div>
-  <p>Then \(p_A(t)=(1-t)(2-t)^2\), \(V_1=\langle(2,-1,2)\rangle\), and \(V_2=\langle(1,0,1)\rangle\). The matrix fails the diagonalizability criterion because \(m_g(2)=1&lt;m_a(2)=2\).</p>
+  <p><strong>Solution.</strong> Then \(p_A(t)=(1-t)(2-t)^2\), \(V_1=\langle(2,-1,2)\rangle\), and \(V_2=\langle(1,0,1)\rangle\). The matrix fails the diagonalizability criterion because \(m_g(2)=1&lt;m_a(2)=2\).</p>
   <p>Set \(v_1=(2,-1,2)^T\) and \(v_2=(1,0,1)^T\). Find \(v_3\) by solving \((A-2I_3)v_3=v_2\).</p>
   <div class="exercise-equation">
 \[
@@ -236,7 +232,7 @@ J=\begin{pmatrix}1&amp;0&amp;0\\0&amp;2&amp;1\\0&amp;0&amp;2\end{pmatrix}.
   <div class="exercise-equation">
 \[A=\begin{pmatrix}0&amp;-2&amp;-4\\-1&amp;0&amp;-2\\2&amp;3&amp;6\end{pmatrix}\]
   </div>
-  <p>We have \(p_A(t)=(2-t)^3\) and \(\dim\ker(A-2I_3)=1\), so there is one block of order \(3\). To obtain a chain, start from \(v_3=(1,0,0)^T\).</p>
+  <p><strong>Solution.</strong> We have \(p_A(t)=(2-t)^3\) and \(\dim\ker(A-2I_3)=1\), so there is one block of order \(3\). To obtain a chain, start from \(v_3=(1,0,0)^T\).</p>
   <div class="exercise-equation">
 \[
 \begin{gathered}

@@ -15,7 +15,6 @@ date: 2026-12-07
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
 <div class="content-box linear-algebra-intro">
 <h1>Linear Systems and Gaussian Elimination</h1>
-<p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
   <ul>
     <li><a href="#rank-of-a-matrix">Rank of a Matrix</a></li>
@@ -75,7 +74,7 @@ date: 2026-12-07
 
 \]
   </div>
-  <p><strong>Note.</strong> No solution.</p>
+  <p><strong>Solution.</strong> The first equation gives \(x_1-2x_2=-2\). Substituting into the second gives \(x_3=1\), while the third gives \(x_3=0\). The system is inconsistent.</p>
   </li>
   <li>
   <p>Find the rank of</p>
@@ -84,7 +83,7 @@ date: 2026-12-07
 
 \]
   </div>
-  <p><strong>Note.</strong> 3</p>
+  <p><strong>Solution.</strong> Swap the first two rows. Subtract the new first row from the fourth and add the new second row to the third. The last two rows are now both \((0,0,3,2)\). Subtracting one from the other leaves three pivots, so the rank is \(3\).</p>
   </li>
   <li>
   <p>Solve</p>
@@ -98,7 +97,17 @@ x_1+x_2+x_3+x_4+x_5=-2\\
 
 \]
   </div>
-  <p><strong>Note.</strong> There are infinitely many solutions with two free parameters.</p>
+  <p><strong>Solution.</strong> Subtract the first equation from the second to get \(x_4+2x_5=-6\). Subtract the third from the first to get \(x_2+2x_3=6\). The fourth equation is redundant, since adding twice the first and once the third to it gives the negative of \(x_4+2x_5=-6\).</p>
+  <p>Set \(x_3=s\) and \(x_5=t\). Substitution into the first equation gives \(x_1=s+t-2\). The solution is</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+x_1=s+t-2,\qquad x_2=6-2s,\\
+x_3=s,\qquad x_4=-6-2t,\qquad x_5=t,
+\quad s,t\in\mathbb R.
+\end{gathered}
+\]
+</div>
   </li>
   <li>
   <p>Solve the system for each value of the parameter \(a\in\mathbb{R}\).</p>
@@ -110,7 +119,9 @@ x_1-x_2+ax_3+2x_4=0\\
 x_1-x_2-ax_3+4x_4=2
 \end{cases}.\]
   </div>
-  <p><strong>Note.</strong> If \(a\ne-1\) and \(a\ne0\), there is one solution. If \(a=-1\), the solution set has one free parameter. If \(a=0\), there is no solution.</p>
+  <p><strong>Solution.</strong> Add the first equation to the second, and subtract the first from the fourth and divide by \(2\). These give \(-ax_3+(a+2)x_4=1\) and \(-ax_3+x_4=1\). Their difference is \((a+1)x_4=0\).</p>
+  <p>If \(a=0\), these equations require both \(x_4=1/2\) and \(x_4=1\), so there is no solution. If \(a=-1\), set \(x_4=s\). Then \(x_3=1-s\), and the third and first equations give \(x_2=1-3s\) and \(x_1=2-6s\).</p>
+  <p>For every other \(a\), we have \(x_4=0\) and \(x_3=-1/a\). Substituting back gives \(x_2=-1/a\) and \(x_1=(a-1)/a\).</p>
   </li>
   </ol>
   <h3>Further Exercises on Systems and Rank</h3>
@@ -136,7 +147,9 @@ x_1-x_2-ax_3+4x_4=2
   <p>Solve \(Ax=v\) with \(v=(1,1,2)\).</p>
   </li>
   </ol>
-  <p><strong>Note.</strong> \(\operatorname{rk}(A)=2\) if \(t=5\), and \(3\) otherwise. The matrix represents a map from \(\mathbb{R}^4\) to \(\mathbb{R}^3\).</p>
+  <p><strong>Solution.</strong> Replace \(R_3\) by \(R_3-3R_1+R_2\). The new third row is \((0,0,t-5,0)\), while the first two columns are independent. The rank is \(2\) at \(t=5\) and \(3\) otherwise.</p>
+  <p>At \(t=5\) the first two columns, \((1,2,1)\) and \((1,0,3)\), form a basis of \(U\). Both satisfy \(3y_1-y_2-y_3=0\), which is therefore a Cartesian equation of \(U\). Reducing the first two equations of \(Ax=0\) gives \(x_1=-x_3/2-x_4\) and \(x_2=-3x_3/2-2x_4\). A basis of the kernel is \((-1,-3,2,0),\,(-1,-2,0,1)\).</p>
+  <p>The vector \((1,1,2)\) is half the sum of the first two columns, so \(x_0=(1/2,1/2,0,0)\) is one solution of \(Ax=v\). All solutions are \(x_0+\ker A\).</p>
   </li>
   <li>
   <p>Given the linear map \(f_t\colon\mathbb{R}^3\to\mathbb{R}^3\) defined by</p>
@@ -149,7 +162,13 @@ x_1-x_2-ax_3+4x_4=2
 \]
   </div>
   <p>determine the set \(f_t^{-1}((1,0,1))\) as \(t\in\mathbb{R}\) varies.</p>
-  <p><strong>Note.</strong> The determinant of the matrix is \(4(t+6)\). For \(t=-6\), the second row is three times the first row plus the third, while \(0\ne3\cdot1+1\). The system is inconsistent. For \(t\ne-6\) the solution is \(\dfrac{(3t+2,\;7t-6,\;-16)}{4(t+6)}\).</p>
+  <p><strong>Solution.</strong> The third equation gives \(x_2=3x_1-1/2\), and the first then gives \(x_1=x_3+3/4\). Substituting into the second equation gives \((t+6)x_3=-4\).</p>
+  <p>For \(t=-6\) the preimage is empty. Otherwise \(x_3=-4/(t+6)\), and substituting back gives the single preimage point</p>
+  <div class="exercise-equation">
+\[
+\frac{(3t+2,\;7t-6,\;-16)}{4(t+6)}.
+\]
+</div>
   </li>
   </ol>
   </section>
