@@ -89,36 +89,52 @@ $$
 **Solution.**
 
 Each branch is continuous away from the joining points. The possible exceptional points are:
+
 $$
 A=\left\{0,\frac\pi6,\frac\pi2\right\}.
 $$
-At zero:
+
+#### At zero
+
 $$
 \lim_{x\to0^-}\left(\frac23-x\right)=\frac23.
 $$
+
 $$
 \lim_{x\to0^+}\frac{\sin2x}{\sin3x}
 =\lim_{x\to0^+}\frac{2x}{3x}\frac{\sin2x/(2x)}{\sin3x/(3x)}=\frac23.
 $$
-Since f(0) = 0, this is removable. At π/6:
+
+Since f(0) = 0, this is a removable discontinuity.
+
+#### At π/6
+
 $$
 \lim_{x\to(\pi/6)^-}\frac{\sin2x}{\sin3x}=\frac{\sqrt3}{2}.
 $$
+
 $$
 \lim_{x\to(\pi/6)^+}\cos x=\frac{\sqrt3}{2}.
 $$
-The statement assigns no value at π/6. Thus this point is a removable hole; assigning √3/2 makes the extension continuous. At π/2:
+
+The statement assigns no value at π/6. Thus this point is a removable hole; assigning √3/2 makes the extension continuous.
+
+#### At π/2
+
 $$
-\lim_{x\to(\pi/2)^-}\cos x=0,\qquad
+\begin{gathered}
+\lim_{x\to(\pi/2)^-}\cos x=0,\\[.45em]
 \lim_{x\to(\pi/2)^+}1=1.
+\end{gathered}
 $$
+
 This is a jump.
 
 
 **Final result**
 
 $$
-0,\ \pi/6:\ \text{removable};\qquad\pi/2:\ \text{jump}.
+\begin{gathered}0,\ \pi/6:\ \text{removable};\\[.35em]\pi/2:\ \text{jump}.\end{gathered}
 $$
 
 </div>
@@ -144,21 +160,27 @@ $$
 **Solution.**
 
 The function is continuous away from zero. From the right, use the fundamental limits:
+
 $$
 \lim_{x\to0^+}\frac{\sin x\log(1+x)}{x^2}
 =\lim_{x\to0^+}\frac{\sin x}{x}\frac{\log(1+x)}x=1.
 $$
+
 From the left the original difference has the indeterminate form ∞ − ∞. Rewrite it as:
+
 $$
 \frac1{\sqrt{-x}}-\sqrt{1-\frac1x}
 =\frac{1-\sqrt{1-x}}{\sqrt{-x}}.
 $$
+
 L'Hôpital's rule gives:
+
 $$
 \lim_{x\to0^-}\frac{1-\sqrt{1-x}}{\sqrt{-x}}
 =\lim_{x\to0^-}\frac{1/(2\sqrt{1-x})}{-1/(2\sqrt{-x})}
 =-\lim_{x\to0^-}\sqrt{\frac{-x}{1-x}}=0.
 $$
+
 The finite one-sided limits differ.
 
 **Final result**
@@ -185,19 +207,25 @@ $$
 **Solution.**
 
 The domain excludes zero and the zero of the denominator:
+
 $$
 D=\mathbb R\setminus\left\{0,\frac1{\log2}\right\}.
 $$
+
 At zero:
+
 $$
 \lim_{x\to0^-}\frac1{2-e^{1/x}}=\frac12,
 \qquad\lim_{x\to0^+}\frac1{2-e^{1/x}}=0.
 $$
+
 This is jump-type limiting behavior. Put c = 1/log 2. When x approaches c from the left, e¹ᐟˣ > 2; from the right it is less than 2. Therefore:
+
 $$
 \lim_{x\to c^-}f(x)=-\infty,\qquad
 \lim_{x\to c^+}f(x)=+\infty.
 $$
+
 The second excluded point is an infinite discontinuity.
 
 **Final result**
@@ -224,19 +252,25 @@ $$
 **Solution.**
 
 The logarithm requires x ≠ 0. The denominator vanishes when log(x²) = −1:
+
 $$
 D=\mathbb R\setminus\left\{0,-\frac1{\sqrt e},\frac1{\sqrt e}\right\}.
 $$
+
 At zero divide numerator and denominator by log(x²):
+
 $$
 \lim_{x\to0}\frac{\log(x^2)-1}{\log(x^2)+1}
 =\lim_{x\to0}\frac{1-1/\log(x^2)}{1+1/\log(x^2)}=1.
 $$
+
 Zero is a removable hole. At the positive excluded point:
+
 $$
 \lim_{x\to(1/\sqrt e)^-}f(x)=+\infty,
 \qquad\lim_{x\to(1/\sqrt e)^+}f(x)=-\infty.
 $$
+
 The function is even, so the negative excluded point is also an infinite discontinuity, with the one-sided signs reversed.
 
 **Final result**

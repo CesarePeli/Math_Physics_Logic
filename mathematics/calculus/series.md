@@ -119,19 +119,25 @@ Either of the following coefficient limits, when it exists (the ratio requires e
 ## Fourier Series
 
 For a periodic function, the Fourier expansion has the form
+
 $$
 \frac{a_0}{2}+\sum_{n=1}^\infty\bigl(a_n\cos(nx)+b_n\sin(nx)\bigr).
 $$
+
 For a function integrable on [−π,π], the coefficients are determined by the following three formulas:
+
 $$
 a_0=\frac1\pi\int_{-\pi}^{\pi}f(x)\,dx,
 $$
+
 $$
 a_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\cos(nx)\,dx\quad(n\ge1),
 $$
+
 $$
 b_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\sin(nx)\,dx\quad(n\ge1).
 $$
+
 These formulas define the coefficients; they alone do not guarantee pointwise or uniform convergence to f.
 
 </div>

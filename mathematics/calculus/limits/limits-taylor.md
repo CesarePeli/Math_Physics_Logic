@@ -174,13 +174,17 @@ $$
 **Solution.**
 
 Expand numerator and denominator to third order:
+
 $$
 \sin x-\frac x2+x^3=\frac x2+\frac56x^3+o(x^3).
 $$
+
 $$
 \tan x-1+\cos x=x-\frac{x^2}{2}+\frac{x^3}{3}+o(x^3).
 $$
+
 Factor x in both expressions:
+
 $$
 \frac{\frac12+\frac56x^2+o(x^2)}{1-\frac x2+\frac{x^2}{3}+o(x^2)}\longrightarrow\frac12.
 $$
@@ -209,11 +213,13 @@ $$
 **Solution.**
 
 The linear terms cancel:
+
 $$
 \sinh x-\sin x
 =\left(x+\frac{x^3}{6}+o(x^3)\right)
 -\left(x-\frac{x^3}{6}+o(x^3)\right).
 $$
+
 $$
 \frac{\sinh x-\sin x}{x^3}=\frac{x^3/3+o(x^3)}{x^3}\longrightarrow\frac13.
 $$
@@ -242,14 +248,17 @@ $$
 **Solution.**
 
 Use the quadratic terms before taking the fourth power:
+
 $$
 2+\cos(3x)-3\cosh x
 =2+1-\frac92x^2-3-\frac32x^2+o(x^2)
 =-6x^2+o(x^2).
 $$
+
 $$
 \log(1+x^2)=x^2-\frac{x^4}{2}+o(x^4).
 $$
+
 $$
 \frac{(-6x^2+o(x^2))^4}{x^2-x^4/2+o(x^4)}
 =\frac{6^4x^8+o(x^8)}{x^2(1-x^2/2+o(x^2))}\longrightarrow0.
@@ -280,17 +289,22 @@ $$
 **Solution.**
 
 The base is positive near zero. Write the expression as an exponential:
+
 $$
 (\log(1+x)+\cos^2x)^{1/x}
 =\exp\!\left(\frac{\log(\log(1+x)+\cos^2x)}{x}\right).
 $$
+
 $$
 \log(1+x)+\cos^2x=1+x+o(x).
 $$
+
 The composition rule for little-o terms gives:
+
 $$
 \log(1+x+o(x))=x+o(x)+o(x+o(x))=x+o(x).
 $$
+
 $$
 \frac{\log(\log(1+x)+\cos^2x)}x\longrightarrow1.
 $$
@@ -319,19 +333,24 @@ $$
 **Solution.**
 
 Set h = x − 1 > 0. Expand the two radicals to the same order:
+
 $$
 \sin\sqrt h=\sqrt h-\frac{h^{3/2}}6+o(h^{3/2}).
 $$
+
 $$
 \log(1+h)=h-\frac{h^2}{2}+o(h^2).
 $$
+
 $$
 \sqrt{\log(1+h)}=\sqrt h\left(1-\frac h2+o(h)\right)^{1/2}.
 $$
+
 $$
 \sqrt{\log(1+h)}=\sqrt h\left(1-\frac h4+o(h)\right)
 =\sqrt h-\frac{h^{3/2}}4+o(h^{3/2}).
 $$
+
 $$
 \frac{\sin\sqrt h-\sqrt{\log(1+h)}}h
 =\frac{h^{3/2}/12+o(h^{3/2})}h
@@ -363,19 +382,25 @@ $$
 **Solution.**
 
 Expand both factors and the logarithm to third order:
+
 $$
 \sin(2x)=2x-\frac43x^3+o(x^3).
 $$
+
 $$
 e^{-x}=1-x+\frac{x^2}{2}-\frac{x^3}{6}+o(x^3).
 $$
+
 $$
 \log(1+2x)=2x-2x^2+\frac83x^3+o(x^3).
 $$
+
 $$
 \sin(2x)e^{-x}=2x-2x^2+x^3-\frac43x^3+o(x^3).
 $$
+
 Subtracting cancels the first two orders:
+
 $$
 \frac{\sin(2x)e^{-x}-\log(1+2x)}{x^3}
 =\frac{-3x^3+o(x^3)}{x^3}\longrightarrow-3.
@@ -405,21 +430,27 @@ $$
 **Solution.**
 
 Expand the exponential at the composite argument x − x²:
+
 $$
 e^{x-x^2}=1+x-x^2+\frac{(x-x^2)^2}{2}+\frac{(x-x^2)^3}{6}+o(x^3).
 $$
+
 $$
 e^{x-x^2}=1+x-\frac{x^2}{2}-\frac56x^3+o(x^3).
 $$
+
 $$
 \log(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}+o(x^3).
 $$
+
 $$
 e^{x-x^2}-\log(1+x)-1=-\frac76x^3+o(x^3).
 $$
+
 $$
 x-\sin x=\frac{x^3}{6}+o(x^3).
 $$
+
 $$
 \frac{-7x^3/6+o(x^3)}{x^3/6+o(x^3)}\longrightarrow-7.
 $$
@@ -448,15 +479,19 @@ $$
 **Solution.**
 
 Factor the constant exponential and use the tangent expansion:
+
 $$
 5^{1+\tan^2x}-5=5\left(e^{(\log5)\tan^2x}-1\right).
 $$
+
 $$
 e^{(\log5)\tan^2x}-1=(\log5)\tan^2x+o(\tan^2x).
 $$
+
 $$
 \tan^2x=x^2+o(x^2),\qquad1-\cos x=\frac{x^2}{2}+o(x^2).
 $$
+
 $$
 \frac{5(\log5)x^2+o(x^2)}{x^2/2+o(x^2)}\longrightarrow10\log5.
 $$
@@ -485,15 +520,18 @@ $$
 **Solution.**
 
 Square the sine expansion before subtracting:
+
 $$
 \sin^2x=\left(x-\frac{x^3}{6}+o(x^3)\right)^2
 =x^2-\frac{x^4}{3}+o(x^4).
 $$
+
 $$
 e^x-\cos x
 =1+x+\frac{x^2}{2}+o(x^2)-1+\frac{x^2}{2}+o(x^2)
 =x+x^2+o(x^2).
 $$
+
 $$
 \frac{x^2-\sin^2x}{x^3(e^x-\cos x)}
 =\frac{x^4/3+o(x^4)}{x^4+x^5+o(x^5)}\longrightarrow\frac13.
@@ -523,18 +561,22 @@ $$
 **Solution.**
 
 Put y = x − 1, so x = 1 + y:
+
 $$
 \frac{x}{x-1}-\frac1{\log x}
 =\frac{(1+y)\log(1+y)-y}{y\log(1+y)}.
 $$
+
 $$
 \log(1+y)=y-\frac{y^2}{2}+o(y^2).
 $$
+
 $$
 (1+y)\log(1+y)-y
 =y+y^2-\frac{y^2}{2}+o(y^2)-y
 =\frac{y^2}{2}+o(y^2).
 $$
+
 $$
 \frac{y^2/2+o(y^2)}{y^2(1-y/2+o(y))}\longrightarrow\frac12.
 $$

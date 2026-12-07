@@ -116,22 +116,30 @@ $$
 **Solution.**
 
 Away from zero both branches are smooth. On the left:
+
 $$
 \lim_{x\to0^-}(x^3+2x^4)=0.
 $$
+
 On the right use the logarithm expansion:
+
 $$
 \log(1+x^3)=x^3-\frac{x^6}{2}+o(x^6).
 $$
+
 $$
 \frac{\log(1+x^3)-x^3}{\sqrt x}
 =x^{11/2}\left(-\frac12+\frac{o(x^6)}{x^6}\right)\longrightarrow0.
 $$
+
 Thus f is continuous at zero. For differentiability:
+
 $$
 \lim_{x\to0^-}\frac{x^3+2x^4}x=0.
 $$
+
 Reuse the previous expansion on the right:
+
 $$
 \frac{\log(1+x^3)-x^3}{x\sqrt x}
 =x^{9/2}\left(-\frac12+\frac{o(x^6)}{x^6}\right)\longrightarrow0.
@@ -165,21 +173,27 @@ $$
 **Solution.**
 
 Away from zero the branches are smooth. At zero the right-hand limit is zero. For the left-hand limit:
+
 $$
 \cos x-\cos3x
 =1-\frac{x^2}{2}+o(x^2)-1+\frac92x^2+o(x^2)
 =4x^2+o(x^2).
 $$
+
 $$
 \lim_{x\to0^-}\frac{\cos x-\cos3x}x=0=f(0).
 $$
+
 The function is continuous. The derivative limits are:
+
 $$
 f'_+(0)=\lim_{x\to0^+}\frac{x^2+x}x=1.
 $$
+
 $$
 f'_-(0)=\lim_{x\to0^-}\frac{\cos x-\cos3x}{x^2}=4.
 $$
+
 The distinct finite one-sided derivatives establish a corner at zero.
 
 **Final result**
@@ -210,19 +224,25 @@ $$
 **Solution.**
 
 The function is continuous and differentiable away from zero. Rewrite the positive branch:
+
 $$
 x^{x\log x}=e^{x(\log x)^2}.
 $$
+
 $$
 \lim_{x\to0^+}x(\log x)^2=0,
 \qquad\lim_{x\to0^+}x^{x\log x}=1=f(0).
 $$
+
 The left branch is constantly one, so f is continuous. The left derivative is zero. On the right:
+
 $$
 \frac{x^{x\log x}-1}x
 =\frac{e^{x(\log x)^2}-1}{x(\log x)^2}(\log x)^2.
 $$
+
 The first factor tends to one and the second to +∞:
+
 $$
 f'_-(0)=0,\qquad f'_+(0)=+\infty.
 $$
@@ -255,18 +275,23 @@ $$
 **Solution.**
 
 The only joining point is one. The branch limits are:
+
 $$
 \lim_{x\to1^-}(e^{x-1}+a)=1+a,
 \qquad\lim_{x\to1^+}(bx^2+1)=1+b=f(1).
 $$
+
 Thus continuity holds exactly when a = b. If a ≠ b, differentiability is impossible. Assuming a = b:
+
 $$
 f'_-(1)=\lim_{x\to1^-}\frac{e^{x-1}-1}{x-1}=1.
 $$
+
 $$
 f'_+(1)=\lim_{x\to1^+}\frac{a(x^2-1)}{x-1}
 =\lim_{x\to1^+}a(x+1)=2a.
 $$
+
 These agree exactly for a = b = 1/2. With a = b ≠ 1/2 the function is continuous but has a corner.
 
 **Final result**
@@ -298,28 +323,36 @@ $$
 **Solution.**
 
 The branches are C∞ away from zero. Their limits at zero are a on the left and one on the right, while f(0) = 1. If a ≠ 1 the function is not even C⁰. Assume a = 1. The difference quotients satisfy:
+
 $$
 \lim_{x\to0^-}\frac{x^2+1-1}{x}=0.
 $$
+
 $$
 \lim_{x\to0^+}\frac{e^{x^2\sin2x}-1}x
 =\lim_{x\to0^+}\frac{e^{x^2\sin2x}-1}{x^2\sin2x}\,x\sin2x=0.
 $$
+
 Hence f′(0) = 0. The complete derivative is:
+
 $$
 f'(x)=\begin{cases}
 (2x\sin2x+2x^2\cos2x)e^{x^2\sin2x},&x>0,\\
 0,&x=0,\\2x,&x<0.
 \end{cases}
 $$
+
 Both one-sided limits of f′ are zero, so f belongs to C¹. For the second derivative at zero:
+
 $$
 \lim_{x\to0^+}\frac{f'(x)-f'(0)}x
 =\lim_{x\to0^+}(2\sin2x+2x\cos2x)e^{x^2\sin2x}=0.
 $$
+
 $$
 \lim_{x\to0^-}\frac{f'(x)-f'(0)}x=\lim_{x\to0^-}\frac{2x}x=2.
 $$
+
 The second derivative does not exist.
 
 **Final result**
@@ -350,19 +383,24 @@ $$
 **Solution.**
 
 The branches are smooth away from zero. Continuity at zero requires:
+
 $$
 \lim_{x\to0^-}\frac1{1-x}=1,
 \qquad\lim_{x\to0^+}(xe^{ax}+b)=b.
 $$
+
 Thus b = 1. With this value, the one-sided difference quotients are:
+
 $$
 f'_-(0)=\lim_{x\to0^-}\frac{1/(1-x)-1}x
 =\lim_{x\to0^-}\frac1{1-x}=1.
 $$
+
 $$
 f'_+(0)=\lim_{x\to0^+}\frac{xe^{ax}+1-1}x
 =\lim_{x\to0^+}e^{ax}=1.
 $$
+
 No restriction on a is necessary.
 
 **Final result**
@@ -394,18 +432,24 @@ $$
 **Solution.**
 
 The branches are smooth away from zero. Their limits agree with f(0) = 0 exactly when c = 0. Under that condition:
+
 $$
 f'_+(0)=\lim_{x\to0^+}\frac{\log(1+x)}x=1,
 \qquad f'_-(0)=\lim_{x\to0^-}(ax+b)=b.
 $$
+
 Thus if b ≠ 1 the largest regularity order is zero. If b = 1, f′(0) = 1 and:
+
 $$
 f'(x)=\begin{cases}1/(1+x),&x>0,\\1,&x=0,\\2ax+1,&x<0.\end{cases}
 $$
+
 Both limits of f′ are one, so f is C¹. The next one-sided derivatives are:
+
 $$
 f''_+(0)=-1,\qquad f''_-(0)=2a.
 $$
+
 They agree if a = −1/2. In this case f″ is continuous at zero, but the third derivatives are two on the right and zero on the left.
 
 

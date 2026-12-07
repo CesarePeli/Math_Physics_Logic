@@ -73,18 +73,23 @@ $$
 **Solution.**
 
 The integrand has an interior logarithmic singularity at x = 1. Split there:
+
 $$
 I=\int_{1/e}^1\frac{\log(-\log x)}x\,dx
 +\int_1^e\frac{\log(\log x)}x\,dx.
 $$
+
 In the first part use t = −log x and dt = −dx/x; in the second use t = log x and dt = dx/x. Both become the same convergent improper integral:
+
 $$
 \int_{1/e}^1\frac{\log(-\log x)}x\,dx
 =-\int_1^0\log t\,dt=\int_0^1\log t\,dt.
 $$
+
 $$
 \int_1^e\frac{\log(\log x)}x\,dx=\int_0^1\log t\,dt.
 $$
+
 $$
 I=2\lim_{a\to0^+}\left[t\log t-t\right]_a^1
 =2\lim_{a\to0^+}(-1-a\log a+a).
@@ -114,10 +119,12 @@ $$
 **Solution.**
 
 Use absolute comparison, as in the source:
+
 $$
 0\le\left|\frac{\sin x}{x\sqrt{x+1}}\right|
 \le\frac1{x\sqrt{x+1}}\le\frac1{x^{3/2}},\qquad x\ge1.
 $$
+
 The last inequality uses √(x+1) ≥ √x. The comparison integral converges because 3/2 > 1. Therefore the original function is integrable in the improper sense, in fact absolutely.
 
 
@@ -145,15 +152,19 @@ $$
 **Solution.**
 
 Factor the radicand:
+
 $$
 1-x^3=(1-x)(1+x+x^2).
 $$
+
 For 0 ≤ x < 1:
+
 $$
 0\le\frac1{\sqrt{1-x^3}}
 =\frac1{\sqrt{1-x}\sqrt{1+x+x^2}}
 \le\frac1{\sqrt{1-x}}.
 $$
+
 The inequality uses √(1+x+x²) ≥ 1. The comparison integral at the endpoint converges since 1/2 < 1.
 
 
@@ -181,31 +192,42 @@ $$
 **Solution.**
 
 First check convergence by comparing with 1/x²:
+
 $$
 \lim_{x\to\infty}\frac{1/(x\sqrt{x^2-1})}{1/x^2}
 =\lim_{x\to\infty}\sqrt{\frac{x^2}{x^2-1}}=1.
 $$
+
 Keep the source's Euler substitution:
+
 $$
 \sqrt{x^2-1}=x+t,\qquad x=-\frac{t^2+1}{2t}.
 $$
+
 $$
 dx=-\frac{t^2-1}{2t^2}\,dt,
 \qquad\sqrt{x^2-1}=\frac{t^2-1}{2t}.
 $$
+
 Substitute the displayed expressions for x, the square root, and dx. The negative sign in x cancels the negative sign in dx, while the factors t²−1 and 2t cancel algebraically:
+
 $$
 \int\frac{dx}{x\sqrt{x^2-1}}=2\int\frac{dt}{1+t^2}=2\arctan t+C.
 $$
+
 The lower endpoint is t = √3 − 2. At the upper endpoint:
+
 $$
 t=\sqrt{b^2-1}-b=-\frac1{\sqrt{b^2-1}+b}\longrightarrow0^-.
 $$
+
 Thus:
+
 $$
 I=2\lim_{b\to\infty}\left[\arctan t\right]_{\sqrt3-2}^{\sqrt{b^2-1}-b}
 =-2\arctan(\sqrt3-2).
 $$
+
 Since √3 − 2 = −tan(π/12), the result is π/6.
 
 
@@ -233,10 +255,12 @@ $$
 **Solution.**
 
 Compare with x⁻³ᐟ⁴ at zero. The ratio factors into two fundamental limits:
+
 $$
 \lim_{x\to0^+}\frac{\log(1+x^{1/4})/(e^x-1)}{x^{-3/4}}
 =\lim_{x\to0^+}\frac{x}{e^x-1}\frac{\log(1+x^{1/4})}{x^{1/4}}=1.
 $$
+
 The integrand is continuous away from zero. The comparison integral at zero converges because 3/4 < 1.
 
 **Final result**
@@ -263,19 +287,25 @@ $$
 **Solution.**
 
 The integrand is continuous for x ≥ 3. Compute the primitive by Hermite decomposition:
+
 $$
 \frac{x+1}{(x-1)^2(x-2)}
 =-\frac3{x-1}+\frac3{x-2}-\frac2{(x-1)^2}.
 $$
+
 Equivalently, write the last term as the derivative of 2/(x−1). Matching coefficients gives A = −3, B = 3 and C = 2 in the source's notation. Hence:
+
 $$
 F(x)=3\log\frac{|x-2|}{|x-1|}+\frac2{x-1}.
 $$
+
 Keep the infinite upper endpoint:
+
 $$
 I=\lim_{b\to\infty}[F(x)]_3^b
 =\lim_{b\to\infty}\left(3\log\frac{b-2}{b-1}+\frac2{b-1}+3\log2-1\right).
 $$
+
 The first two terms tend to zero.
 
 **Final result**

@@ -132,13 +132,17 @@ $$
 **Solution.**
 
 Integrate by parts twice, as in the source:
+
 $$
 I=\int e^x\sin x\,dx=e^x\sin x-\int e^x\cos x\,dx.
 $$
+
 $$
 \int e^x\cos x\,dx=e^x\cos x+\int e^x\sin x\,dx.
 $$
+
 Substitution gives the original integral on both sides:
+
 $$
 I=e^x(\sin x-\cos x)-I,
 \qquad2I=e^x(\sin x-\cos x).
@@ -168,17 +172,22 @@ $$
 **Solution.**
 
 Write the integrand as a product of one and sin(log x):
+
 $$
 I=\left[x\sin(\log x)\right]_1^e-\int_1^e\cos(\log x)\,dx.
 $$
+
 Apply integration by parts to the remaining integral:
+
 $$
 \int_1^e\cos(\log x)\,dx
 =\left[x\cos(\log x)\right]_1^e+\int_1^e\sin(\log x)\,dx.
 $$
+
 $$
 I=e\sin1-e\cos1+1-I.
 $$
+
 $$
 2I=e(\sin1-\cos1)+1.
 $$
@@ -207,19 +216,25 @@ $$
 **Solution.**
 
 Put t = eˣ, with dx = dt/t; the bounds become one and e:
+
 $$
 I=\int_1^e t\log(1+t)\,dt
 =\left[\frac{t^2}{2}\log(1+t)\right]_1^e
 -\frac12\int_1^e\frac{t^2}{1+t}\,dt.
 $$
+
 Polynomial division yields:
+
 $$
 \frac{t^2}{1+t}=t-1+\frac1{t+1}.
 $$
+
 $$
 \int\frac{t^2}{1+t}\,dt=\frac{t^2}{2}-t+\log(1+t)+C.
 $$
+
 Evaluate all terms at the endpoints:
+
 $$
 I=\frac{e^2}{2}\log(1+e)-\frac{\log2}{2}
 -\frac12\left[\frac{t^2}{2}-t+\log(1+t)\right]_1^e.
@@ -250,14 +265,18 @@ $$
 **Solution.**
 
 The half-angle formula gives:
+
 $$
 \int\sin^2x\,dx=\frac x2-\frac{\sin2x}{4}+C.
 $$
+
 Integrate by parts with this primitive:
+
 $$
 I=\left[\frac{x^2}{2}-\frac{x\sin2x}{4}\right]_0^{\pi/2}
 -\int_0^{\pi/2}\left(\frac x2-\frac{\sin2x}{4}\right)dx.
 $$
+
 $$
 I=\frac{\pi^2}{8}-\left[\frac{x^2}{4}+\frac{\cos2x}{8}\right]_0^{\pi/2}
 =\frac{\pi^2}{8}-\frac{\pi^2}{16}+\frac14.
@@ -287,20 +306,26 @@ $$
 **Solution.**
 
 Use the logarithm rule and substitute t = 1 − x:
+
 $$
 I=\frac12\int_0^1x^2\log(1-x)\,dx
 =\frac12\int_0^1(1-t)^2\log t\,dt.
 $$
+
 This is improper at t = 0. Integration by parts gives the primitive:
+
 $$
 \int(1-t)^2\log t\,dt
 =-\frac{(1-t)^3}{3}\log t+\frac13\int\frac{(1-t)^3}{t}\,dt.
 $$
+
 $$
 F(t)=-\frac{(1-t)^3}{3}\log t+\frac{\log t}{3}
 -\frac{t^3}{9}-t+\frac{t^2}{2}.
 $$
+
 The logarithmic part is [1 − (1 − t)³] log t/3 and tends to zero at zero. All polynomial terms also tend to zero:
+
 $$
 I=\frac12\lim_{a\to0^+}[F(t)]_a^1
 =\frac12\left(-\frac19-1+\frac12\right).
@@ -330,23 +355,30 @@ $$
 **Solution.**
 
 Split the logarithm, retaining the source's link with the preceding exercise:
+
 $$
 I=\int_0^1x^2\log(1+x)\,dx-\int_0^1x^2\log(1-x)\,dx.
 $$
+
 From Exercise 5, the second integral equals −11/18. For the first, integrate by parts and divide the rational term:
+
 $$
 \int_0^1x^2\log(1+x)\,dx
 =\frac{\log2}{3}-\frac13\int_0^1\frac{x^3}{1+x}\,dx.
 $$
+
 $$
 \frac{x^3}{1+x}=x^2-x+1-\frac1{1+x}.
 $$
+
 $$
 \int_0^1x^2\log(1+x)\,dx
 =\frac{\log2}{3}-\frac13\left[\frac{x^3}{3}-\frac{x^2}{2}+x-\log(1+x)\right]_0^1
 =\frac{2\log2}{3}-\frac5{18}.
 $$
+
 Therefore:
+
 $$
 I=\frac{2\log2}{3}-\frac5{18}+\frac{11}{18}.
 $$

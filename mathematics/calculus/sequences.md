@@ -1279,15 +1279,19 @@ $$
 Find the limit of $$a_0=4,\quad a_{n+1}=\sqrt{(1+a_n)/2}.$$
 
 **Solution.** The radical is defined at every step. Indeed, \(1+a_0\ge0\), and if \(1+a_n\ge0\), then \(a_{n+1}\ge0\), giving the induction step. Since all terms are nonnegative, squaring the inequality for a decreasing step gives
+
 $$
 \sqrt{(1+a_n)/2}\le a_n
 \iff 1+a_n-2a_n^2\le0
 \iff a_n\le-1/2\ \text{or}\ a_n\ge1.
 $$
+
 The second interval is invariant. The initial value is 4, and \(a_n\ge1\) implies \(a_{n+1}=\sqrt{(1+a_n)/2}\ge1\). Thus the sequence decreases and stays between 1 and 4. Its limit satisfies
+
 $$
 \ell=\sqrt{(1+\ell)/2},\qquad 2\ell^2-\ell-1=0.
 $$
+
 Of the two roots, only **\(\ell=1\)** belongs to that interval.
 
 ### Exercise 12
@@ -1305,15 +1309,19 @@ If \(\alpha=-1\), the sequence is constant and its limit is **−1**.
 Find the limit of $$a_0=\tfrac34,\qquad a_{n+1}=\frac{2a_n^2+1}{4a_n}.$$
 
 **Solution.** Every term is positive by induction. Subtracting consecutive terms gives
+
 $$
 a_{n+1}-a_n=\frac{1-2a_n^2}{4a_n}.
 $$
+
 The numerator is nonpositive when \(a_n\le-\sqrt2/2\) or \(a_n\ge\sqrt2/2\). Positivity excludes the first interval. The initial value belongs to the second, and the induction step follows from
+
 $$
 a_{n+1}-\frac{\sqrt2}{2}
 =\frac{2a_n^2+1-2\sqrt2\,a_n}{4a_n}
 =\frac{(\sqrt2\,a_n-1)^2}{4a_n}\ge0.
 $$
+
 The decreasing sequence thus has a limit in \([\sqrt2/2,3/4]\). Passing to the limit gives \(4\ell^2=2\ell^2+1\), with roots \(\pm\sqrt2/2\). The interval selects **\(\ell=\sqrt2/2\)**.
 
 ### Exercise 14

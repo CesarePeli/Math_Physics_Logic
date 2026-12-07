@@ -166,23 +166,30 @@ $$
 **Solution.**
 
 The real domain is x < 0 or x > 2. Use the source's Euler substitution:
+
 $$
 \sqrt{x^2-2x}=x+t.
 $$
+
 Squaring and solving for x gives:
+
 $$
 x=-\frac{t^2}{2(1+t)},\qquad
 dx=-\frac{t^2+2t}{2(1+t)^2}\,dt.
 $$
+
 $$
 \sqrt{x^2-2x}=\frac{t^2+2t}{2(1+t)}.
 $$
+
 Substitute both factors:
+
 $$
 \int\frac{dx}{\sqrt{x^2-2x}}
 =-\int\frac{2(1+t)}{t^2+2t}\frac{t^2+2t}{2(1+t)^2}\,dt
 =-\int\frac{dt}{1+t}.
 $$
+
 $$
 -\int\frac{dt}{1+t}=-\log|1+t|+C.
 $$
@@ -211,12 +218,15 @@ $$
 **Solution.**
 
 First find a primitive. Set t = sin x, with dt = cos x dx, and use cos²x = 1 − sin²x:
+
 $$
 \int\frac{2\cos x}{5-4\cos^2x}\,dx
 =2\int\frac{dt}{1+4t^2}
 =\arctan(2t)+C.
 $$
+
 Restore the variable and evaluate the original bounds:
+
 $$
 \left[\arctan(2\sin x)\right]_0^{\pi/3}
 =\arctan\sqrt3-\arctan0.
@@ -246,20 +256,26 @@ $$
 **Solution.**
 
 Set t = sin x. First integrate the transformed rational function:
+
 $$
 \int\frac{\cos x}{\sin^2x-2\sin x}\,dx
 =\int\frac{dt}{t(t-2)}.
 $$
+
 Use partial fractions:
+
 $$
 \frac1{t(t-2)}=\frac At+\frac B{t-2},
 \qquad A+B=0,\quad-2A=1.
 $$
+
 $$
 A=-\frac12,\quad B=\frac12,
 \qquad F(t)=-\frac12\log|t|+\frac12\log|t-2|.
 $$
+
 The bounds in t are √2/2 and one:
+
 $$
 I=\left[-\frac12\log|\sin x|+\frac12\log|\sin x-2|\right]_{\pi/4}^{\pi/2}.
 $$
@@ -288,15 +304,19 @@ $$
 **Solution.**
 
 Factor x² as x¹ᐟ² x³ᐟ² and put t = x³ᐟ²:
+
 $$
 dt=\frac32\sqrt x\,dx,
 \qquad I=\frac23\int_0^1te^t\,dt.
 $$
+
 Integration by parts gives:
+
 $$
 \frac23\int te^t\,dt=\frac23\left(te^t-\int e^t\,dt\right)
 =\frac23e^t(t-1)+C.
 $$
+
 $$
 I=\left[\frac23e^{x^{3/2}}(x^{3/2}-1)\right]_0^1=\frac23.
 $$
@@ -325,15 +345,18 @@ $$
 **Solution.**
 
 For −1 < x < 1 choose x = sin t with −π/2 < t < π/2, so cos t > 0 and dx = cos t dt:
+
 $$
 \int\frac{x^3}{\sqrt{1-x^2}}\,dx
 =\int\frac{\sin^3t}{\cos t}\cos t\,dt
 =\int(1-\cos^2t)\sin t\,dt.
 $$
+
 $$
 \int\sin t\,dt+\int\cos^2t(-\sin t)\,dt
 =-\cos t+\frac{\cos^3t}{3}+C.
 $$
+
 $$
 -\sqrt{1-x^2}+\frac{(1-x^2)^{3/2}}3+C
 =-\frac{(2+x^2)\sqrt{1-x^2}}3+C.
@@ -364,15 +387,19 @@ $$
 **Solution.**
 
 First integrate by parts:
+
 $$
 I=\left[\sin x\log(1+\sin x)\right]_0^{\pi/2}
 -\int_0^{\pi/2}\frac{\sin x\cos x}{1+\sin x}\,dx.
 $$
+
 For the remaining primitive put t = sin x:
+
 $$
 \int\frac{\sin x\cos x}{1+\sin x}\,dx
 =\int\frac t{1+t}\,dt=t-\log|1+t|+C.
 $$
+
 $$
 I=\left[\sin x\log(1+\sin x)-\sin x+\log(1+\sin x)\right]_0^{\pi/2}.
 $$
