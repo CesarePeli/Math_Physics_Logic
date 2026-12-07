@@ -386,6 +386,7 @@ header nav a:hover,
   .series-recall p { margin: .75rem 0 1rem; }
   .series-recall .recall-equation { margin: 1rem 0 1.4rem; }
   .series-recall .recall-equation mjx-container[display="true"] > svg {
+    min-width: calc(var(--math-natural-width, 0px) * .9);
     max-width: 100%;
     height: auto;
   }
@@ -437,6 +438,7 @@ header nav a:hover,
 
 @media (max-width: 900px) {
   .content-box mjx-container.wrapped-equalities > svg {
+    min-width: calc(var(--math-natural-width, 0px) * .9);
     max-width: 100%;
     height: auto;
   }

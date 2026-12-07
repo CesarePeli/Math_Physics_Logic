@@ -36,18 +36,23 @@
     const marks = scanTopLevel(row);
     const relations = chainRelations(marks);
     const tabs = marks.filter(({token}) => token === '&');
-    if (relations.length < 2 || tabs.length > 1 ||
-        (tabs.length && tabs[0].index > relations[0].index)) {
+    if (tabs.length > 1 || (tabs.length && relations.length && tabs[0].index > relations[0].index)) {
       return row;
     }
     const breaks = overflow
-      ? relations.filter(({index}) => row.slice(0, index).replace('&', '').trim())
+      ? marks.filter(({token, index}) => {
+          const left = row.slice(0, index).replace('&', '').trimEnd();
+          const right = row.slice(index + token.length).trim();
+          return (relations.length >= 2 && left.trim() && relations.some(mark => mark.index === index)) ||
+            (separator.test(token) && /[,;]$/.test(left) && right && !right.startsWith('&'));
+        })
       : relations.filter(({token}) => token === '=').slice(1);
     if (!breaks.length) return row;
     const parts = [row.slice(0, breaks[0].index).trimEnd()];
     for (let i = 0; i < breaks.length; i++) {
-      const {index} = breaks[i];
-      parts.push((aligned ? '&' : '') + row.slice(index, breaks[i + 1]?.index).trim());
+      const {token, index} = breaks[i];
+      const start = index + (separator.test(token) ? token.length : 0);
+      parts.push((aligned ? '&' : '') + row.slice(start, breaks[i + 1]?.index).trim());
     }
     return parts.join('\\\\[.3em]\n');
   }
@@ -90,7 +95,15 @@
           wrappedItems.add(math);
         }
       }
-      if (wrappedItems.has(math) || math.typesetRoot.closest('.fit-equation')) math.typesetRoot.classList.add('wrapped-equalities');
+      const rendered = math.typesetRoot;
+      if (wrappedItems.has(math) || rendered.closest('.fit-equation')) {
+        rendered.classList.add('wrapped-equalities');
+      }
+      const svg = rendered.querySelector(':scope > svg');
+      const width = svg?.getAttribute('width');
+      if (width && /^\d+(?:\.\d+)?(?:ex|em)$/.test(width)) {
+        svg.style.setProperty('--math-natural-width', width);
+      }
     }
   });
   startup.ready = () => {

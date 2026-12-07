@@ -33,8 +33,10 @@ content_type: solved-exercises
 Let f map an open interval (a,b) to ℝ and let x₀ belong to that interval. The difference quotient at x₀ is the function:
 
 $$
-\theta:(a,b)\setminus\{x_0\}\longrightarrow\mathbb R,
-\qquad \theta(x)=\frac{f(x)-f(x_0)}{x-x_0}.
+\begin{gathered}
+\theta:(a,b)\setminus\{x_0\}\longrightarrow\mathbb R,\\[.4em]
+\theta(x)=\frac{f(x)-f(x_0)}{x-x_0}.
+\end{gathered}
 $$
 
 The function f is differentiable at x₀ if this quotient has a finite limit:
@@ -50,8 +52,11 @@ Differentiability implies continuity. Before studying a derivative at a joining 
 For a continuous function, a corner occurs when the one-sided difference quotients tend to two distinct finite numbers:
 
 $$
-f'_-(x_0)=c_1\in\mathbb R,\qquad f'_+(x_0)=c_2\in\mathbb R,
-\qquad c_1\ne c_2.
+\begin{gathered}
+f'_-(x_0)=c_1\in\mathbb R,\\[.4em]
+f'_+(x_0)=c_2\in\mathbb R,\\[.4em]
+c_1\ne c_2.
+\end{gathered}
 $$
 
 ### Cusps: Both Sign Configurations
@@ -59,13 +64,13 @@ $$
 For a function continuous at x₀, the one-sided difference quotients are infinite with opposite signs:
 
 $$
-f'_-(x_0)=-\infty,\qquad f'_+(x_0)=+\infty,
+\begin{gathered}f'_-(x_0)=-\infty,\\[.4em]f'_+(x_0)=+\infty,\end{gathered}
 $$
 
 or:
 
 $$
-f'_-(x_0)=+\infty,\qquad f'_+(x_0)=-\infty.
+\begin{gathered}f'_-(x_0)=+\infty,\\[.4em]f'_+(x_0)=-\infty.\end{gathered}
 $$
 
 ### Vertical Tangents: Both Sign Configurations
