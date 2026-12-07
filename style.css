@@ -434,3 +434,10 @@ header nav a:hover,
     margin-inline: 0;
   }
 }
+
+@media (max-width: 900px) {
+  .content-box mjx-container.wrapped-equalities > svg {
+    max-width: 100%;
+    height: auto;
+  }
+}

@@ -56,14 +56,24 @@
     return wrapped === tex ? tex : '\\begin{gathered}' + wrapped + '\\end{gathered}';
   }
 
+  const wrappedItems = new WeakSet();
   const startup = window.MathJax.startup = window.MathJax.startup || {};
+  startup.pageReady = () => MathJax.startup.defaultPageReady().then(() => {
+    for (const math of MathJax.startup.document.math) {
+      if (wrappedItems.has(math)) math.typesetRoot.classList.add('wrapped-equalities');
+    }
+  });
   startup.ready = () => {
     MathJax.startup.defaultReady();
     const tex = MathJax.startup.document.inputJax.find(input => input.name === 'TeX');
     if (!tex) return;
     tex.preFilters.add(({math}) => {
       if (math.display && window.matchMedia('(max-width: 900px)').matches) {
-        math.math = wrap(math.math);
+        const wrapped = wrap(math.math);
+        if (wrapped !== math.math) {
+          math.math = wrapped;
+          wrappedItems.add(math);
+        }
       }
     });
   };
