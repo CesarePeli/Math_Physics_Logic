@@ -30,12 +30,10 @@ last_modified_at: 2026-12-06
 
 Let n₀ be an integer and Pₙ a predicate defined for integers n≥n₀. If the base case holds and every valid case implies the next, then all cases hold:
 
-$$
-\begin{gathered}
+<div class="fit-equation" markdown="0">\[\begin{gathered}
 P_{n_0},\quad \forall n\ge n_0:\ (P_n\Rightarrow P_{n+1})\\[.4em]
 \Longrightarrow\quad \forall n\ge n_0:\ P_n.
-\end{gathered}
-$$
+\end{gathered}\]</div>
 
 When the starting index is zero, this is Peano's fifth axiom: a subset F of the natural numbers that contains zero and contains the successor of each of its elements contains every natural number. Alternatively, induction follows from well-ordering: every nonempty subset of the natural numbers has a least element. A least counterexample cannot be the base case, and its predecessor would imply it, giving a contradiction.
 

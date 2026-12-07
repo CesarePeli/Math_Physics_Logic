@@ -90,7 +90,7 @@
           wrappedItems.add(math);
         }
       }
-      if (wrappedItems.has(math)) math.typesetRoot.classList.add('wrapped-equalities');
+      if (wrappedItems.has(math) || math.typesetRoot.closest('.fit-equation')) math.typesetRoot.classList.add('wrapped-equalities');
     }
   });
   startup.ready = () => {
