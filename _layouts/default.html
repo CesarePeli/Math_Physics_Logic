@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   {% endif %}
 
-  <link rel="stylesheet" href="{{ '/style.css?v=20261207-readable-math' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/style.css?v=20261207-calculus-navigation' | relative_url }}">
   <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png">
 
   <!-- Google Analytics -->
@@ -75,6 +75,13 @@
     margin: 0;
     padding: 0;
   ">
+    {% assign calculus_root = '/mathematics/calculus/' %}
+    {% assign calculus_prefix = page.url | slice: 0, calculus_root.size %}
+    {% if calculus_prefix == calculus_root and page.url != calculus_root %}
+      <div class="calculus-navigation">
+        <a class="calculus-back" href="{{ calculus_root | relative_url }}">← Back to Calculus</a>
+      </div>
+    {% endif %}
     {% if page.raw %}
       {{ content }}
     {% else %}

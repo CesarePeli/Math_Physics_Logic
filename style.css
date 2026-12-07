@@ -443,3 +443,33 @@ header nav a:hover,
     height: auto;
   }
 }
+
+.calculus-navigation {
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 850px;
+  margin: 1rem auto;
+}
+
+.calculus-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: .85rem;
+  border: 1px solid rgba(170, 223, 255, .45);
+  border-radius: .65rem;
+  background: rgba(0, 0, 0, .8);
+  font-weight: 600;
+}
+
+.calculus-back:hover,
+.calculus-back:focus-visible {
+  border-color: currentColor;
+}
+
+@media (max-width: 600px) {
+  .calculus-navigation {
+    width: 100%;
+    padding-inline: 1rem;
+  }
+}

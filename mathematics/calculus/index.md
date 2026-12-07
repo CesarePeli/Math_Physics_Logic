@@ -13,11 +13,7 @@ topic: calculus
 
 # Calculus
 
-**Calculus** studies change, approximation, accumulation, and the behavior of functions.
-
-It provides the mathematical language needed to describe limits, continuity, derivatives, integrals, sequences, series, and differential equations. These ideas form a central bridge between elementary mathematics and the mathematical structures used throughout physics, engineering, and the sciences.
-
-This section organizes the material by mathematical topic, combining theoretical ideas with detailed worked exercises.
+Theory and worked exercises, organized by topic.
 
 <div class="content-box">
 
