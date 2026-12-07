@@ -28,102 +28,93 @@ content_type: solved-exercises
 </div>
 
 
-<div class="content-box">
+<div class="content-box series-recall">
 
 ## Theoretical Recall: Sequences and Series of Functions
 
+
 Let fₙ:A→ℝ and f:A→ℝ, where A⊆ℝ. Pointwise convergence means
 
-$$
-\forall x\in A\ \forall\varepsilon>0\ \exists N_{\varepsilon,x}\ \forall n>N_{\varepsilon,x}:\quad |f_n(x)-f(x)|<\varepsilon.
-$$
+<div class="recall-equation" markdown="0">\[\begin{aligned}&amp;\forall x\in A\ \forall\varepsilon&gt;0\ \exists N_{\varepsilon,x}\ \forall n&gt;N_{\varepsilon,x}:\\[.35em]&amp;|f_n(x)-f(x)|&lt;\varepsilon.\end{aligned}\]</div>
 
 Equivalently fₙ(x)→f(x) for every x; the notation is fₙ→f. The threshold depends both on ε and on x, and may change with x even for fixed ε.
 
 Uniform convergence means
 
-$$
-\forall\varepsilon>0\ \exists N_\varepsilon\ \forall n>N_\varepsilon\ \forall x\in A:\quad |f_n(x)-f(x)|<\varepsilon.
-$$
+<div class="recall-equation" markdown="0">\[\begin{aligned}&amp;\forall\varepsilon&gt;0\ \exists N_\varepsilon\ \forall n&gt;N_\varepsilon\ \forall x\in A:\\[.35em]&amp;|f_n(x)-f(x)|&lt;\varepsilon.\end{aligned}\]</div>
 
 Here the threshold depends only on ε. Writing fₙ⇉f, this is equivalent to
 
-$$
-\alpha_n=\sup_{x\in A}|f_n(x)-f(x)|,\qquad \lim_{n\to\infty}\alpha_n=0.
-$$
+<div class="recall-equation" markdown="0">\[\begin{gathered}\alpha_n=\sup_{x\in A}|f_n(x)-f(x)|\\[.35em]\lim_{n\to\infty}\alpha_n=0.\end{gathered}\]</div>
 
-Uniform convergence implies pointwise convergence; the converse fails. The following three transfer properties hold on an interval I:
+Uniform convergence implies pointwise convergence; the converse fails.
 
-1. If continuous fₙ converge uniformly to f, then f is continuous.
-2. For continuous fₙ converging uniformly on I, integration commutes with the limit on every [a,b]⊆I:
+### Consequences on an interval
 
-   $$
-   \lim_{n\to\infty}\int_a^b f_n(x)\,dx=\int_a^b f(x)\,dx.
-   $$
+The following three transfer properties hold on an interval I:
 
-3. If fₙ∈C¹(I), fₙ→f pointwise and fₙ′⇉g uniformly, then f∈C¹(I) and
+#### 1. Continuity
 
-   $$
-   f'=g,\qquad \lim_{n\to\infty}f_n'(x)=\left(\lim_{n\to\infty}f_n(x)\right)'.
-   $$
+If continuous fₙ converge uniformly to f, then f is continuous.
+#### 2. Integration
 
+For continuous fₙ converging uniformly on I, integration commutes with the limit on every [a,b]⊆I:
+
+<div class="recall-equation" markdown="0">\[\begin{aligned}\lim_{n\to\infty}\int_a^b f_n(x)\,dx\\[.35em]&amp;=\int_a^b f(x)\,dx.\end{aligned}\]</div>
+
+#### 3. Differentiation
+
+If fₙ∈C¹(I), fₙ→f pointwise and fₙ′⇉g uniformly, then f∈C¹(I) and
+
+<div class="recall-equation" markdown="0">\[\begin{gathered}f'=g\\[.35em]\lim_{n\to\infty}f_n'(x)=\left(\lim_{n\to\infty}f_n(x)\right)'.\end{gathered}\]</div>
+
+### Series of functions
 
 For a function series, take partial sums exactly as for a numerical series, treating x as a parameter:
 
-$$
-\sum_{n=0}^\infty f_n(x),
-$$
+<div class="recall-equation" markdown="0">\[\sum_{n=0}^\infty f_n(x),\]</div>
 
-
-$$
-s_n(x)=\sum_{k=0}^n f_k(x).
-$$
+<div class="recall-equation" markdown="0">\[s_n(x)=\sum_{k=0}^n f_k(x).\]</div>
 
 Pointwise convergence to s on B⊆A means sₙ(x)→s(x) at every x∈B; uniform convergence means the supremum of the tail tends to zero. Pointwise convergence at x gives
 
-$$
-|s_n(x)-s(x)|=\left|\sum_{k=n+1}^\infty f_k(x)\right|\to0.
-$$
+<div class="recall-equation" markdown="0">\[|s_n(x)-s(x)|=\left|\sum_{k=n+1}^\infty f_k(x)\right|\to0.\]</div>
+
+#### Uniform convergence of a series
 
 Uniform convergence on B gives
 
-$$
-\sup_{x\in B}|s_n(x)-s(x)|=\sup_{x\in B}\left|\sum_{k=n+1}^\infty f_k(x)\right|\to0.
-$$
+<div class="recall-equation" markdown="0">\[\begin{aligned}\sup_{x\in B}|s_n(x)-s(x)|\\[.35em]&amp;=\sup_{x\in B}\left|\sum_{k=n+1}^\infty f_k(x)\right|\to0.\end{aligned}\]</div>
 
-**Total convergence** means that the series of suprema converges:
+#### Total convergence
 
-$$
-\beta_n=\sup_{x\in A}|f_n(x)|,\qquad \sum_{n=0}^\infty\beta_n<\infty.
-$$
+Total convergence means that the series of suprema converges:
+
+<div class="recall-equation" markdown="0">\[\begin{gathered}\beta_n=\sup_{x\in A}|f_n(x)|\\[.35em]\sum_{n=0}^\infty\beta_n&lt;\infty.\end{gathered}\]</div>
 
 Total convergence implies uniform convergence. Omitting or adding finitely many bounded terms does not affect total convergence.
 
-**Power series** have a center x₀ and coefficient sequence aₙ:
+### Power series
 
-$$
-f_n(x)=a_n(x-x_0)^n,\qquad \sum_{n=0}^\infty a_n(x-x_0)^n.
-$$
+Power series have a center x₀ and coefficient sequence aₙ:
+
+<div class="recall-equation" markdown="0">\[\begin{gathered}f_n(x)=a_n(x-x_0)^n\\[.35em]\sum_{n=0}^\infty a_n(x-x_0)^n.\end{gathered}\]</div>
 
 If X is the convergence set, its radius is
 
-$$
-r=\sup\{|x-x_0|:x\in X\}.
-$$
+<div class="recall-equation" markdown="0">\[r=\sup\{|x-x_0|:x\in X\}.\]</div>
 
 Inside |x−x₀|<r the series converges absolutely; outside |x−x₀|>r it does not converge. For every 0<ρ<r it converges totally on the closed interval [x₀−ρ,x₀+ρ]. Boundary points require separate checks.
 
 Either of the following coefficient limits, when it exists (the ratio requires eventually nonzero coefficients), determines the radius:
 
-$$
-\lim_{n\to\infty}\sqrt[n]{|a_n|}=L,\qquad
-\lim_{n\to\infty}\frac{|a_{n+1}|}{|a_n|}=L.
-$$
+<div class="recall-equation" markdown="0">\[\begin{gathered}\lim_{n\to\infty}\sqrt[n]{|a_n|}=L\\[.35em]\lim_{n\to\infty}\frac{|a_{n+1}|}{|a_n|}=L.\end{gathered}\]</div>
 
+<div class="recall-equation" markdown="0">\[r=\begin{cases}1/L&amp;0&lt;L&lt;\infty,\\0&amp;L=+\infty,\\+\infty&amp;L=0.\end{cases}\]</div>
 
-$$
-r=\begin{cases}1/L&0<L<\infty,\\0&L=+\infty,\\+\infty&L=0.\end{cases}
-$$
+</div>
+
+<div class="content-box">
 
 ## Fourier Series
 

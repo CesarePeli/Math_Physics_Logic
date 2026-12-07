@@ -378,3 +378,59 @@ header nav a:hover,
     margin: .65em 0;
   }
 }
+
+@media (max-width: 900px) {
+  .content-box.series-recall { padding-inline: clamp(.85rem, 3vw, 1.5rem); }
+  .series-recall h3 { margin: 2.25rem 0 1rem; }
+  .series-recall h4 { margin: 1.65rem 0 .65rem; }
+  .series-recall p { margin: .75rem 0 1rem; }
+  .series-recall .recall-equation { margin: 1rem 0 1.4rem; }
+  .series-recall .recall-equation mjx-container[display="true"] > svg {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  main > .content-box {
+    padding: 1.25rem 1rem 1.5rem;
+  }
+
+  .content-box .content-box {
+    margin-block: 1.5rem;
+    padding: 1.25rem 1rem;
+  }
+
+  .content-box :is(h2, h3, h4) {
+    margin-block: 2rem .85rem;
+  }
+
+  .content-box :is(h1, h2, h3, h4):first-child {
+    margin-top: 0;
+  }
+
+  .content-box p,
+  .content-box p + p {
+    margin-block: 1rem 1.25rem;
+  }
+
+  .content-box :is(ul, ol) {
+    margin-block: 1rem 1.4rem;
+  }
+
+  .content-box li + li {
+    margin-top: .65rem;
+  }
+
+  .content-box mjx-container[display="true"] {
+    margin-block: 1rem 1.35rem;
+  }
+
+  .content-box :is(figure, .exercise-equation) {
+    margin-block: 1.15rem 1.45rem;
+  }
+
+  .content-box figure {
+    margin-inline: 0;
+  }
+}
