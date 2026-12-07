@@ -12,10 +12,14 @@
     max-width: calc(100vw - 3.5rem);
     height: auto;
   }
-}
 
-@media (max-width: 900px) {
   .linear-algebra-notes mjx-container[display="true"].wrapped-equalities > svg {
     min-width: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  body:has(.linear-algebra-index) {
+    background-position: 68% center !important;
   }
 }
