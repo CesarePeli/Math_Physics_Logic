@@ -2,7 +2,8 @@
 (() => {
   const tokens = /\\(?:begin|end)\s*\{[^{}]+\}|\\\\(?:\s*\[[^\]]*\])?|\\(?:left|right)\b\s*(?:\\[a-zA-Z]+|\\.|[^\s])|\\[a-zA-Z]+|\\.|%[^\n]*|[{}()[\]=&<>]/g;
 
-  const breakOperators = /^(?:[=<>]|\\(?:leq?|geq?|neq|approx|sim|equiv|to|longrightarrow|Rightarrow|Longrightarrow|iff|quad|qquad))$/;
+  const relation = /^(?:[=<>]|\\(?:leq?|geq?|neq|approx|sim|equiv))$/;
+  const separator = /^\\q?quad$/;
 
   function scanTopLevel(tex) {
     const marks = [];
@@ -18,7 +19,7 @@
         if (token === '(' || token === '[' || /^\\left\b/.test(token)) brackets++;
         else if (token === ')' || token === ']' || /^\\right\b/.test(token)) {
           brackets = Math.max(0, brackets - 1);
-        } else if (!brackets && (breakOperators.test(token) || token === '&' || token.startsWith('\\\\'))) {
+        } else if (!brackets && ((relation.test(token) || separator.test(token)) || token === '&' || token.startsWith('\\\\'))) {
           marks.push({token, index: match.index});
         }
       }
@@ -26,27 +27,27 @@
     return marks;
   }
 
+  function chainRelations(marks) {
+    const boundary = marks.find(({token}) => separator.test(token))?.index ?? Infinity;
+    return marks.filter(({token, index}) => index < boundary && relation.test(token));
+  }
+
   function breakRow(row, aligned, overflow) {
     const marks = scanTopLevel(row);
-    const equals = marks.filter(({token}) => token === '=');
+    const relations = chainRelations(marks);
     const tabs = marks.filter(({token}) => token === '&');
-    if (tabs.length > 1 || (tabs.length && equals.length && tabs[0].index > equals[0].index)) {
+    if (relations.length < 2 || tabs.length > 1 ||
+        (tabs.length && tabs[0].index > relations[0].index)) {
       return row;
     }
-    const breaks = overflow ? marks.filter(({token, index}) => {
-      if (!breakOperators.test(token)) return false;
-      const before = row.slice(0, index).trim();
-      const after = row.slice(index + token.length).trim();
-      if (!before || !after || /[=+−\-,&^_]$/.test(before)) return false;
-      if (/^\\q?quad$/.test(token) && !/[,;]$/.test(before)) return false;
-      return true;
-    }) : equals.slice(1);
+    const breaks = overflow
+      ? relations.filter(({index}) => row.slice(0, index).replace('&', '').trim())
+      : relations.filter(({token}) => token === '=').slice(1);
     if (!breaks.length) return row;
     const parts = [row.slice(0, breaks[0].index).trimEnd()];
     for (let i = 0; i < breaks.length; i++) {
-      const {token, index} = breaks[i];
-      const start = /^\\q?quad$/.test(token) ? index + token.length : index;
-      parts.push((aligned ? '&' : '') + row.slice(start, breaks[i + 1]?.index).trim());
+      const {index} = breaks[i];
+      parts.push((aligned ? '&' : '') + row.slice(index, breaks[i + 1]?.index).trim());
     }
     return parts.join('\\\\[.3em]\n');
   }
@@ -65,7 +66,7 @@
       return start + rows + breakRow(body.slice(offset), type === 'aligned', overflow) + end;
     }
     const marks = scanTopLevel(tex);
-    if (marks.some(({token}) => !breakOperators.test(token))) return tex;
+    if (marks.some(({token}) => !(relation.test(token) || separator.test(token)))) return tex;
     const wrapped = breakRow(tex, false, overflow);
     return wrapped === tex ? tex : '\\begin{gathered}' + wrapped + '\\end{gathered}';
   }
@@ -84,6 +85,8 @@
           math.math = wrapped;
           // Recompile the same item, so MathJax retains ownership of its DOM node.
           math.rerender(document, MathJax._.core.MathItem.STATE.COMPILED);
+          wrappedItems.add(math);
+        } else if (chainRelations(scanTopLevel(math.math)).length === 1) {
           wrappedItems.add(math);
         }
       }
