@@ -1,8 +1,8 @@
 /* Keep each step of a long derivation on its own line on narrow screens. */
 (() => {
-  const tokens = /\\(?:begin|end)\s*\{[^{}]+\}|\\\\(?:\s*\[[^\]]*\])?|\\(?:left|right)\b\s*(?:\\[a-zA-Z]+|\\.|[^\s])|\\[a-zA-Z]+|\\.|%[^\n]*|[{}()[\]=&<>+−-]/g;
+  const tokens = /\\(?:begin|end)\s*\{[^{}]+\}|\\\\(?:\s*\[[^\]]*\])?|\\(?:left|right)\b\s*(?:\\[a-zA-Z]+|\\.|[^\s])|\\[a-zA-Z]+|\\.|%[^\n]*|[{}()[\]=&<>]/g;
 
-  const breakOperators = /^(?:[=<>]|[+−-]|\\(?:pm|mp|leq?|geq?|neq|approx|sim|equiv|to|longrightarrow|Rightarrow|Longrightarrow|iff|quad|qquad))$/;
+  const breakOperators = /^(?:[=<>]|\\(?:leq?|geq?|neq|approx|sim|equiv|to|longrightarrow|Rightarrow|Longrightarrow|iff|quad|qquad))$/;
 
   function scanTopLevel(tex) {
     const marks = [];
@@ -38,7 +38,7 @@
       const before = row.slice(0, index).trim();
       const after = row.slice(index + token.length).trim();
       if (!before || !after || /[=+−\-,&^_]$/.test(before)) return false;
-      if (/[+−-]/.test(token) && /\\(?:to|rightarrow|quad|qquad|pm|mp)$/.test(before)) return false;
+      if (/^\\q?quad$/.test(token) && !/[,;]$/.test(before)) return false;
       return true;
     }) : equals.slice(1);
     if (!breaks.length) return row;

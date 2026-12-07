@@ -169,8 +169,10 @@ $$
 From the left the original difference has the indeterminate form ∞ − ∞. Rewrite it as:
 
 $$
-\frac1{\sqrt{-x}}-\sqrt{1-\frac1x}
+\begin{gathered}
+\frac1{\sqrt{-x}}-\sqrt{1-\frac1x}\\[.35em]
 =\frac{1-\sqrt{1-x}}{\sqrt{-x}}.
+\end{gathered}
 $$
 
 L'Hôpital's rule gives:
