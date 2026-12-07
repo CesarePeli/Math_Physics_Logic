@@ -11,7 +11,7 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=exercise-panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
 <div class="content-box linear-algebra-intro">
 <h1>Linear Maps and Matrices</h1>
@@ -26,8 +26,7 @@ date: 2026-12-07
 </nav>
 </div>
 <article class="linear-algebra-notes">
-  <section class="content-box">
-  <h2 id="vector-spaces-and-subspaces">Vector Spaces and Subspaces</h2>
+  <section class="content-box"><h2 id="vector-spaces-and-subspaces">Vector Spaces and Subspaces</h2>
   <p>A subspace \(U\) of a vector space \(V\) contains the zero vector and is closed under addition and scalar multiplication. The span of \(v_1,\ldots,v_k\), denoted by \(\langle v_1,\ldots,v_k\rangle\), is the set of all their linear combinations.</p>
   <h2 id="linear-independence-bases-and-dimension">Linear Independence, Bases, and Dimension</h2>
   <p>The vectors \(v_1,\ldots,v_k\) are linearly independent if \(\alpha_1v_1+\cdots+\alpha_kv_k=0\) implies \(\alpha_1=\cdots=\alpha_k=0\). A basis of \(V\) is an ordered family of linearly independent vectors that spans \(V\). In finite dimension, the number of vectors in a basis is the dimension of \(V\). Every vector can be written uniquely as a linear combination of the basis vectors. The coefficients are its coordinates in that basis. To extend a linearly independent family to a basis, add one vector at a time outside the span of the vectors already chosen.</p>
@@ -43,19 +42,21 @@ date: 2026-12-07
   </div>
   <p>The sum is direct, written \(U\oplus W\), when \(U\cap W=\{0\}\). In this case every vector in the sum has a unique representation as \(u+w\). For example, in \(\mathbb{R}^3\) we have \(\langle e_1,e_2\rangle\cap\langle e_2,e_3\rangle=\langle e_2\rangle\), whereas \(\mathbb{R}^3=\langle e_1,e_2\rangle\oplus\langle e_3\rangle\).</p>
   <h3>Exercises on Bases and Subspaces</h3>
-  <ol>
-  <li>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Testing a basis in three dimensions</h4>
   <p>Determine whether \(v_1=(2,0,1)\), \(v_2=(0,0,-1)\), and \(v_3=(1,1,1)\) form a basis of \(\mathbb{R}^3\).</p>
-  <p><strong>Solution.</strong> The first two vectors are independent in the plane \(y=0\). The third has \(y=1\), so it lies outside their span. The three vectors therefore form a basis.</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The first two vectors are independent in the plane \(y=0\). The third has \(y=1\), so it lies outside their span. The three vectors therefore form a basis.</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">A basis and a direct complement</h4>
   <p>In \(\mathbb{R}^4\), consider the subspace</p>
   <div class="exercise-equation">
 \[U=\begin{cases}x_1+5x_2+3x_4=0\\6x_2+x_3+3x_4=0\end{cases}.
 
 \]
   </div>
-  <ol>
+  <ol type="a">
   <li>
   <p>Find a basis \(B\) of \(U\).</p>
   </li>
@@ -69,10 +70,19 @@ date: 2026-12-07
   <p>Determine whether \(U\) is contained in the subspace \(V\) of \(\mathbb{R}^4\) with equation \(x_1-x_2-x_3=0\). If so, find a subspace \(W\) of \(V\) such that \(U\oplus W=V\).</p>
   </li>
   </ol>
-  <p><strong>Solution.</strong> Take \(s=x_2\) and \(t=x_4\). The equations give \(x_1=-5s-3t\) and \(x_3=-6s-3t\). Put \(b_1=(-5,1,-6,0)\) and \(b_2=(-3,0,-3,1)\). Then \(B=(b_1,b_2)\) is a basis of \(U\), and \((b_1,b_2,e_1,e_3)\) is a basis of \(\mathbb R^4\). Independence follows by looking first at the second and fourth coordinates.</p>
-  <p>The given vector is \(-b_1+b_2\), so its coordinates in \(B\) are \((-1,1)\). Both basis vectors satisfy \(x_1-x_2-x_3=0\), hence \(U\subset V\). The vector \(w=(1,1,0,0)\) lies in \(V\) and fails the first equation of \(U\). Thus \(W=\langle w\rangle\) gives \(U\oplus W=V\), since the direct sum has dimension \(3\).</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <ol type="a"><li><p>Take \(s=x_2\) and \(t=x_4\). The equations give \(x_1=-5s-3t\) and \(x_3=-6s-3t\). Put \(b_1=(-5,1,-6,0)\) and \(b_2=(-3,0,-3,1)\). Then \(B=(b_1,b_2)\) is a basis of \(U\).</p>
   </li>
-  <li>
+  <li><p>The family \((b_1,b_2,e_1,e_3)\) is a basis of \(\mathbb R^4\). Independence follows by looking first at the second and fourth coordinates.</p>
+  </li>
+  <li><p>The given vector is \(-b_1+b_2\), so its coordinates in \(B\) are \((-1,1)\).</p>
+  </li>
+  <li><p>Both basis vectors satisfy \(x_1-x_2-x_3=0\), hence \(U\subset V\). The vector \(w=(1,1,0,0)\) lies in \(V\) and fails the first equation of \(U\). Thus \(W=\langle w\rangle\) gives \(U\oplus W=V\), since the direct sum has dimension \(3\).</p>
+  </li>
+  </ol>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Sums and intersections of subspaces</h4>
   <p>Find the dimensions and bases of \(U,W,U\cap W,U+W\). If necessary, extend the basis of \(U+W\) to a basis of \(\mathbb{R}^4\). The two subspaces are</p>
   <div class="exercise-equation">
 \[U=\begin{cases}4x_1-x_2-2x_3+2x_4=0\\2x_1+x_2-x_3-2x_4=0\\6x_1-2x_2-3x_3+4x_4=0\end{cases}\]
@@ -87,10 +97,12 @@ w_3=(-2,1,2,-1).
 \end{gathered}
 \]
   </div>
-  <p><strong>Solution.</strong> Row reduction gives \(x_3=2x_1\) and \(x_2=2x_4\). A basis of \(U\) is therefore \((e_1+2e_3,\,2e_2+e_4)\). For \(W\), put \(q=e_2-e_4\). Then \(w_2=3w_1+2q\) and \(w_3=-2w_1+q\), so \((w_1,q)\) is a basis. Both subspaces have dimension \(2\).</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Row reduction gives \(x_3=2x_1\) and \(x_2=2x_4\). A basis of \(U\) is therefore \((e_1+2e_3,\,2e_2+e_4)\). For \(W\), put \(q=e_2-e_4\). Then \(w_2=3w_1+2q\) and \(w_3=-2w_1+q\), so \((w_1,q)\) is a basis. Both subspaces have dimension \(2\).</p>
   <p>A vector in the intersection has the form \((a,2b,2a,b)\) in \(U\) and \((c,d,-c,-d)\) in \(W\). Comparing coordinates gives \(3a=3b=0\). Thus the intersection is \(\{0\}\), with empty basis. The four basis vectors already form a basis of \(U+W=\mathbb R^4\).</p>
-  </li>
-  <li>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Bases and equations of subspaces</h4>
   <p>In \(\mathbb{R}^5\), consider these three subspaces.</p>
   <div class="exercise-equation">
 \[
@@ -112,7 +124,7 @@ W_2=\langle e_1+e_2+e_3+e_4+e_5\rangle
   <div class="exercise-equation">
 \[W_3=\begin{cases}4x_1+x_3+4x_5=0\\2x_1-3x_2+x_3+3x_5=0\\x_1+2x_2+x_5=0\end{cases}\]
   </div>
-  <ol>
+  <ol type="a">
   <li>
   <p>Find the dimensions and bases of \(W_1,W_2,W_3\).</p>
   </li>
@@ -120,31 +132,36 @@ W_2=\langle e_1+e_2+e_3+e_4+e_5\rangle
   <p>Find Cartesian equations for \(W_1+W_2\).</p>
   </li>
   </ol>
-  <p><strong>Solution.</strong> The determinant of the first three coordinates of the generators of \(W_1\), taken as columns, is \(-8\). Thus \(W_1=\langle e_1,e_2,e_3\rangle\) has dimension \(3\). The given nonzero generator is a basis of \(W_2\), of dimension \(1\).</p>
-  <p>In the equations for \(W_3\), substitute \(x_1=-2x_2-x_5\) from the last equation into the first two. This gives \(x_2=-x_5\), \(x_1=x_5\), and \(x_3=-8x_5\). With \(x_4\) and \(x_5\) free, \((e_4,(1,-1,-8,0,1))\) is a basis of \(W_3\), of dimension \(2\). Adding \(W_2\) to \(W_1\) adds the direction \(e_4+e_5\), so \(W_1+W_2\) has equation \(x_4=x_5\).</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <ol type="a"><li><p>The determinant of the first three coordinates of the generators of \(W_1\), taken as columns, is \(-8\). Thus \(W_1=\langle e_1,e_2,e_3\rangle\) has dimension \(3\). The given nonzero generator is a basis of \(W_2\), of dimension \(1\). In the equations for \(W_3\), substitute \(x_1=-2x_2-x_5\) from the last equation into the first two. This gives \(x_2=-x_5\), \(x_1=x_5\), and \(x_3=-8x_5\). With \(x_4\) and \(x_5\) free, \((e_4,(1,-1,-8,0,1))\) is a basis of \(W_3\), of dimension \(2\).</p>
+  </li>
+  <li><p>Adding \(W_2\) to \(W_1\) adds the direction \(e_4+e_5\), so \(W_1+W_2\) has equation \(x_4=x_5\).</p>
   </li>
   </ol>
+  </div>
   </section>
-  <section class="content-box">
-  <h2 id="definition-of-a-linear-map">Definition of a Linear Map</h2>
+  <section class="content-box"><h2 id="definition-of-a-linear-map">Definition of a Linear Map</h2>
   <p>A map \(f\colon V\to W\) between two vector spaces is linear if \(f(\alpha v_1+\beta v_2)=\alpha f(v_1)+\beta f(v_2)\).</p>
-  <ol>
-  <li>
-  <p>Determine whether the following map is linear. \(A(x,y)=(xy,y)\)</p>
-  <p><strong>Solution.</strong> Take \(u=(1,0)\) and \(v=(0,1)\). Then \(A(u)+A(v)=(0,1)\), whereas \(A(u+v)=(1,1)\). Additivity fails.</p>
-  </li>
-  <li>
-  <p>Differentiation is a linear operator. Compute \(\dfrac{d}{dx}\left(\dfrac{\pi}{x}-e\log(x)\right)\).</p>
-  <p><strong>Solution.</strong> Differentiate the two terms separately. For \(x&gt;0\) the result is \(-\pi/x^2-e/x\).</p>
-  </li>
-  <li>
-  <p>Integration is linear. Compute \(\int \left(2e^x+\dfrac{3}{x+1}\right)\,dx\).</p>
-  <p><strong>Solution.</strong> Integrate term by term. On any interval avoiding \(-1\), a primitive is \(2e^x+3\log|x+1|+C\).</p>
-  </li>
-  </ol>
   </section>
-  <section class="content-box">
-  <h2 id="kernel-and-image">Kernel and Image</h2>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Testing additivity</h3>
+  <p>Determine whether the following map is linear. \(A(x,y)=(xy,y)\)</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Take \(u=(1,0)\) and \(v=(0,1)\). Then \(A(u)+A(v)=(0,1)\), whereas \(A(u+v)=(1,1)\). Additivity fails.</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Linearity of differentiation</h3>
+  <p>Differentiation is a linear operator. Compute \(\dfrac{d}{dx}\left(\dfrac{\pi}{x}-e\log(x)\right)\).</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Differentiate the two terms separately. For \(x&gt;0\) the result is \(-\pi/x^2-e/x\).</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Linearity of integration</h3>
+  <p>Integration is linear. Compute \(\int \left(2e^x+\dfrac{3}{x+1}\right)\,dx\).</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Integrate term by term. On any interval avoiding \(-1\), a primitive is \(2e^x+3\log|x+1|+C\).</p>
+  </div>
+  </section>
+  <section class="content-box"><h2 id="kernel-and-image">Kernel and Image</h2>
   <p>The kernel of a linear map \(f\colon V\to W\) is the set of vectors in \(V\) that map to the zero vector. It is denoted by \(\ker(f)\). The kernel is a subspace of \(V\). The image \(\operatorname{Im} f=\{f(v):v\in V\}\) is a subspace of \(W\).</p>
   <h2 id="rank-nullity-theorem">Rank–Nullity Theorem</h2>
   <p>Let \(f\colon V\to W\) be a linear map with \(V\) finite-dimensional. Then</p>
@@ -155,16 +172,20 @@ W_2=\langle e_1+e_2+e_3+e_4+e_5\rangle
   </div>
   <p>If we know the dimension of the kernel, we can find the dimension of the image by subtracting it from the dimension of the domain. For example, if \(V=\mathbb{R}^3\) and the kernel has dimension \(1\), the image has dimension \(2\).</p>
   <h2 id="exercises-on-linear-maps">Exercises on Linear Maps</h2>
-  <ol>
-  <li>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Injectivity implies a zero kernel</h3>
   <p>Show that if a linear map \(f\) is injective, then \(\ker(f)=\{0\}\).</p>
-  <p><strong>Solution.</strong> Linearity gives \(f(0)=0\). If \(v\in\ker f\), then \(f(v)=f(0)\), and injectivity gives \(v=0\).</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Linearity gives \(f(0)=0\). If \(v\in\ker f\), then \(f(v)=f(0)\), and injectivity gives \(v=0\).</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">A zero kernel implies injectivity</h3>
   <p>Show that if \(\ker(f)=\{0\}\), then the linear map is injective.</p>
-  <p><strong>Solution.</strong> Suppose \(f(v)=f(w)\). By linearity, \(f(v-w)=0\). Since the kernel is \(\{0\}\), we have \(v-w=0\), proving injectivity.</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Suppose \(f(v)=f(w)\). By linearity, \(f(v-w)=0\). Since the kernel is \(\{0\}\), we have \(v-w=0\), proving injectivity.</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Computing a kernel</h3>
   <p>Find the kernel and its dimension for the map below.</p>
   <div class="exercise-equation">
 \[
@@ -173,19 +194,22 @@ A(x,y,z)=(2x-y,x-y,z+y)
 \end{gathered}
 \]
   </div>
-  <p><strong>Solution.</strong> The equations \(2x-y=0\) and \(x-y=0\) give \(x=y=0\). The equation \(z+y=0\) then gives \(z=0\). The kernel is \(\{0\}\) and has dimension \(0\).</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The equations \(2x-y=0\) and \(x-y=0\) give \(x=y=0\). The equation \(z+y=0\) then gives \(z=0\). The kernel is \(\{0\}\) and has dimension \(0\).</p>
   <p>For the affine map \(A(x,y,z)-(2,1,0)\), the preimage of zero is \(\{(1,0,0)\}\), since \(A(1,0,0)=(2,1,0)\) and \(A\) is injective.</p>
-  </li>
-  <li>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Kernel, image, and direct sum</h3>
   <p>Determine whether the endomorphism of \(\mathbb{R}^3\) given by \(f(x,y,z)=(x+2y,y+z,2z-x)\) is injective or surjective. Find bases of \(\ker f\) and \(\operatorname{Im} f\) and decide whether their sum is direct.</p>
-  <p><strong>Solution.</strong> From \(y+z=0\) and \(2z-x=0\), we get \(y=-z\) and \(x=2z\). The remaining equation is automatic, so \((2,-1,1)\) spans the kernel. Rank–nullity gives image dimension \(2\), so \(f\) is neither injective nor surjective. The two independent vectors \(f(e_1)=(1,0,-1)\) and \(f(e_2)=(2,1,0)\) form a basis of the image.</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>From \(y+z=0\) and \(2z-x=0\), we get \(y=-z\) and \(x=2z\). The remaining equation is automatic, so \((2,-1,1)\) spans the kernel. Rank–nullity gives image dimension \(2\), so \(f\) is neither injective nor surjective. The two independent vectors \(f(e_1)=(1,0,-1)\) and \(f(e_2)=(2,1,0)\) form a basis of the image.</p>
   <p>Their span satisfies \(x-2y+z=0\). The kernel generator gives \(2-2(-1)+1=5\), so the intersection is zero and the sum is direct.</p>
-  </li>
-  </ol>
-  <h3>Further Exercises on Linear Maps</h3>
-  <ol>
-  <li>
-  <p>For the map \(f\colon\mathbb{R}^3\to\mathbb{R}^4\), find \(\ker(f)\) and deduce \(\dim\operatorname{Im}(f)\). The map is given by</p>
+  </div>
+  </section>
+  <section class="content-box"><h3>Further Exercises on Linear Maps</h3>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Kernel and image dimension</h4>
+  <p>The map \(f\colon\mathbb R^3\to\mathbb R^4\) is given by</p>
   <div class="exercise-equation">
 \[
 \begin{gathered}
@@ -193,61 +217,74 @@ A(x,y,z)=(2x-y,x-y,z+y)
 \end{gathered}
 \]
   </div>
-  <p><strong>Solution.</strong> The last two component equations give \(y+z=y-z=0\), hence \(y=z=0\). The first gives \(x=0\). Thus \(\ker f=\{0\}\), and rank–nullity gives \(\dim\operatorname{Im} f=3\).</p>
+  <ol type="a"><li><p>Find \(\ker(f)\).</p>
   </li>
-  <li>
+  <li><p>Deduce \(\dim\operatorname{Im}(f)\).</p>
+  </li>
+  </ol>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <ol type="a"><li><p>The last two component equations give \(y+z=y-z=0\), hence \(y=z=0\). The first gives \(x=0\). Thus \(\ker f=\{0\}\).</p>
+  </li>
+  <li><p>Rank–nullity gives \(\dim\operatorname{Im} f=3\).</p>
+  </li>
+  </ol>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Bijectivity and preimages</h4>
   <p>For the map \(f_M\colon\mathbb{R}^3\to\mathbb{R}^3\), determine whether it is injective, surjective, or bijective, and whether there is a unique \(v\in\mathbb{R}^3\) with \(f(v)=(1,1,-1)\). Its matrix is</p>
   <div class="exercise-equation">
 \[M=\begin{pmatrix}1&amp;-1&amp;2\\0&amp;2&amp;0\\1&amp;1&amp;3\end{pmatrix}.
 
 \]
   </div>
-  <p><strong>Solution.</strong> Expansion in the second row gives \(\det M=2(3-2)=2\). The map is bijective. To solve \(Mv=(1,1,-1)\), the second row gives \(y=1/2\). With this value the first and third rows give \(x+2z=3/2\) and \(x+3z=-3/2\), hence \(z=-3\) and \(x=15/2\).</p>
-  </li>
-  </ol>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Expansion in the second row gives \(\det M=2(3-2)=2\). The map is bijective. To solve \(Mv=(1,1,-1)\), the second row gives \(y=1/2\). With this value the first and third rows give \(x+2z=3/2\) and \(x+3z=-3/2\), hence \(z=-3\) and \(x=15/2\).</p>
+  </div>
   </section>
-  <section class="content-box">
-  <h2 id="matrix-representations-of-linear-maps">Matrix Representations of Linear Maps</h2>
+  <section class="content-box"><h2 id="matrix-representations-of-linear-maps">Matrix Representations of Linear Maps</h2>
   <p>Given a linear map \(f\colon V\to W\), the matrix of \(f\) with respect to the bases \(B_V\) and \(B_W\) has as its columns, in order, the coordinates of the vectors \(f(v_1),\ldots,f(v_n)\) in the basis \(B_W\) of \(W\).</p>
   <p>The matrix representing \(f\) has \(m\) rows and \(n\) columns. Here \(m\) is the dimension of the codomain, whose vectors have \(m\) coordinates, and \(n\) is the dimension of the domain. We need the images of its \(n\) basis vectors.</p>
-  <ol>
-  <li>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Standard bases</h3>
   <p>Let \(f\colon\mathbb{R}^3\to\mathbb{R}^2\) be given by \((x,y,z)\mapsto(x+y,z)\). Write the matrix of \(f\) in the standard bases of \(\mathbb{R}^3\) and \(\mathbb{R}^2\).</p>
-  <p><strong>Solution.</strong> The images of the standard basis vectors are \((1,0),(1,0),(0,1)\). Using them as columns gives</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The images of the standard basis vectors are \((1,0),(1,0),(0,1)\). Using them as columns gives</p>
   <div class="exercise-equation">
 \[
 \begin{pmatrix}1&amp;1&amp;0\\0&amp;0&amp;1\end{pmatrix}.
 \]
 </div>
-  </li>
-  <li>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Changing the domain basis</h3>
   <p>Write the matrix of \(f\) using</p>
   <div class="exercise-equation">
 \[B_1=\{(1,0,1),(1,0,0),(1,1,1)\}\]
   </div>
   <p>as the basis of \(\mathbb{R}^3\) and the standard basis of \(\mathbb{R}^2\).</p>
-  <p><strong>Solution.</strong> The images of the three vectors of \(B_1\), in order, are \((1,1),(1,0),(2,1)\). Their standard coordinates give</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The images of the three vectors of \(B_1\), in order, are \((1,1),(1,0),(2,1)\). Their standard coordinates give</p>
   <div class="exercise-equation">
 \[
 \begin{pmatrix}1&amp;1&amp;2\\1&amp;0&amp;1\end{pmatrix}.
 \]
 </div>
-  </li>
-  <li>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Changing both bases</h3>
   <p>Write the matrix of \(f\) using \(B_1=\{(1,0,1),(1,0,0),(1,1,1)\}\) as the basis of \(\mathbb{R}^3\) and \(B_2=\{(0,1),(1,1)\}\) as the basis of \(\mathbb{R}^2\).</p>
-  <p><strong>Solution.</strong> Write \((u,v)=\alpha(0,1)+\beta(1,1)\). Then \(\beta=u\) and \(\alpha=v-u\). Applying this to the three images from the preceding exercise gives</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Write \((u,v)=\alpha(0,1)+\beta(1,1)\). Then \(\beta=u\) and \(\alpha=v-u\). Applying this to the three images from the preceding exercise gives</p>
   <div class="exercise-equation">
 \[
 \begin{pmatrix}0&amp;-1&amp;-1\\1&amp;1&amp;2\end{pmatrix}.
 \]
 </div>
-  </li>
-  </ol>
+  </div>
   </section>
-  <section class="content-box">
-  <h2 id="matrix-algebra">Matrix Algebra</h2>
-  <ol>
-  <li>
+  <section class="content-box"><h2 id="matrix-algebra">Matrix Algebra</h2>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">The vector space of matrices</h3>
   <p>Matrices of a fixed size</p>
   <div class="exercise-equation">
 \[
@@ -257,9 +294,11 @@ M_{n\times m}
 \]
   </div>
   <p>form a vector space. Which properties need to be verified?</p>
-  <p><strong>Solution.</strong> Addition and scalar multiplication are entrywise, so they preserve the matrix size. Verify associativity and commutativity of addition, the zero matrix and additive inverses, and both distributive laws, scalar associativity, and \(1A=A\). Each identity holds entry by entry by the corresponding identity in the scalar field.</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Addition and scalar multiplication are entrywise, so they preserve the matrix size. Verify associativity and commutativity of addition, the zero matrix and additive inverses, and both distributive laws, scalar associativity, and \(1A=A\). Each identity holds entry by entry by the corresponding identity in the scalar field.</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Multiplying rectangular matrices</h3>
   <p>Each entry of the product \(AB\) is the dot product of a row of the first matrix and a column of the second. For example, take \(A=\begin{pmatrix}1&amp;0&amp;1\\0&amp;3&amp;-1\end{pmatrix}\) and</p>
   <div class="exercise-equation">
 \[B=\begin{pmatrix}4&amp;1\\-2&amp;2\\0&amp;3\end{pmatrix}.
@@ -268,61 +307,71 @@ M_{n\times m}
   </div>
   <p>\(AB=?\)</p>
   <p>The product \(AB\) is defined exactly when the length of a row of \(A\), the number of columns of \(A\), equals the length of a column of \(B\), the number of rows of \(B\).</p>
-  <p><strong>Solution.</strong> Take the dot product of each row of \(A\) with each column of \(B\). For example, the first row gives \(4+0+0=4\) and \(1+0+3=4\). The full product is</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Take the dot product of each row of \(A\) with each column of \(B\). For example, the first row gives \(4+0+0=4\) and \(1+0+3=4\). The full product is</p>
   <div class="exercise-equation">
 \[
 AB=\begin{pmatrix}4&amp;4\\-6&amp;3\end{pmatrix}.
 \]
 </div>
-  </li>
-  <li>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">The order of matrix multiplication</h3>
   <p>Use \(A=\begin{pmatrix}1&amp;0\\1&amp;-1\end{pmatrix}\) and \(B=\begin{pmatrix}1&amp;2\\2&amp;4\end{pmatrix}\) to show that matrix multiplication need not commute.</p>
-  <p><strong>Solution.</strong> It suffices to compare one entry. The upper-left entry of \(AB\) is \(1\cdot1+0\cdot2=1\). That of \(BA\) is \(1\cdot1+2\cdot1=3\). Hence \(AB\ne BA\).</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>It suffices to compare one entry. The upper-left entry of \(AB\) is \(1\cdot1+0\cdot2=1\). That of \(BA\) is \(1\cdot1+2\cdot1=3\). Hence \(AB\ne BA\).</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Multiplying by the identity</h3>
   <p>The identity matrix \(I_n\) is square, with \(1\) on the main diagonal and \(0\) elsewhere. The matrix \(I_n\) is the multiplicative identity for square matrices of order \(n\). More generally, if \(A\) is \(m\times n\), then \(I_mA=AI_n=A\). Give an example.</p>
-  <p><strong>Solution.</strong> Take the row matrix \(A=(2,-1)\). Left multiplication by \(I_1\) multiplies the row by \(1\). In \(AI_2\), the columns of \(I_2\) select the two entries of \(A\) in order, giving the same row.</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Take the row matrix \(A=(2,-1)\). Left multiplication by \(I_1\) multiplies the row by \(1\). In \(AI_2\), the columns of \(I_2\) select the two entries of \(A\) in order, giving the same row.</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Transposing a product</h3>
   <p>The transpose \(A^T\) of a matrix \(A\) is obtained by interchanging rows and columns. If \(A^T=A^{-1}\), the matrix is called orthogonal. Orthogonal matrices represent linear isometries of \(\mathbb{R}^n\). Verify that \((AB)^T=B^TA^T\) and give an example.</p>
-  <p><strong>Solution.</strong> The \(ij\)-entry of \((AB)^T\) is the dot product of row \(j\) of \(A\) and column \(i\) of \(B\). The same entries appear as column \(j\) of \(A^T\) and row \(i\) of \(B^T\), proving the identity. For the matrices in the preceding noncommutativity exercise, both \((AB)^T\) and \(B^TA^T\) give</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The \(ij\)-entry of \((AB)^T\) is the dot product of row \(j\) of \(A\) and column \(i\) of \(B\). The same entries appear as column \(j\) of \(A^T\) and row \(i\) of \(B^T\), proving the identity. For the matrices in the preceding noncommutativity exercise, both \((AB)^T\) and \(B^TA^T\) give</p>
   <div class="exercise-equation">
 \[
 \begin{pmatrix}1&amp;-1\\2&amp;-2\end{pmatrix}.
 \]
 </div>
-  </li>
-  </ol>
-  <h3>Exercise on Subspaces of Matrices</h3>
-  <ol>
-  <li>
+  </div>
+  </section>
+  <section class="content-box"><h3>Exercise on Subspaces of Matrices</h3>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h4 class="exercise-title">Intersecting spaces of matrices</h4>
   <p>Let \(A=\begin{pmatrix}1&amp;1\\-1&amp;1\end{pmatrix}\), \(B=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\), and \(C=\begin{pmatrix}-2&amp;-1\\3&amp;0\end{pmatrix}\). Find a basis of the intersection of the subspaces of \(M_{2\times2}\) given by \(W_1=\langle A,I_2\rangle\) and \(W_2=\langle B,AC\rangle\).</p>
-  <p><strong>Solution.</strong> First compute \(AC=\begin{pmatrix}1&amp;-1\\5&amp;1\end{pmatrix}\). In \(aA+bI_2=cB+dAC\), the diagonal entries give \(a+b=d\), and the off-diagonal entries give \(a=c-d\) and \(-a=c+5d\). Thus \(a=-3d\), \(b=4d\), \(c=-2d\). Taking \(d=1\) gives a basis consisting of the single matrix</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>First compute \(AC=\begin{pmatrix}1&amp;-1\\5&amp;1\end{pmatrix}\). In \(aA+bI_2=cB+dAC\), the diagonal entries give \(a+b=d\), and the off-diagonal entries give \(a=c-d\) and \(-a=c+5d\). Thus \(a=-3d\), \(b=4d\), \(c=-2d\). Taking \(d=1\) gives a basis consisting of the single matrix</p>
   <div class="exercise-equation">
 \[
 \begin{pmatrix}1&amp;-3\\3&amp;1\end{pmatrix}.
 \]
 </div>
-  </li>
-  </ol>
-  <h2 id="linear-maps-and-their-matrix-representations">Linear Maps and Their Matrix Representations</h2>
+  </div>
+  </section>
+  <section class="content-box"><h2 id="linear-maps-and-their-matrix-representations">Linear Maps and Their Matrix Representations</h2>
   <p>A linear map acts on vectors in a vector space. A matrix acts on coordinate vectors relative to fixed bases. Choosing different bases can therefore give infinitely many matrix representations of the same map.</p>
-  <ol>
-  <li>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Using a matrix to evaluate a map</h3>
   <p>Given \(T(x,y)=(x+y,x-y)\), find its matrix in the standard basis and use it to calculate the image of \((2,3)\).</p>
-  <p><strong>Solution.</strong> The images of \(e_1,e_2\) are \((1,1)\) and \((1,-1)\). They give \(M=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}\). Multiplying \(M\) by the coordinate column \((2,3)^T\) gives \((5,-1)^T\).</p>
-  </li>
-  <li>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>The images of \(e_1,e_2\) are \((1,1)\) and \((1,-1)\). They give \(M=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}\). Multiplying \(M\) by the coordinate column \((2,3)^T\) gives \((5,-1)^T\).</p>
+  </div>
+  </section>
+  <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Reconstructing a matrix from images</h3>
   <p>Given \(f(1,0,0)=(2,-1,0)\), \(f(0,1,0)=(1,-1,1)\), and \(f(0,1,-1)=(0,2,2)\), find the matrix of \(f\) in the standard basis. Determine the dimensions of its kernel and image.</p>
-  <p><strong>Solution.</strong> Use \(e_3=e_2-(0,1,-1)\). Then \(f(e_3)=(1,-3,-1)\), and the standard matrix is</p>
+  <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
+  <p>Use \(e_3=e_2-(0,1,-1)\). Then \(f(e_3)=(1,-3,-1)\), and the standard matrix is</p>
   <div class="exercise-equation">
 \[
 \begin{pmatrix}2&amp;1&amp;1\\-1&amp;-1&amp;-3\\0&amp;1&amp;-1\end{pmatrix}.
 \]
 </div>
   <p>Its determinant is \(6\), so the image has dimension \(3\) and the kernel has dimension \(0\).</p>
-  </li>
-  </ol>
+  </div>
   </section>
-</article>
+  </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>
