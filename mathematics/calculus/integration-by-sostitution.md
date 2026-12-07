@@ -438,7 +438,7 @@ Set t=√(x³+1), so 2t dt=3x²dx and x³=t²−1. The integrand transforms to
 $$\int\frac{dx}{x^4\sqrt{x^3+1}}=\frac23\int\frac{dt}{(t^2-1)^2}.$$
 Resolve the repeated factors:
 $$\frac1{(t^2-1)^2}=\frac14\left(\frac1{(t-1)^2}+\frac1{(t+1)^2}-\frac1{t-1}+\frac1{t+1}\right).$$
-Integrating yields −t/[3(t²−1)]+(1/6)log|(t+1)/(t−1)|. Substitute t back. The real integrand requires x>−1 and x≠0.
+Integrating yields −t/[3(t²−1)]+(1/6)log&#124;(t+1)/(t−1)&#124;. Substitute t back. The real integrand requires x>−1 and x≠0.
 
 **Final result**
 

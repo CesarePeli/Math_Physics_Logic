@@ -358,7 +358,7 @@ Multiply numerator and denominator by sin x and use sin²x=1−cos²x:
 $$\int\frac{dx}{\sin x}=\int\frac{\sin x}{1-\cos^2x}\,dx.$$
 Put t=cos x, dt=−sin x dx. Partial fractions give
 $$-\int\frac{dt}{1-t^2}=\frac12\log\left|\frac{1-t}{1+t}\right|+C.$$
-Replace t by cos x. This equals log|tan(x/2)|+C on every interval where sin x≠0.
+Replace t by cos x. This equals log&#124;tan(x/2)&#124;+C on every interval where sin x≠0.
 
 **Final result**
 

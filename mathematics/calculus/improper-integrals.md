@@ -331,7 +331,7 @@ $$
 
 **Solution.**
 
-The only interior singularity is zero and behaves as a constant times |x|⁻¹ᐟ², so both one-sided integrals converge. Put t=√x on (0,1] and t=√(−x) on [−1,0). Each half becomes
+The only interior singularity is zero and behaves as a constant times &#124;x&#124;⁻¹ᐟ², so both one-sided integrals converge. Put t=√x on (0,1] and t=√(−x) on [−1,0). Each half becomes
 $$I_+=2\int_0^1\frac{dt}{t^2-4},\qquad I_-=-2\int_0^1\frac{dt}{t^2+4}.$$
 Integrate with partial fractions and the arctangent:
 $$I_+=\frac12\left[\log\left|\frac{t-2}{t+2}\right|\right]_0^1=-\frac12\log3,\qquad I_-=-[\arctan(t/2)]_0^1.$$

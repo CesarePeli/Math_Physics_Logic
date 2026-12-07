@@ -132,7 +132,7 @@ $$
 
 ### Exercise 1 — Sixth Roots of −1
 
-**Solution.** Since |−1| = 1 and arg(−1) = π, by the n-th roots formula:
+**Solution.** Since &#124;−1&#124; = 1 and arg(−1) = π, by the n-th roots formula:
 
 $$
 w_k=\sqrt[6]{1}\Bigl[\cos\!\Bigl(\tfrac{\pi+2k\pi}{6}\Bigr)+i\sin\!\Bigl(\tfrac{\pi+2k\pi}{6}\Bigr)\Bigr],\quad k=0,\dots,5 .
@@ -198,7 +198,7 @@ $$
 w^{12}\,\overline{w}^{\,10}=-1 \ \Rightarrow\ w^{2}|w|^{20}=-1 .
 $$
 
-Taking moduli: |w|²² = 1 ⇒ |w| = 1. Then w² = −1 ⇒ w = ±i. From z² = −1 ⇒ z = ±i.  
+Taking moduli: &#124;w&#124;²² = 1 ⇒ &#124;w&#124; = 1. Then w² = −1 ⇒ w = ±i. From z² = −1 ⇒ z = ±i.  
 Valid solutions: (i, −i) and (−i, i).
 
 **Final result**
@@ -236,8 +236,8 @@ $$
 z^{7}=|z|^{6} .
 $$
 
-Taking moduli: |z|⁴ = |z|³ ⇒ z = 0 or |z| = 1.  
-If |z| = 1, then z⁷ = 1 ⇒ z are 7th roots of unity.
+Taking moduli: &#124;z&#124;⁴ = &#124;z&#124;³ ⇒ z = 0 or &#124;z&#124; = 1.  
+If &#124;z&#124; = 1, then z⁷ = 1 ⇒ z are 7th roots of unity.
 
 **Final result**
 
@@ -302,7 +302,7 @@ $$
 
 ### Exercise 9 — Solve (z⁵z̄² − 1)(z² + z + 2) = 0
 
-**Solution.** Case 1: z⁵z̄² = 1. Taking moduli gives |z|⁷ = 1, hence |z| = 1. Thus z̄ = 1/z and z⁵z̄² = z³, so z³ = 1 and z ∈ {1, −½ ± i√3/2}.  
+**Solution.** Case 1: z⁵z̄² = 1. Taking moduli gives &#124;z&#124;⁷ = 1, hence &#124;z&#124; = 1. Thus z̄ = 1/z and z⁵z̄² = z³, so z³ = 1 and z ∈ {1, −½ ± i√3/2}.  
 Case 2: z² + z + 2 = 0 ⇒ z = (−1 ± i√7)/2.
 
 **Final result**

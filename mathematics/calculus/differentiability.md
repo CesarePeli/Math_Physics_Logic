@@ -433,10 +433,10 @@ $$
 
 **Solution.**
 
-On the positive half-axis, |x|=x and x/|x|=1, so the radicand becomes x⁴−2x²+1=(x²−1)². Consequently f(x)=|x²−1| near 1 and f(1)=0. The one-sided difference quotients are
+On the positive half-axis, &#124;x&#124;=x and x/&#124;x&#124;=1, so the radicand becomes x⁴−2x²+1=(x²−1)². Consequently f(x)=&#124;x²−1&#124; near 1 and f(1)=0. The one-sided difference quotients are
 $$\lim_{x\to1^-}\frac{1-x^2}{x-1}=\lim_{x\to1^-}-(x+1)=-2,$$
 $$\lim_{x\to1^+}\frac{x^2-1}{x-1}=\lim_{x\to1^+}(x+1)=2.$$
-They differ, so the function is continuous but has a corner at 1. On the negative half-axis the radicand is x⁴−1, requiring x≤−1. Zero is excluded by x/|x|.
+They differ, so the function is continuous but has a corner at 1. On the negative half-axis the radicand is x⁴−1, requiring x≤−1. Zero is excluded by x/&#124;x&#124;.
 
 **Final result**
 

@@ -1010,7 +1010,7 @@ $$
 X=(-1,1).
 $$
 
-For |x| < 1, start from the geometric series:
+For &#124;x&#124; < 1, start from the geometric series:
 
 $$
 \sum_{n=0}^{\infty}
@@ -1115,7 +1115,7 @@ $$
 X=[-1,1].
 $$
 
-For |x| < 1, begin with:
+For &#124;x&#124; < 1, begin with:
 
 $$
 \sum_{n=0}^{\infty}t^n
