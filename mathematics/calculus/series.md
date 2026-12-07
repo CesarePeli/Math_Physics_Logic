@@ -104,7 +104,7 @@ If X is the convergence set, its radius is
 
 <div class="recall-equation" markdown="0">\[r=\sup\{|x-x_0|:x\in X\}.\]</div>
 
-Inside |x−x₀|<r the series converges absolutely; outside |x−x₀|>r it does not converge. For every 0<ρ<r it converges totally on the closed interval [x₀−ρ,x₀+ρ]. Boundary points require separate checks.
+Inside &#124;x−x₀&#124;<r the series converges absolutely; outside &#124;x−x₀&#124;>r it does not converge. For every 0<ρ<r it converges totally on the closed interval [x₀−ρ,x₀+ρ]. Boundary points require separate checks.
 
 Either of the following coefficient limits, when it exists (the ratio requires eventually nonzero coefficients), determines the radius:
 
