@@ -11,8 +11,9 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<div class="content-box linear-algebra-intro">
 <h1>Determinants and Invertibility</h1>
 <p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
@@ -24,7 +25,9 @@ date: 2026-12-07
     <li><a href="#the-gauss-jordan-algorithm-for-the-inverse">The Gauss–Jordan Algorithm for the Inverse</a></li>
   </ul>
 </nav>
+</div>
 <article class="linear-algebra-notes">
+  <section class="content-box">
   <h2 id="the-determinant-in-two-dimensions">The Determinant in Two Dimensions</h2>
   <p>For a matrix \(A\in M_{2\times2}\) of the form \(A=\begin{pmatrix}a_1&amp;b_1\\a_2&amp;b_2\end{pmatrix}\), the determinant is defined by \(\det(A)=a_1b_2-a_2b_1\). Show that this is the signed area of the parallelogram with sides \(\vec A=(a_1,a_2)\) and \(\vec B=(b_1,b_2)\).</p>
   <figure>
@@ -73,6 +76,8 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 \end{gathered}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="laplace-expansion">Laplace Expansion</h2>
   <p>Let \(A\in M_{n\times n}\). For every \(i\in\{1,\ldots,n\}\),</p>
   <div class="exercise-equation">
@@ -124,6 +129,8 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
   <p><strong>Note.</strong> \(-27\)</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="invertible-matrices">Invertible Matrices</h2>
   <p>A square matrix \(A\in M_{n\times n}\) is invertible if and only if \(\exists B\in M_{n\times n}\) such that \(AB=I_n\). In that case \(B:=A^{-1}\).</p>
   <h2 id="invertibility-and-the-determinant">Invertibility and the Determinant</h2>
@@ -143,6 +150,8 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
 \end{aligned}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="computing-rank-with-bordered-minors">Computing Rank with Bordered Minors</h2>
   <p>For a matrix \(A\) of any size, a minor of order \(p\) is the determinant of a submatrix \(A'\) of size \(p\times p\). A border of \(A'\) is a submatrix of order \(p+1\) formed by adjoining one row and one column to \(A'\). The bordered-minor criterion says that \(A\) has rank \(p\) exactly when there is a square submatrix \(A'\) of \(A\) of order \(p\) with nonzero determinant and every border of that submatrix has determinant zero.</p>
   <p><strong>Example.</strong> Use bordered minors to find the rank of</p>
@@ -162,6 +171,8 @@ D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
   <p><strong>Note.</strong> 3</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="the-gauss-jordan-algorithm-for-the-inverse">The Gauss–Jordan Algorithm for the Inverse</h2>
   <p>Given a square matrix \(A\), form the augmented matrix \((A\mid I_n)\). If there are fewer than \(n\) pivots in the left block, \(A\) is singular. Apply row operations to the entire augmented matrix as follows.</p>
   <ol>
@@ -210,5 +221,6 @@ B=RI=R=A^{-1}.
   <p>Determine whether \(M\) is invertible and, if so, compute \(M^{-1}\).</p>
   </li>
   </ol>
+  </section>
 </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

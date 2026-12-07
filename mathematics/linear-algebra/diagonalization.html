@@ -11,8 +11,9 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<div class="content-box linear-algebra-intro">
 <h1>Eigenvalues and Diagonalization</h1>
 <p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
@@ -25,7 +26,9 @@ date: 2026-12-07
     <li><a href="#jordan-form">Jordan Form</a></li>
   </ul>
 </nav>
+</div>
 <article class="linear-algebra-notes">
+  <section class="content-box">
   <h2 id="diagonal-matrices">Diagonal Matrices</h2>
   <p>A square matrix is diagonal if all entries off the main diagonal are zero. Its determinant is the product of the diagonal entries. Choose a diagonal matrix and compute the images of the standard basis vectors. Observe that \(f(e_i)=\lambda_i e_i\), where \(\lambda_i\) is the diagonal entry in column \(i\) and can be \(0\).</p>
   <h2 id="diagonalizability">Diagonalizability</h2>
@@ -58,10 +61,14 @@ date: 2026-12-07
   <p>and \(\det(P)\ne0\). □</p>
   <h2 id="endomorphisms-and-automorphisms">Endomorphisms and Automorphisms</h2>
   <p>Let \(V\) be a vector space and \(f\colon V\to V\) an endomorphism. If \(f\) is invertible, it is called an automorphism.</p>
+  </section>
+  <section class="content-box">
   <h2 id="change-of-basis">Change of Basis</h2>
   <p>Let \(B=(b_1,\ldots,b_n)\) and \(C=(c_1,\ldots,c_n)\) be two bases of \(V\). The matrix \(P\) that converts coordinates in \(C\) to coordinates in \(B\) has the vector \([c_i]_B\) in column \(i\). Indeed, \([v]_B=P[v]_C\). To go from \(B\) to \(C\), use \(P^{-1}\). For example, to convert from \(C=((1,1),(1,-1))\) to the standard basis of \(\mathbb{R}^2\), use \(P=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}\).</p>
   <h2 id="matrices-of-the-same-endomorphism-are-similar">Matrices of the Same Endomorphism Are Similar</h2>
   <p>Matrices representing the same endomorphism are similar. If \(A\) is its matrix in the basis \(B\) and \(D\) its matrix in the basis \(C\), we can compute \([f(v)]_B\) in two ways, as \(AP[v]_C\) or as \(PD[v]_C\). Thus \(AP=PD\) and \(D=P^{-1}AP\).</p>
+  </section>
+  <section class="content-box">
   <h2 id="eigenvalues-and-eigenvectors">Eigenvalues and Eigenvectors</h2>
   <p>Let \(f\) be an endomorphism of \(V\) over \(\mathbb{K}\). A scalar \(\lambda\in\mathbb{K}\) is an eigenvalue of \(f\) if there is a vector \(v\ne0\) such that \(f(v)=\lambda v\). Every nonzero vector satisfying that equation is an eigenvector associated with \(\lambda\). In particular, \(0\) is an eigenvalue if and only if \(\ker f\ne\{0\}\).</p>
   <h2 id="eigenspaces">Eigenspaces</h2>
@@ -114,6 +121,8 @@ B=M^{-1}AM\\[.4em]
 \end{gathered}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="the-characteristic-polynomial">The Characteristic Polynomial</h2>
   <p>For a matrix \(A\) of order \(n\), the characteristic polynomial is \(p_A(t)=\det(A-tI_n)\). The eigenvalues are the roots of \(p_A\) that belong to \(\mathbb{K}\).</p>
   <h2 id="the-characteristic-polynomial-is-independent-of-the-basis">The Characteristic Polynomial Is Independent of the Basis</h2>
@@ -129,6 +138,8 @@ B=M^{-1}AM\\[.4em]
 \end{gathered}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="computing-eigenspaces">Computing Eigenspaces</h2>
   <p>For each eigenvalue \(\lambda\), solve the homogeneous linear system \((A-\lambda I_n)(x_1,\ldots,x_n)^T=0\). Its solutions form the eigenspace \(V_\lambda\), and the nonzero solutions are the eigenvectors associated with \(\lambda\).</p>
   <ol>
@@ -156,6 +167,8 @@ B=M^{-1}AM\\[.4em]
   <h2 id="eigenspaces-for-distinct-eigenvalues-form-a-direct-sum">Eigenspaces for Distinct Eigenvalues Form a Direct Sum</h2>
   <p>The eigenspaces associated with distinct eigenvalues form a direct sum.</p>
   <p><strong>Proof.</strong> If \(v_1+\cdots+v_k=0\) with \(v_i\in V_{\lambda_i}\), applying \(f-\lambda_k I\) gives \(\sum_{i=1}^{k-1}(\lambda_i-\lambda_k)v_i=0\). By induction the first \(k-1\) terms are zero. Since the eigenvalues are distinct, \(v_1=\cdots=v_{k-1}=0\) and hence \(v_k=0\).</p>
+  </section>
+  <section class="content-box">
   <h2 id="criterion-for-diagonalizability">Criterion for Diagonalizability</h2>
   <p>A matrix of order \(n\) is diagonalizable over \(\mathbb{K}\) if and only if its characteristic polynomial splits into linear factors \(t-\lambda_i\) with \(\lambda_i\in\mathbb{K}\), and \(m_g(\lambda_i)=m_a(\lambda_i)\) for each eigenvalue. The direct sum of the eigenspaces has dimension \(\sum_i m_g(\lambda_i)\), with each distinct eigenvalue counted once. Under these two conditions the dimension is \(n\), so joining the bases of the eigenspaces gives a basis of eigenvectors. Conversely, in an eigenvector basis the matrix is diagonal and each eigenvalue occurs on the diagonal as many times as the dimension of its eigenspace.</p>
   <h2 id="constructing-the-diagonalization">Constructing the Diagonalization</h2>
@@ -177,6 +190,8 @@ B=M^{-1}AM\\[.4em]
   </div>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="jordan-form">Jordan Form</h2>
   <p>If the characteristic polynomial splits into linear factors \(t-\lambda_i\) over \(\mathbb{K}\), the matrix is similar to a block-diagonal matrix called its Jordan form. A block of order \(k\) has \(\lambda\) on the diagonal, \(1\) in the \(k-1\) positions immediately above the diagonal, and \(0\) elsewhere. It is obtained from a chain of vectors.</p>
   <div class="exercise-equation">
@@ -241,5 +256,6 @@ J=\begin{pmatrix}2&amp;1&amp;0\\0&amp;2&amp;1\\0&amp;0&amp;2\end{pmatrix}.
   </div>
   </li>
   </ol>
+  </section>
 </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

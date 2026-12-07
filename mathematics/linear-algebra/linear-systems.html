@@ -11,8 +11,9 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<div class="content-box linear-algebra-intro">
 <h1>Linear Systems and Gaussian Elimination</h1>
 <p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
@@ -23,9 +24,13 @@ date: 2026-12-07
     <li><a href="#gaussian-elimination">Gaussian Elimination</a></li>
   </ul>
 </nav>
+</div>
 <article class="linear-algebra-notes">
+  <section class="content-box">
   <h2 id="rank-of-a-matrix">Rank of a Matrix</h2>
   <p>The rank \(\operatorname{rk}(A)\) of a matrix \(A\) is the largest number of linearly independent columns, or equivalently rows. It equals the dimension of the image of the associated linear map. \(\operatorname{rk}(A)=\dim\operatorname{Im}(f_A)\).</p>
+  </section>
+  <section class="content-box">
   <h2 id="matrix-form-of-a-linear-system">Matrix Form of a Linear System</h2>
   <p>A system of \(m\) linear equations in \(n\) unknowns can be written as \(Ax=b\), where \(A=(a_{ij})\) is the coefficient matrix, \(x=(x_1,\ldots,x_n)^T\) is the column vector of unknowns, and \(b=(b_1,\ldots,b_m)^T\) is the column vector of right-hand sides. The system is homogeneous if \(b\) is the zero vector.</p>
   <p>The solution set is the preimage of \(b\) under \(f_A\). \(f_A^{-1}(b)=\{x\in\mathbb{K}^n:Ax=b\}\).</p>
@@ -43,6 +48,8 @@ date: 2026-12-07
   </li>
   </ol>
   <p><strong>Proof.</strong> \(1)\Rightarrow 2)\) \(\operatorname{Im}(f)=\langle f(e_1),\ldots,f(e_n)\rangle\). \(2)\Rightarrow3)\) Form \((A\mid b)\) by adjoining the column \(b\) to \(A\). If \(b\) is a linear combination of the columns of \(A\), adjoining it leaves their span and rank unchanged. \(3)\Rightarrow1)\) When the ranks agree, \(b\) is a linear combination of the columns of \(A\), and these columns span the image.</p>
+  </section>
+  <section class="content-box">
   <h2 id="rouch-capelli-theorem">Rouché–Capelli Theorem</h2>
   <p>A system \(Ax=b\) of \(m\) linear equations in \(n\) unknowns has a solution if and only if \(\operatorname{rk}(A)=\operatorname{rk}(A\mid b)\). If the common rank is \(r=\operatorname{rk}(A)=\operatorname{rk}(A\mid b)\), there are two cases.</p>
   <ol>
@@ -53,6 +60,8 @@ date: 2026-12-07
   <p>If \(r&lt;n\) and the field is infinite, the system has infinitely many solutions depending on \(n-r\) free parameters. In general, if \(x_0\) is one solution, the solution set is \(x_0+\ker A\) and has affine dimension \(n-r\).</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="gaussian-elimination">Gaussian Elimination</h2>
   <p>Swapping two equations, multiplying an equation by a nonzero constant, or adding a multiple of one equation to another gives an equivalent system with the same solutions.</p>
   <p>Use these row operations to put the system in row echelon form, then solve it by back substitution.</p>
@@ -143,5 +152,6 @@ x_1-x_2-ax_3+4x_4=2
   <p><strong>Note.</strong> The determinant of the matrix is \(4(t+6)\). For \(t=-6\), the second row is three times the first row plus the third, while \(0\ne3\cdot1+1\). The system is inconsistent. For \(t\ne-6\) the solution is \(\dfrac{(3t+2,\;7t-6,\;-16)}{4(t+6)}\).</p>
   </li>
   </ol>
+  </section>
 </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

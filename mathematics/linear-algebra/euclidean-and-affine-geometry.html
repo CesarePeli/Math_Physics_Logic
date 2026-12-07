@@ -11,8 +11,9 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<div class="content-box linear-algebra-intro">
 <h1>Euclidean and Affine Geometry</h1>
 <p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
@@ -26,7 +27,9 @@ date: 2026-12-07
     <li><a href="#distance-from-a-point-to-a-plane">Distance From a Point to a Plane</a></li>
   </ul>
 </nav>
+</div>
 <article class="linear-algebra-notes">
+  <section class="content-box">
   <h2 id="euclidean-spaces">Euclidean Spaces</h2>
   <p>A Euclidean vector space is a finite-dimensional real vector space with an inner product. The inner product is a symmetric, positive-definite bilinear form. It is linear in each argument, \(u\cdot v=v\cdot u\), and \(v\cdot v&gt;0\) if \(v\ne0\). It gives rise to a norm, a distance, and an angle. A Euclidean affine plane or space is a set of points whose direction space is Euclidean.</p>
   <h2 id="euclidean-norm">Euclidean Norm</h2>
@@ -78,6 +81,8 @@ date: 2026-12-07
   <p><strong>Note.</strong> \(3x+y=0\) and \(x^2+y^2=1\), so \(\displaystyle\pm\frac{(1,-3)}{\sqrt{10}}\).</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="orthonormal-bases-and-projections">Orthonormal Bases and Projections</h2>
   <p>A basis is orthonormal if its vectors have norm \(1\) and are pairwise orthogonal. If \(e_1,\ldots,e_k\) is an orthonormal basis of \(U\), the orthogonal projection of \(v\) onto \(U\) is</p>
   <div class="exercise-equation">
@@ -103,6 +108,8 @@ e_j=\frac{w_j}{\|w_j\|}.
 \]
   </div>
   <p>The vector \(w_j\) is nonzero because \(v_j\) is independent of the preceding vectors. For example, starting from \((1,1)\) and \((1,0)\) gives \(e_1=(1,1)/\sqrt2\) and \(e_2=(1,-1)/\sqrt2\).</p>
+  </section>
+  <section class="content-box">
   <h2 id="cross-product">Cross Product</h2>
   <p>The cross product \(\vec u\times\vec v=\vec w\) is considered here in \(\mathbb{R}^3\) with its standard dot product and orientation. In physics it is described as a vector orthogonal to the plane of the two input vectors. Its direction is given by the right-hand rule and its magnitude by \(\|\vec u\times\vec v\|=\|\vec u\|\cdot\|\vec v\|\sin\theta\), where \(\theta\) is the angle between \(\vec u\) and \(\vec v\), in the range from \(0\) to \(\pi\). Thus, for nonzero vectors, the cross product vanishes exactly when the angle is \(0\) or \(\pi\). If one vector is zero, the cross product is also zero.</p>
   <p>In linear algebra we can compute the cross product as follows. Given \(\vec u=(u_1,u_2,u_3)\) and \(\vec v=(v_1,v_2,v_3)\), the cross product is</p>
@@ -138,6 +145,8 @@ e_j=\frac{w_j}{\|w_j\|}.
 \end{gathered}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="affine-spaces">Affine Spaces</h2>
   <p>An affine space \(\mathcal A\) is a nonempty set of points with a direction vector space \(V\). Translating a point \(P\) by a vector \(v\) gives \(P+v\), with \(P+0=P\) and \((P+v)+w=P+(v+w)\). For every pair \(P,Q\) there is a unique vector \(Q-P\) such that \(Q=P+(Q-P)\). Choosing a point \(O\) as origin associates to each point \(P\) the vector \(P-O\).</p>
   <p><strong>Example.</strong> \(P=(1,2)\), \(v=(-7,7)\),</p>
@@ -155,6 +164,8 @@ Q=P+v=(1-7,2+7)=(-6,9).
   <p><strong>Note.</strong> \(V=12\).</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="a-line-in">A Line in \(\mathcal A^3\)</h2>
   <p>A line in affine space is specified by a point \(P\) and a nonzero direction vector \(\vec v\). Given distinct points \(P,Q\), the unique line through \(P\) and both points has direction \(Q-P\). The points on the line are obtained by adding each scalar multiple of the direction vector \(v\) to \(P\). The equation is \(X=P+\lambda\vec v\) or \(X-P=\lambda\vec v\). In \(\mathcal A^3\) this gives three parametric equations, one for each coordinate.</p>
   <div class="exercise-equation">
@@ -203,6 +214,8 @@ s:\begin{cases}x-y=0\\4x+7y+2z=0.\end{cases}
 \end{gathered}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="a-plane-in">A Plane in \(\mathcal A^3\)</h2>
   <p>Consider the plane \(\pi\) through \(P\) and parallel to the linearly independent vectors \(\vec v\) and \(\vec w\). It consists of the points \(X\) satisfying \(X-P\in\langle\vec v,\vec w\rangle\).</p>
   <div class="exercise-equation">
@@ -303,6 +316,8 @@ d(P,Q)=\sqrt{\Delta x^2+\Delta y^2+\Delta z^2}.
 \end{gathered}
 \]
   </div>
+  </section>
+  <section class="content-box">
   <h2 id="distance-from-a-point-to-a-plane">Distance From a Point to a Plane</h2>
   <p>The distance from a point \(P=(x,y,z)\) to a plane \(\pi\) is</p>
   <div class="exercise-equation">
@@ -350,5 +365,6 @@ X=P+\tau(Q-P),\\[.4em]
 \]
   </div>
   <p>The distance between the two lines is the length \(\|Q-P\|\) of this segment.</p>
+  </section>
 </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

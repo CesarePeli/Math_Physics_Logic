@@ -23,3 +23,14 @@
     background-position: 68% center !important;
   }
 }
+
+@media (max-width: 600px) {
+  main > .content-box:has(> .linear-algebra-notes) {
+    padding-inline: .25rem;
+  }
+
+  .content-box .linear-algebra-intro,
+  .content-box .linear-algebra-notes > .content-box {
+    padding-inline: .75rem;
+  }
+}

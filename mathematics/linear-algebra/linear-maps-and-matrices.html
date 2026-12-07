@@ -11,8 +11,9 @@ content_type: notes-and-exercises
 date: 2026-12-07
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css?v=panels' | relative_url }}">
 <nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<div class="content-box linear-algebra-intro">
 <h1>Linear Maps and Matrices</h1>
 <p><em>Exposition by Cesare Peli.</em></p>
 <nav aria-label="On this page">
@@ -24,7 +25,9 @@ date: 2026-12-07
     <li><a href="#matrix-algebra">Matrix Algebra</a></li>
   </ul>
 </nav>
+</div>
 <article class="linear-algebra-notes">
+  <section class="content-box">
   <h2 id="vector-spaces-and-subspaces">Vector Spaces and Subspaces</h2>
   <p>A subspace \(U\) of a vector space \(V\) contains the zero vector and is closed under addition and scalar multiplication. The span of \(v_1,\ldots,v_k\), denoted by \(\langle v_1,\ldots,v_k\rangle\), is the set of all their linear combinations.</p>
   <h2 id="linear-independence-bases-and-dimension">Linear Independence, Bases, and Dimension</h2>
@@ -118,6 +121,8 @@ W_2=\langle e_1+e_2+e_3+e_4+e_5\rangle
   <p><strong>Note.</strong> The three generators of \(W_1\) are independent. Thus \(\dim W_1=3\), \(\dim W_2=1\), and \(\dim W_3=2\). A basis of \(W_3\) is \(\{e_4,(1,-1,-8,0,1)\}\). Since \(W_1=\langle e_1,e_2,e_3\rangle\), we have \(W_1+W_2=\{x_4=x_5\}\).</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="definition-of-a-linear-map">Definition of a Linear Map</h2>
   <p>A map \(f\colon V\to W\) between two vector spaces is linear if \(f(\alpha v_1+\beta v_2)=\alpha f(v_1)+\beta f(v_2)\).</p>
   <ol>
@@ -131,6 +136,8 @@ W_2=\langle e_1+e_2+e_3+e_4+e_5\rangle
   <p>Integration is linear. Compute \(\int \left(2e^x+\dfrac{3}{x+1}\right)\,dx\).</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="kernel-and-image">Kernel and Image</h2>
   <p>The kernel of a linear map \(f\colon V\to W\) is the set of vectors in \(V\) that map to the zero vector. It is denoted by \(\ker(f)\). The kernel is a subspace of \(V\). The image \(\operatorname{Im} f=\{f(v):v\in V\}\) is a subspace of \(W\).</p>
   <h2 id="rank-nullity-theorem">Rank–Nullity Theorem</h2>
@@ -188,6 +195,8 @@ A(x,y,z)=(2x-y,x-y,z+y)
   </div>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="matrix-representations-of-linear-maps">Matrix Representations of Linear Maps</h2>
   <p>Given a linear map \(f\colon V\to W\), the matrix of \(f\) with respect to the bases \(B_V\) and \(B_W\) has as its columns, in order, the coordinates of the vectors \(f(v_1),\ldots,f(v_n)\) in the basis \(B_W\) of \(W\).</p>
   <p>The matrix representing \(f\) has \(m\) rows and \(n\) columns. Here \(m\) is the dimension of the codomain, whose vectors have \(m\) coordinates, and \(n\) is the dimension of the domain. We need the images of its \(n\) basis vectors.</p>
@@ -206,6 +215,8 @@ A(x,y,z)=(2x-y,x-y,z+y)
   <p>Write the matrix of \(f\) using \(B_1=\{(1,0,1),(1,0,0),(1,1,1)\}\) as the basis of \(\mathbb{R}^3\) and \(B_2=\{(0,1),(1,1)\}\) as the basis of \(\mathbb{R}^2\).</p>
   </li>
   </ol>
+  </section>
+  <section class="content-box">
   <h2 id="matrix-algebra">Matrix Algebra</h2>
   <ol>
   <li>
@@ -257,5 +268,6 @@ M_{n\times m}
   <p><strong>Note.</strong> \(e_3=e_2-(0,1,-1)\), \(f(e_3)=f(e_2)-f(0,1,-1)\)</p>
   </li>
   </ol>
+  </section>
 </article>
 <p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>
