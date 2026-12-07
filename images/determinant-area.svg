@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="428" viewBox="0 0 600 428" role="img" aria-labelledby="title description">
+  <title id="title">The determinant as oriented area</title>
+  <desc id="description">The vectors OA and OB span parallelogram OACB. Its surrounding rectangle is divided into two smaller rectangles and four triangles in the original construction.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="600" height="428" rx="8" fill="#fffdf8"/>
+  <g fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round">
+  <path d="M 66 390 L 563.8 390" marker-end="url(#arrow)"/>
+  <path d="M 66 390 L 66 36.6" marker-end="url(#arrow)"/>
+  <path d="M 66 86 L 499.2 86 L 499.2 390"/>
+  <path d="M 142 86 L 142 219.0 L 66 219.0"/>
+  <path d="M 423.2 390 L 423.2 257.0 L 499.2 257.0"/>
+  <path d="M 142 219.0 L 142 390" stroke-dasharray="5 4"/>
+  <path d="M 66 390 L 423.2 257.0" marker-end="url(#arrow)"/>
+  <path d="M 66 390 L 142 219.0" marker-end="url(#arrow)"/>
+  <path d="M 423.2 257.0 L 499.2 86 L 142 219.0"/>
+  </g>
+  <g fill="#222" font-family="Georgia, serif" font-style="italic" font-size="17">
+  <text x="568.80" y="407.00" text-anchor="start">x</text>
+  <text x="59.00" y="37.60" text-anchor="end">y</text>
+  <text x="56.00" y="408.00" text-anchor="end">O</text>
+  <text x="417.20" y="249.00" text-anchor="end">A</text>
+  <text x="147.00" y="235.00" text-anchor="start">B</text>
+  <text x="507.20" y="77.00" text-anchor="start">C</text>
+  <text x="507.20" y="382.00" text-anchor="start">D</text>
+  <text x="71.00" y="75.00" text-anchor="start">E</text>
+  <text x="142.00" y="76.00" text-anchor="middle">F</text>
+  <text x="507.20" y="262.00" text-anchor="start">G</text>
+  <text x="58.00" y="91.00" text-anchor="end">a₂+b₂</text>
+  <text x="58.00" y="224.00" text-anchor="end">b₂</text>
+  <text x="58.00" y="262.00" text-anchor="end">a₂</text>
+  <text x="142.00" y="412.00" text-anchor="middle">b₁</text>
+  <text x="423.20" y="412.00" text-anchor="middle">a₁</text>
+  <text x="499.20" y="412.00" text-anchor="middle">a₁+b₁</text>
+  <text x="286.40" y="279.80" text-anchor="middle">u</text>
+  <text x="117.68" y="319.32" text-anchor="middle">v</text>
+  <text x="305.40" y="236.48" text-anchor="middle">𝒫</text>
+  <text x="102.48" y="148.32" text-anchor="middle">ℛ₁</text>
+  <text x="461.20" y="330.72" text-anchor="middle">ℛ₂</text>
+  <text x="301.60" y="361.12" text-anchor="middle">𝒯₁</text>
+  <text x="277.28" y="125.52" text-anchor="middle">𝒯₂</text>
+  <text x="471.84" y="219.76" text-anchor="middle">𝒯₃</text>
+  <text x="93.36" y="272.96" text-anchor="middle">𝒯₄</text>
+  </g>
+</svg>

@@ -1,0 +1,147 @@
+---
+layout: default
+title: "Linear Systems and Gaussian Elimination"
+permalink: /mathematics/linear-algebra/linear-systems/
+description: "Rank, the Rouché–Capelli theorem, row reduction, and systems with parameters."
+background_image: "/images/linear-algebra.webp"
+area: mathematics
+topic: linear-algebra
+level: university
+content_type: notes-and-exercises
+date: 2026-12-07
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<h1>Linear Systems and Gaussian Elimination</h1>
+<p><em>Exposition by Cesare Peli.</em></p>
+<nav aria-label="On this page">
+  <ul>
+    <li><a href="#rank-of-a-matrix">Rank of a Matrix</a></li>
+    <li><a href="#matrix-form-of-a-linear-system">Matrix Form of a Linear System</a></li>
+    <li><a href="#rouch-capelli-theorem">Rouché–Capelli Theorem</a></li>
+    <li><a href="#gaussian-elimination">Gaussian Elimination</a></li>
+  </ul>
+</nav>
+<article class="linear-algebra-notes">
+  <h2 id="rank-of-a-matrix">Rank of a Matrix</h2>
+  <p>The rank \(\operatorname{rk}(A)\) of a matrix \(A\) is the largest number of linearly independent columns, or equivalently rows. It equals the dimension of the image of the associated linear map. \(\operatorname{rk}(A)=\dim\operatorname{Im}(f_A)\).</p>
+  <h2 id="matrix-form-of-a-linear-system">Matrix Form of a Linear System</h2>
+  <p>A system of \(m\) linear equations in \(n\) unknowns can be written as \(Ax=b\), where \(A=(a_{ij})\) is the coefficient matrix, \(x=(x_1,\ldots,x_n)^T\) is the column vector of unknowns, and \(b=(b_1,\ldots,b_m)^T\) is the column vector of right-hand sides. The system is homogeneous if \(b\) is the zero vector.</p>
+  <p>The solution set is the preimage of \(b\) under \(f_A\). \(f_A^{-1}(b)=\{x\in\mathbb{K}^n:Ax=b\}\).</p>
+  <h2 id="three-equivalent-conditions-for-consistency">Three Equivalent Conditions for Consistency</h2>
+  <p>The following statements are equivalent.</p>
+  <ol>
+  <li>
+  <p>\(b\) belongs to the image of \(f_A\).</p>
+  </li>
+  <li>
+  <p>\(b\) is a linear combination of the columns of \(A\).</p>
+  </li>
+  <li>
+  <p>\(\operatorname{rk}(A\mid b)=\operatorname{rk}(A)\).</p>
+  </li>
+  </ol>
+  <p><strong>Proof.</strong> \(1)\Rightarrow 2)\) \(\operatorname{Im}(f)=\langle f(e_1),\ldots,f(e_n)\rangle\). \(2)\Rightarrow3)\) Form \((A\mid b)\) by adjoining the column \(b\) to \(A\). If \(b\) is a linear combination of the columns of \(A\), adjoining it leaves their span and rank unchanged. \(3)\Rightarrow1)\) When the ranks agree, \(b\) is a linear combination of the columns of \(A\), and these columns span the image.</p>
+  <h2 id="rouch-capelli-theorem">Rouché–Capelli Theorem</h2>
+  <p>A system \(Ax=b\) of \(m\) linear equations in \(n\) unknowns has a solution if and only if \(\operatorname{rk}(A)=\operatorname{rk}(A\mid b)\). If the common rank is \(r=\operatorname{rk}(A)=\operatorname{rk}(A\mid b)\), there are two cases.</p>
+  <ol>
+  <li>
+  <p>If \(r=n\), the system has a unique solution.</p>
+  </li>
+  <li>
+  <p>If \(r&lt;n\) and the field is infinite, the system has infinitely many solutions depending on \(n-r\) free parameters. In general, if \(x_0\) is one solution, the solution set is \(x_0+\ker A\) and has affine dimension \(n-r\).</p>
+  </li>
+  </ol>
+  <h2 id="gaussian-elimination">Gaussian Elimination</h2>
+  <p>Swapping two equations, multiplying an equation by a nonzero constant, or adding a multiple of one equation to another gives an equivalent system with the same solutions.</p>
+  <p>Use these row operations to put the system in row echelon form, then solve it by back substitution.</p>
+  <ol>
+  <li>
+  <p>Solve</p>
+  <div class="exercise-equation">
+\[\begin{cases}
+2x_1-4x_2=-4\\3x_1-6x_2+3x_3=-3\\x_1-2x_2-x_3=-2
+\end{cases}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> No solution.</p>
+  </li>
+  <li>
+  <p>Find the rank of</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}0&amp;1&amp;2&amp;1\\1&amp;1&amp;1&amp;0\\0&amp;-1&amp;1&amp;1\\1&amp;1&amp;4&amp;2\end{pmatrix}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> 3</p>
+  </li>
+  <li>
+  <p>Solve</p>
+  <div class="exercise-equation">
+\[\begin{cases}
+x_1+2x_2+3x_3+x_4+x_5=4\\
+x_1+2x_2+3x_3+2x_4+3x_5=-2\\
+x_1+x_2+x_3+x_4+x_5=-2\\
+-3x_1-5x_2-7x_3-4x_4-5x_5=0
+\end{cases}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> There are infinitely many solutions with two free parameters.</p>
+  </li>
+  <li>
+  <p>Solve the system for each value of the parameter \(a\in\mathbb{R}\).</p>
+  <div class="exercise-equation">
+\[\begin{cases}
+x_1-x_2+ax_3+2x_4=0\\
+-x_1+x_2-2ax_3+ax_4=1\\
+2x_2+(a-2)x_3+(1-2a)x_4=-1\\
+x_1-x_2-ax_3+4x_4=2
+\end{cases}.\]
+  </div>
+  <p><strong>Note.</strong> If \(a\ne-1\) and \(a\ne0\), there is one solution. If \(a=-1\), the solution set has one free parameter. If \(a=0\), there is no solution.</p>
+  </li>
+  </ol>
+  <h3>Further Exercises on Systems and Rank</h3>
+  <ol>
+  <li>
+  <p>Let</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}1&amp;1&amp;2&amp;3\\2&amp;0&amp;1&amp;2\\1&amp;3&amp;t&amp;7\end{pmatrix}.
+
+\]
+  </div>
+  <ol>
+  <li>
+  <p>Compute the rank of \(A\) as \(t\in\mathbb{R}\) varies.</p>
+  </li>
+  <li>
+  <p>For the rest of the exercise, set \(t=5\) and let \(U\) be the span of the columns of \(A\). Find a basis of \(U\) and a Cartesian equation for \(U\).</p>
+  </li>
+  <li>
+  <p>Find a basis of \(\ker(A)\).</p>
+  </li>
+  <li>
+  <p>Solve \(Ax=v\) with \(v=(1,1,2)\).</p>
+  </li>
+  </ol>
+  <p><strong>Note.</strong> \(\operatorname{rk}(A)=2\) if \(t=5\), and \(3\) otherwise. The matrix represents a map from \(\mathbb{R}^4\) to \(\mathbb{R}^3\).</p>
+  </li>
+  <li>
+  <p>Given the linear map \(f_t\colon\mathbb{R}^3\to\mathbb{R}^3\) defined by</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+(x_1,x_2,x_3)\mapsto\\[.4em]
+\begin{pmatrix}-x_1+x_2-2x_3\\3x_1+x_2+tx_3\\6x_1-2x_2\end{pmatrix}.
+\end{gathered}
+\]
+  </div>
+  <p>determine the set \(f_t^{-1}((1,0,1))\) as \(t\in\mathbb{R}\) varies.</p>
+  <p><strong>Note.</strong> The determinant of the matrix is \(4(t+6)\). For \(t=-6\), the second row is three times the first row plus the third, while \(0\ne3\cdot1+1\). The system is inconsistent. For \(t\ne-6\) the solution is \(\dfrac{(3t+2,\;7t-6,\;-16)}{4(t+6)}\).</p>
+  </li>
+  </ol>
+</article>
+<p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

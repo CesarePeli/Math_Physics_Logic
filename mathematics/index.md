@@ -3,7 +3,7 @@ layout: default
 title: Mathematics
 permalink: /mathematics/
 background_image: "/images/spirale.png"
-description: "Explore mathematics through foundations, algebra, and calculus, with theory, solved exercises, and conceptual investigations."
+description: "Explore mathematics through foundations, algebra, calculus, and linear algebra, with theory, solved exercises, and conceptual investigations."
 area: mathematics
 ---
 
@@ -38,5 +38,15 @@ Equations, functions, logarithms, complex numbers, and symbolic relations, from 
 Limits, sequences, series, continuity, differentiation, integration, and differential equations, with theoretical material and worked exercises.
 
 [**Explore Calculus →**]({{ "/mathematics/calculus/" | relative_url }})
+
+</div>
+
+<div class="content-box">
+
+## Linear Algebra
+
+Vector spaces, linear maps, systems, determinants, diagonalization, and geometry, with theory and exercises.
+
+[**Explore Linear Algebra →**]({{ "/mathematics/linear-algebra/" | relative_url }})
 
 </div>

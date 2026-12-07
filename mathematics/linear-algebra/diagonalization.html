@@ -1,0 +1,245 @@
+---
+layout: default
+title: "Eigenvalues and Diagonalization"
+permalink: /mathematics/linear-algebra/diagonalization/
+description: "Change of basis, characteristic polynomials, eigenspaces, diagonalization, and Jordan form."
+background_image: "/images/linear-algebra.webp"
+area: mathematics
+topic: linear-algebra
+level: university
+content_type: notes-and-exercises
+date: 2026-12-07
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<h1>Eigenvalues and Diagonalization</h1>
+<p><em>Exposition by Cesare Peli.</em></p>
+<nav aria-label="On this page">
+  <ul>
+    <li><a href="#change-of-basis">Change of Basis</a></li>
+    <li><a href="#eigenvalues-and-eigenvectors">Eigenvalues and Eigenvectors</a></li>
+    <li><a href="#the-characteristic-polynomial">The Characteristic Polynomial</a></li>
+    <li><a href="#computing-eigenspaces">Computing Eigenspaces</a></li>
+    <li><a href="#criterion-for-diagonalizability">Criterion for Diagonalizability</a></li>
+    <li><a href="#jordan-form">Jordan Form</a></li>
+  </ul>
+</nav>
+<article class="linear-algebra-notes">
+  <h2 id="diagonal-matrices">Diagonal Matrices</h2>
+  <p>A square matrix is diagonal if all entries off the main diagonal are zero. Its determinant is the product of the diagonal entries. Choose a diagonal matrix and compute the images of the standard basis vectors. Observe that \(f(e_i)=\lambda_i e_i\), where \(\lambda_i\) is the diagonal entry in column \(i\) and can be \(0\).</p>
+  <h2 id="diagonalizability">Diagonalizability</h2>
+  <p>An endomorphism \(f\) is diagonalizable if there is a basis of \(V\) in which the matrix representing \(f\) is diagonal.</p>
+  <h2 id="similar-matrices">Similar Matrices</h2>
+  <p>The matrices \(A,B\in M_{n\times n}\) are similar if there is an invertible \(P\in M_{n\times n}\) such that \(AP=PB\).</p>
+  <h2 id="similarity-is-an-equivalence-relation">Similarity Is an Equivalence Relation</h2>
+  <p>Write \(A\sim B\) if \(A\) is similar to \(B\). Then ∼ is an equivalence relation.</p>
+  <ol>
+  <li>
+  <p><strong>Reflexivity.</strong> \(A\sim A\). Take \(P=I_n\).</p>
+  </li>
+  <li>
+  <p><strong>Symmetry.</strong> \(A\sim B\Rightarrow B\sim A\). Starting from \(AP=PB\), we have \(B=P^{-1}AP\) and therefore \(BP^{-1}=P^{-1}A\Rightarrow B\sim A\).</p>
+  </li>
+  <li>
+  <p><strong>Transitivity.</strong> Assume \(A\sim B\) and \(B\sim C\). Take \(AP=PB\) and \(BQ=QC\). Then \(B=P^{-1}AP\) and \(QC=BQ=P^{-1}APQ\). Multiplying on the left by \(P\) gives \(PQC=APQ\), and \(PQ\) is invertible as a product of invertible matrices. □</p>
+  </li>
+  </ol>
+  <h2 id="similar-matrices-have-the-same-determinant">Similar Matrices Have the Same Determinant</h2>
+  <p>If \(A\) and \(B\) are similar, then \(\det(A)=\det(B)\).</p>
+  <p><strong>Proof.</strong> From \(AP=PB\) we obtain \(\det(AP)=\det(PB)\). By Binet’s theorem,</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\det(A)\det(P)=\det(P)\det(B)
+\end{gathered}
+\]
+  </div>
+  <p>and \(\det(P)\ne0\). □</p>
+  <h2 id="endomorphisms-and-automorphisms">Endomorphisms and Automorphisms</h2>
+  <p>Let \(V\) be a vector space and \(f\colon V\to V\) an endomorphism. If \(f\) is invertible, it is called an automorphism.</p>
+  <h2 id="change-of-basis">Change of Basis</h2>
+  <p>Let \(B=(b_1,\ldots,b_n)\) and \(C=(c_1,\ldots,c_n)\) be two bases of \(V\). The matrix \(P\) that converts coordinates in \(C\) to coordinates in \(B\) has the vector \([c_i]_B\) in column \(i\). Indeed, \([v]_B=P[v]_C\). To go from \(B\) to \(C\), use \(P^{-1}\). For example, to convert from \(C=((1,1),(1,-1))\) to the standard basis of \(\mathbb{R}^2\), use \(P=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}\).</p>
+  <h2 id="matrices-of-the-same-endomorphism-are-similar">Matrices of the Same Endomorphism Are Similar</h2>
+  <p>Matrices representing the same endomorphism are similar. If \(A\) is its matrix in the basis \(B\) and \(D\) its matrix in the basis \(C\), we can compute \([f(v)]_B\) in two ways, as \(AP[v]_C\) or as \(PD[v]_C\). Thus \(AP=PD\) and \(D=P^{-1}AP\).</p>
+  <h2 id="eigenvalues-and-eigenvectors">Eigenvalues and Eigenvectors</h2>
+  <p>Let \(f\) be an endomorphism of \(V\) over \(\mathbb{K}\). A scalar \(\lambda\in\mathbb{K}\) is an eigenvalue of \(f\) if there is a vector \(v\ne0\) such that \(f(v)=\lambda v\). Every nonzero vector satisfying that equation is an eigenvector associated with \(\lambda\). In particular, \(0\) is an eigenvalue if and only if \(\ker f\ne\{0\}\).</p>
+  <h2 id="eigenspaces">Eigenspaces</h2>
+  <p>The eigenspace \(V_\lambda\) consists of the vectors \(v\in V\) satisfying \(f(v)=\lambda v\). It contains the zero vector and all eigenvectors associated with \(\lambda\).</p>
+  <h2 id="an-eigenspace-is-a-subspace">An Eigenspace Is a Subspace</h2>
+  <p>The eigenspace \(V_\lambda\) is a subspace of \(V\). To see this, check the following properties.</p>
+  <ol>
+  <li>
+  <p>\(0_V\in V_\lambda\). Why?</p>
+  <p><strong>Note.</strong></p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+v+0=v\\[.4em]
+\Rightarrow f(v)+f(0)=f(v)\\[.4em]
+\Rightarrow
+ f(v)+f(0)=f(v)+0\\[.4em]
+\Rightarrow f(0)=0
+\end{gathered}
+\]
+  </div>
+  </li>
+  <li>
+  <p>If \(v,w\in V_\lambda\), then \(v+w\in V_\lambda\) by linearity.</p>
+  </li>
+  <li>
+  <p>If \(\alpha\in\mathbb{K}\) and \(v\in V_\lambda\), then \(\alpha v\in V_\lambda\). Indeed, \(f(\alpha v)=\alpha f(v)=\alpha\lambda v=\lambda(\alpha v)\).</p>
+  </li>
+  </ol>
+  <h2 id="similar-matrices-have-the-same-eigenvalues">Similar Matrices Have the Same Eigenvalues</h2>
+  <p><strong>Proof.</strong> Suppose \(AM=MB\), let \(\lambda\) be an eigenvalue of \(B\), and choose \(v\in V\setminus\{0\}\) with \(Bv=\lambda v\). Then</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+B=M^{-1}AM\\[.4em]
+\Rightarrow M^{-1}AMv=\lambda v\\[.4em]
+\Rightarrow AMv=\lambda Mv.
+\end{gathered}
+\]
+  </div>
+  <p>We have \(Mv\ne0\) because \(M\) is invertible, so \(Mv\) is an eigenvector of \(A\). Interchanging \(A\) and \(B\) proves the reverse inclusion.</p>
+  <h2 id="finding-eigenvalues">Finding Eigenvalues</h2>
+  <p>If \(A\) represents \(f\), then in coordinates \(V_\lambda=\ker(A-\lambda I_n)\). A vector \(v\) is an eigenvector associated with \(\lambda\) if \(v\in V_\lambda\) and \(v\ne0\).</p>
+  <p><strong>Proof.</strong> The equation \(Av=\lambda v\) is equivalent to \(Av-\lambda I_nv=0\), or \((A-\lambda I_n)v=0\). This homogeneous system has a nonzero solution if and only if</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\operatorname{rk}(A-\lambda I_n)&lt;n\\[.4em]
+\Leftrightarrow\det(A-\lambda I_n)=0.
+\end{gathered}
+\]
+  </div>
+  <h2 id="the-characteristic-polynomial">The Characteristic Polynomial</h2>
+  <p>For a matrix \(A\) of order \(n\), the characteristic polynomial is \(p_A(t)=\det(A-tI_n)\). The eigenvalues are the roots of \(p_A\) that belong to \(\mathbb{K}\).</p>
+  <h2 id="the-characteristic-polynomial-is-independent-of-the-basis">The Characteristic Polynomial Is Independent of the Basis</h2>
+  <p>The characteristic polynomial of an endomorphism is independent of the choice of basis.</p>
+  <p><strong>Proof.</strong> Let \(A\) and \(B=M^{-1}AM\) be two matrices representing the same endomorphism. By Binet’s theorem,</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\det(B-tI_n)\\[.4em]
+=\det\bigl(M^{-1}(A-tI_n)M\bigr)\\[.4em]
+=\det(M^{-1})\det(A-tI_n)\det(M)\\[.4em]
+=\det(A-tI_n).
+\end{gathered}
+\]
+  </div>
+  <h2 id="computing-eigenspaces">Computing Eigenspaces</h2>
+  <p>For each eigenvalue \(\lambda\), solve the homogeneous linear system \((A-\lambda I_n)(x_1,\ldots,x_n)^T=0\). Its solutions form the eigenspace \(V_\lambda\), and the nonzero solutions are the eigenvectors associated with \(\lambda\).</p>
+  <ol>
+  <li>
+  <p>Find the eigenvalues and eigenspaces of \(A=\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix}\).</p>
+  <p><strong>Note.</strong> \(\lambda_1=1\) with multiplicity \(2\) since the matrix is triangular. Its eigenspace is \(\langle(1,0)\rangle\).</p>
+  </li>
+  <li>
+  <p>Find the eigenvalues and eigenspaces of</p>
+  <div class="exercise-equation">
+\[B=\begin{pmatrix}3&amp;-1&amp;1\\0&amp;2&amp;0\\1&amp;-1&amp;3\end{pmatrix}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> \((2-\lambda)(\lambda^2-6\lambda+8)\). The eigenvalue \(\lambda_1=2\) has multiplicity \(2\), and \(\lambda_2=4\) has multiplicity \(1\). The eigenspace \(V_2=\langle(1,1,0),(-1,0,1)\rangle\) has dimension \(2\), and \(V_4=\langle(1,0,1)\rangle\).</p>
+  </li>
+  </ol>
+  <h2 id="from-eigenvectors-to-a-diagonal-matrix">From Eigenvectors to a Diagonal Matrix</h2>
+  <p>We now know what eigenvalues and eigenvectors are. Our goal is to diagonalize a matrix. A matrix is diagonalizable if there is a basis of \(V\) in which the matrix is diagonal, or equivalently if it is similar to a diagonal matrix. The candidates for such a basis are eigenvectors. If the eigenvector \(v\) comes first in a basis, its image under the endomorphism is \(\lambda v\). In an endomorphism we use the same basis for the domain and codomain, so the first column of its matrix is \((\lambda,0,\ldots,0)\). A basis of eigenvectors therefore makes the matrix diagonal. We now need a criterion for the eigenspaces to supply such a basis.</p>
+  <h2 id="factoring-the-characteristic-polynomial">Factoring the Characteristic Polynomial</h2>
+  <p>If \(A\) is diagonalizable over \(\mathbb{K}\), its characteristic polynomial factors into terms of the form \(t-\lambda_i\) with \(\lambda_i\in\mathbb{K}\), up to the leading coefficient \((-1)^n\). For a diagonal matrix, \(p_A(t)=\prod_i(\lambda_i-t)\).</p>
+  <p>For example, compute the characteristic polynomial of \(B=\begin{pmatrix}2&amp;3\\-3&amp;-2\end{pmatrix}\). The result is \(t^2+5\). Over \(\mathbb{R}\) it has no roots. Over \(\mathbb C\) it factors as \((t-i\sqrt5)(t+i\sqrt5)\) and has two distinct eigenvalues.</p>
+  <h2 id="algebraic-and-geometric-multiplicity">Algebraic and Geometric Multiplicity</h2>
+  <p>The algebraic multiplicity \(m_a(\lambda)\) is the exponent of the factor \(t-\lambda\) in the characteristic polynomial. The geometric multiplicity \(m_g(\lambda)\) is \(\dim V_\lambda\). We have \(1\le m_g(\lambda)\le m_a(\lambda)\). To see this, extend a basis of \(V_\lambda\) to a basis of \(V\). In that basis the matrix has a block \(\lambda I_{m_g(\lambda)}\) in the upper left and a zero block below it. The determinant of \(A-tI_n\) therefore contains the factor \((\lambda-t)^{m_g(\lambda)}\).</p>
+  <h2 id="eigenspaces-for-distinct-eigenvalues-form-a-direct-sum">Eigenspaces for Distinct Eigenvalues Form a Direct Sum</h2>
+  <p>The eigenspaces associated with distinct eigenvalues form a direct sum.</p>
+  <p><strong>Proof.</strong> If \(v_1+\cdots+v_k=0\) with \(v_i\in V_{\lambda_i}\), applying \(f-\lambda_k I\) gives \(\sum_{i=1}^{k-1}(\lambda_i-\lambda_k)v_i=0\). By induction the first \(k-1\) terms are zero. Since the eigenvalues are distinct, \(v_1=\cdots=v_{k-1}=0\) and hence \(v_k=0\).</p>
+  <h2 id="criterion-for-diagonalizability">Criterion for Diagonalizability</h2>
+  <p>A matrix of order \(n\) is diagonalizable over \(\mathbb{K}\) if and only if its characteristic polynomial splits into linear factors \(t-\lambda_i\) with \(\lambda_i\in\mathbb{K}\), and \(m_g(\lambda_i)=m_a(\lambda_i)\) for each eigenvalue. The direct sum of the eigenspaces has dimension \(\sum_i m_g(\lambda_i)\), with each distinct eigenvalue counted once. Under these two conditions the dimension is \(n\), so joining the bases of the eigenspaces gives a basis of eigenvectors. Conversely, in an eigenvector basis the matrix is diagonal and each eigenvalue occurs on the diagonal as many times as the dimension of its eigenspace.</p>
+  <h2 id="constructing-the-diagonalization">Constructing the Diagonalization</h2>
+  <p>Given a square matrix \(A\), asking whether \(A\) is diagonalizable amounts to asking whether there exists a matrix \(B\) such that \(B^{-1}AB=D\), where \(D\) is diagonal. A basis of eigenvectors ensures that \(A\) is similar to a diagonal matrix \(D\). By definition, \(A\) and \(D\) are similar if there is an invertible matrix \(B\) such that \(AB=BD\), or equivalently \(B^{-1}AB=D\). In a diagonalization the columns of \(B\) are the eigenvectors chosen for the basis.</p>
+  <ol>
+  <li>
+  <p>Given</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}1&amp;4&amp;1\\-4&amp;-7&amp;2\\6&amp;6&amp;0\end{pmatrix},
+
+\]
+  </div>
+  <p>find a diagonal matrix \(D\) and an invertible matrix \(P\) such that \(A=PDP^{-1}\).</p>
+  <p><strong>Note.</strong> \(p_A(t)=-(t+6)(t+3)(t-3)\). One choice is \(D=\operatorname{diag}(-6,-3,3)\) and</p>
+  <div class="exercise-equation">
+\[P=\begin{pmatrix}1&amp;-1&amp;1\\-2&amp;1&amp;0\\1&amp;0&amp;2\end{pmatrix}.
+
+\]
+  </div>
+  </li>
+  </ol>
+  <h2 id="jordan-form">Jordan Form</h2>
+  <p>If the characteristic polynomial splits into linear factors \(t-\lambda_i\) over \(\mathbb{K}\), the matrix is similar to a block-diagonal matrix called its Jordan form. A block of order \(k\) has \(\lambda\) on the diagonal, \(1\) in the \(k-1\) positions immediately above the diagonal, and \(0\) elsewhere. It is obtained from a chain of vectors.</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+(A-\lambda I)v_1=0,\\[.4em]
+(A-\lambda I)v_j=v_{j-1}\quad (2\le j\le k),\\[.4em]
+v_1\ne0.
+\end{gathered}
+\]
+  </div>
+  <p>The columns of the change-of-basis matrix are the vectors in these chains, in the indicated order. For an eigenvalue \(\lambda\), the number of blocks is \(\dim V_\lambda\) because each block associated with \(\lambda\) contributes one dimension to the kernel of \(A-\lambda I\). If all blocks have order \(1\), the Jordan form is diagonal.</p>
+  <h2 id="a-jordan-block-of-order-two">A Jordan Block of Order Two</h2>
+  <p>Consider</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}1&amp;2&amp;1\\1&amp;1&amp;-1\\-1&amp;2&amp;3\end{pmatrix}.
+
+\]
+  </div>
+  <p>Then \(p_A(t)=(1-t)(2-t)^2\), \(V_1=\langle(2,-1,2)\rangle\), and \(V_2=\langle(1,0,1)\rangle\). The matrix fails the diagonalizability criterion because \(m_g(2)=1&lt;m_a(2)=2\).</p>
+  <p>Set \(v_1=(2,-1,2)^T\) and \(v_2=(1,0,1)^T\). Find \(v_3\) by solving \((A-2I_3)v_3=v_2\).</p>
+  <div class="exercise-equation">
+\[
+\begin{pmatrix}-1&amp;2&amp;1\\1&amp;-1&amp;-1\\-1&amp;2&amp;1\end{pmatrix}
+\begin{pmatrix}x\\y\\z\end{pmatrix}
+=\begin{pmatrix}1\\0\\1\end{pmatrix}.
+\]
+  </div>
+  <p>Setting \(z=0\) gives \(v_3=(1,1,0)^T\). The relations \(Av_1=v_1\), \(Av_2=2v_2\), and \(Av_3=v_2+2v_3\) yield \(AP=PJ\).</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+P=\begin{pmatrix}2&amp;1&amp;1\\-1&amp;0&amp;1\\2&amp;1&amp;0\end{pmatrix},\\[.4em]
+J=\begin{pmatrix}1&amp;0&amp;0\\0&amp;2&amp;1\\0&amp;0&amp;2\end{pmatrix}.
+\end{gathered}
+\]
+  </div>
+  <p>Since \(P\) is invertible, \(J=P^{-1}AP\).</p>
+  <ol>
+  <li>
+  <p>Find the Jordan form of the matrix below and a matrix \(P\) such that \(A=PJP^{-1}\).</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}0&amp;-2&amp;-4\\-1&amp;0&amp;-2\\2&amp;3&amp;6\end{pmatrix}\]
+  </div>
+  <p>We have \(p_A(t)=(2-t)^3\) and \(\dim\ker(A-2I_3)=1\), so there is one block of order \(3\). To obtain a chain, start from \(v_3=(1,0,0)^T\).</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+v_2=(A-2I_3)v_3=(-2,-1,2)^T,\\[.4em]
+v_1=(A-2I_3)v_2=(-2,0,1)^T.
+\end{gathered}
+\]
+  </div>
+  <p>We can check that \((A-2I_3)v_1=0\). Thus</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+P=\begin{pmatrix}-2&amp;-2&amp;1\\0&amp;-1&amp;0\\1&amp;2&amp;0\end{pmatrix},\\[.4em]
+J=\begin{pmatrix}2&amp;1&amp;0\\0&amp;2&amp;1\\0&amp;0&amp;2\end{pmatrix}.
+\end{gathered}
+\]
+  </div>
+  </li>
+  </ol>
+</article>
+<p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

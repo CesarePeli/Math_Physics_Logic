@@ -1,0 +1,214 @@
+---
+layout: default
+title: "Determinants and Invertibility"
+permalink: /mathematics/linear-algebra/determinants/
+description: "Oriented area, Laplace expansion, bordered minors, and Gauss–Jordan inversion."
+background_image: "/images/linear-algebra.webp"
+area: mathematics
+topic: linear-algebra
+level: university
+content_type: notes-and-exercises
+date: 2026-12-07
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<h1>Determinants and Invertibility</h1>
+<p><em>Exposition by Cesare Peli.</em></p>
+<nav aria-label="On this page">
+  <ul>
+    <li><a href="#the-determinant-in-two-dimensions">The Determinant in Two Dimensions</a></li>
+    <li><a href="#laplace-expansion">Laplace Expansion</a></li>
+    <li><a href="#invertible-matrices">Invertible Matrices</a></li>
+    <li><a href="#computing-rank-with-bordered-minors">Computing Rank with Bordered Minors</a></li>
+    <li><a href="#the-gauss-jordan-algorithm-for-the-inverse">The Gauss–Jordan Algorithm for the Inverse</a></li>
+  </ul>
+</nav>
+<article class="linear-algebra-notes">
+  <h2 id="the-determinant-in-two-dimensions">The Determinant in Two Dimensions</h2>
+  <p>For a matrix \(A\in M_{2\times2}\) of the form \(A=\begin{pmatrix}a_1&amp;b_1\\a_2&amp;b_2\end{pmatrix}\), the determinant is defined by \(\det(A)=a_1b_2-a_2b_1\). Show that this is the signed area of the parallelogram with sides \(\vec A=(a_1,a_2)\) and \(\vec B=(b_1,b_2)\).</p>
+  <figure>
+    <img src="{{ '/images/determinant-area.svg' | relative_url }}" alt="The parallelogram spanned by two vectors, with its surrounding rectangles and triangles." width="600" height="428" style="max-width:100%;height:auto">
+  </figure>
+  <p>The sign depends on the orientation of the ordered pair of vectors. The geometric area is \(|a_1b_2-a_2b_1|\).</p>
+  <h2 id="the-determinant-as-a-generalization-of-area">The Determinant as a Generalization of Area</h2>
+  <p>To generalize area, we seek a function \(\det\colon M_{n\times n}(\mathbb{R})\to\mathbb{R}\) satisfying the following properties.</p>
+  <ol>
+  <li>
+  <p>\(\det(I_n)=1\). Think of the area of the square with sides \(e_1,e_2\) in \(\mathbb{R}^2\), or the volume of the cube with edges \(e_1,e_2,e_3\) in \(\mathbb{R}^3\).</p>
+  </li>
+  <li>
+  <p>If two rows or two columns of \(A\) are equal or linearly dependent, then \(\det(A)=0\). In the geometric example, let two sides or edges coincide, or let one be a scalar multiple of the other.</p>
+  </li>
+  <li>
+  <p><strong>Homogeneity.</strong></p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\det(v_1,\ldots,\lambda v_i,\ldots,v_n)\\[.4em]
+=\lambda\det(v_1,\ldots,v_n).
+\end{gathered}
+\]
+  </div>
+  <p>In the geometric example, multiply one side or edge by a scalar.</p>
+  </li>
+  <li>
+  <p><strong>Additivity in each argument.</strong> Fix the other entries and write \(D_i(w)=\det(v_1,\ldots,w,\ldots,v_n)\). Then</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+D_i(v_i+u_i)=D_i(v_i)+D_i(u_i).
+\end{gathered}
+\]
+  </div>
+  <p>Think of the area of a rectangle inside a larger rectangle.</p>
+  </li>
+  </ol>
+  <h2 id="existence-and-uniqueness">Existence and Uniqueness</h2>
+  <p>The four properties above determine a unique determinant in each positive dimension.</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\forall n\in\mathbb{N}\setminus\{0\}\;\exists!\det\colon M_{n\times n}(\mathbb{R})\to\mathbb{R}
+\end{gathered}
+\]
+  </div>
+  <h2 id="laplace-expansion">Laplace Expansion</h2>
+  <p>Let \(A\in M_{n\times n}\). For every \(i\in\{1,\ldots,n\}\),</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\det(A)=\sum_{j=1}^n(-1)^{j+i}a_{ij}\det(A_{ij}),
+\end{gathered}
+\]
+  </div>
+  <p>where \(A_{ij}\) is obtained by deleting row \(i\) and column \(j\).</p>
+  <h2 id="swapping-two-rows-or-columns">Swapping Two Rows or Columns</h2>
+  <p>Let \(A'\) be the matrix obtained by swapping two rows or two columns. Then \(\det(A')=-\det(A)\). The swap is a transposition, a permutation of sign \(-1\).</p>
+  <h2 id="equal-rows-or-columns">Equal Rows or Columns</h2>
+  <p>If \(A\) has two equal rows or columns, then \(\det(A)=0\).</p>
+  <p><strong>Proof.</strong> Swapping equal rows leaves the matrix unchanged and reverses the sign of its determinant. Thus \(\det(A)=-\det(A)\), so \(2\det(A)=0\) and hence \(\det(A)=0\) over a field of characteristic different from 2, such as \(\mathbb{R}\).</p>
+  <h2 id="adding-a-combination-of-other-rows-or-columns">Adding a Combination of Other Rows or Columns</h2>
+  <p>Adding a linear combination of the other rows to one row leaves the determinant unchanged. The same holds for columns.</p>
+  <h2 id="the-determinant-tests-linear-independence">The Determinant Tests Linear Independence</h2>
+  <p>The last two propositions give a test for linear independence of \(n\) vectors in a vector space of dimension \(n\). The \(n\) vectors are linearly independent if and only if their coordinate matrix has nonzero determinant.</p>
+  <ol>
+  <li>
+  <p>Compute the determinant of</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}0&amp;1&amp;2\\-3&amp;0&amp;1\\-1&amp;1&amp;1\end{pmatrix}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> \(-4\)</p>
+  </li>
+  <li>
+  <p>For which values of \(h\) does the following matrix satisfy \(\det(B)=0\)?</p>
+  <div class="exercise-equation">
+\[B=\begin{pmatrix}1&amp;2&amp;3\\4&amp;h&amp;6\\2&amp;3&amp;5\end{pmatrix}\]
+  </div>
+  <p><strong>Note.</strong> 2</p>
+  </li>
+  </ol>
+  <h3>Further Determinant Exercise</h3>
+  <ol>
+  <li>
+  <p>Compute the determinant of</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}
+0&amp;0&amp;0&amp;27&amp;0\\1&amp;0&amp;0&amp;0&amp;0\\0&amp;-1&amp;0&amp;0&amp;0\\0&amp;3&amp;0&amp;4&amp;1\\2&amp;0&amp;1&amp;0&amp;\sqrt2
+\end{pmatrix}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> \(-27\)</p>
+  </li>
+  </ol>
+  <h2 id="invertible-matrices">Invertible Matrices</h2>
+  <p>A square matrix \(A\in M_{n\times n}\) is invertible if and only if \(\exists B\in M_{n\times n}\) such that \(AB=I_n\). In that case \(B:=A^{-1}\).</p>
+  <h2 id="invertibility-and-the-determinant">Invertibility and the Determinant</h2>
+  <p>A linear map \(f_A\) is invertible if and only if \(\det(A)\ne0\).</p>
+  <p><strong>Proof.</strong> A linear map is invertible if and only if it sends a basis to a basis, since this is equivalent to bijectivity. Take the coordinate basis \(V=\{v_1,\ldots,v_n\}\). Its images \(f_A(v_1),\ldots,f_A(v_n)\) form a basis if and only if they are linearly independent, or equivalently \(\det(A)\ne0\).</p>
+  <h2 id="multiplicativity-of-the-determinant-binet-s-theorem">Multiplicativity of the Determinant (Binet’s Theorem)</h2>
+  <p>For any \(A,B\in M_{n\times n}(\mathbb{R})\), \(\det(AB)=\det(A)\det(B)\).</p>
+  <p><strong>Proof.</strong> First suppose \(B\) is invertible. The function \(F_B(A)=\det(AB)/\det(B)\) takes the value \(1\) at \(I_n\). Each row of \(AB\) is obtained by applying the same linear map \(r\mapsto rB\) to a row \(r\) of \(A\). Thus \(F_B\) is multilinear in the rows and vanishes when two rows coincide. By uniqueness of the determinant, \(F_B(A)=\det(A)\). If \(B\) is singular, then \(\ker B\subseteq\ker(AB)\), so \(AB\) is also singular. Both sides of the identity are \(0\).</p>
+  <h2 id="determinant-of-the-inverse">Determinant of the Inverse</h2>
+  <p>If \(A\) is an invertible square matrix, \(\det(A^{-1})=\frac{1}{\det(A)}\).</p>
+  <p><strong>Proof.</strong> Apply multiplicativity to the product of the matrix and its inverse.</p>
+  <div class="exercise-equation">
+\[
+\begin{aligned}
+1&amp;=\det(I_n)=\det(AA^{-1})\\[.35em]
+&amp;=\det(A)\det(A^{-1}).
+\end{aligned}
+\]
+  </div>
+  <h2 id="computing-rank-with-bordered-minors">Computing Rank with Bordered Minors</h2>
+  <p>For a matrix \(A\) of any size, a minor of order \(p\) is the determinant of a submatrix \(A'\) of size \(p\times p\). A border of \(A'\) is a submatrix of order \(p+1\) formed by adjoining one row and one column to \(A'\). The bordered-minor criterion says that \(A\) has rank \(p\) exactly when there is a square submatrix \(A'\) of \(A\) of order \(p\) with nonzero determinant and every border of that submatrix has determinant zero.</p>
+  <p><strong>Example.</strong> Use bordered minors to find the rank of</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}1&amp;-1&amp;2&amp;1\\3&amp;2&amp;1&amp;-1\\-7&amp;-8&amp;1&amp;5\end{pmatrix}.\]
+  </div>
+  <p><strong>Note.</strong> 2</p>
+  <h3>Further Bordered-Minor Exercise</h3>
+  <ol>
+  <li>
+  <p>Use bordered minors to find the rank of</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}7&amp;1&amp;2&amp;2&amp;0\\2&amp;0&amp;1&amp;1&amp;1\\9&amp;1&amp;-4&amp;3&amp;1\\5&amp;1&amp;2&amp;1&amp;-1\end{pmatrix}.
+
+\]
+  </div>
+  <p><strong>Note.</strong> 3</p>
+  </li>
+  </ol>
+  <h2 id="the-gauss-jordan-algorithm-for-the-inverse">The Gauss–Jordan Algorithm for the Inverse</h2>
+  <p>Given a square matrix \(A\), form the augmented matrix \((A\mid I_n)\). If there are fewer than \(n\) pivots in the left block, \(A\) is singular. Apply row operations to the entire augmented matrix as follows.</p>
+  <ol>
+  <li>
+  <p>Reduce \(A\) to row echelon form.</p>
+  </li>
+  <li>
+  <p>Scale the pivots to \(1\).</p>
+  </li>
+  <li>
+  <p>Clear the entries above the pivots.</p>
+  </li>
+  </ol>
+  <p>The right block \(B\) of the resulting matrix \((I_n\mid B)\) is the inverse of \(A\).</p>
+  <p><strong>Example.</strong> Find the inverse of</p>
+  <div class="exercise-equation">
+\[A=\begin{pmatrix}1&amp;2&amp;0\\1&amp;0&amp;-1\\0&amp;1&amp;1\end{pmatrix}.
+
+\]
+  </div>
+  <p><strong>Proof.</strong> Each row operation is multiplication on the left by an elementary matrix \(R_i\). Denote the product of those matrices by \(R=R_nR_{n-1}\cdots R_1\).</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+RA=I\Longrightarrow R=A^{-1}.
+\end{gathered}
+\]
+  </div>
+  <p>The same operations turn the identity into the right block.</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+B=RI=R=A^{-1}.
+\end{gathered}
+\]
+  </div>
+  <h3>Further Invertibility Exercise</h3>
+  <ol>
+  <li>
+  <p>Let</p>
+  <div class="exercise-equation">
+\[M=\begin{pmatrix}2&amp;1&amp;1\\0&amp;-1&amp;0\\1&amp;3&amp;1\end{pmatrix}.
+
+\]
+  </div>
+  <p>Determine whether \(M\) is invertible and, if so, compute \(M^{-1}\).</p>
+  </li>
+  </ol>
+</article>
+<p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>

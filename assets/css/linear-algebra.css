@@ -1,0 +1,21 @@
+.linear-algebra-notes ol {
+  padding-inline-start: 1.3rem;
+}
+
+@media (max-width: 900px) {
+  .linear-algebra-notes mjx-container[display="true"] > svg {
+    max-width: 100% !important;
+    height: auto;
+  }
+
+  .linear-algebra-notes mjx-container:not([display="true"]) > svg {
+    max-width: calc(100vw - 3.5rem);
+    height: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .linear-algebra-notes mjx-container[display="true"].wrapped-equalities > svg {
+    min-width: 0;
+  }
+}

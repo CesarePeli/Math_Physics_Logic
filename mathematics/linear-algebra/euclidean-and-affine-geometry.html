@@ -1,0 +1,354 @@
+---
+layout: default
+title: "Euclidean and Affine Geometry"
+permalink: /mathematics/linear-algebra/euclidean-and-affine-geometry/
+description: "Inner products, projections, and the geometry of lines, planes, and distances."
+background_image: "/images/linear-algebra.webp"
+area: mathematics
+topic: linear-algebra
+level: university
+content_type: notes-and-exercises
+date: 2026-12-07
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/linear-algebra.css' | relative_url }}">
+<nav aria-label="Linear algebra navigation"><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></nav>
+<h1>Euclidean and Affine Geometry</h1>
+<p><em>Exposition by Cesare Peli.</em></p>
+<nav aria-label="On this page">
+  <ul>
+    <li><a href="#euclidean-spaces">Euclidean Spaces</a></li>
+    <li><a href="#orthonormal-bases-and-projections">Orthonormal Bases and Projections</a></li>
+    <li><a href="#cross-product">Cross Product</a></li>
+    <li><a href="#affine-spaces">Affine Spaces</a></li>
+    <li><a href="#a-line-in">A Line in</a></li>
+    <li><a href="#a-plane-in">A Plane in</a></li>
+    <li><a href="#distance-from-a-point-to-a-plane">Distance From a Point to a Plane</a></li>
+  </ul>
+</nav>
+<article class="linear-algebra-notes">
+  <h2 id="euclidean-spaces">Euclidean Spaces</h2>
+  <p>A Euclidean vector space is a finite-dimensional real vector space with an inner product. The inner product is a symmetric, positive-definite bilinear form. It is linear in each argument, \(u\cdot v=v\cdot u\), and \(v\cdot v&gt;0\) if \(v\ne0\). It gives rise to a norm, a distance, and an angle. A Euclidean affine plane or space is a set of points whose direction space is Euclidean.</p>
+  <h2 id="euclidean-norm">Euclidean Norm</h2>
+  <p>The length of a vector \(\vec v\) in \(\mathbb{R}^2\) follows from the Pythagorean theorem. The norm induced by the inner product is \(\|\vec v\|=\sqrt{\vec v\cdot\vec v}\). In orthonormal coordinates in \(\mathbb{R}^n\) this gives \(\|\vec v\|=\sqrt{x_1^2+\cdots+x_n^2}\).</p>
+  <p>The norm has the following properties.</p>
+  <ol>
+  <li>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\|\vec v\|\ge0
+\end{gathered}
+\]
+  </div>
+  <p>and \(\|\vec v\|=0\Leftrightarrow v=0\).</p>
+  </li>
+  <li>
+  <p>\(\|\lambda\vec v\|=|\lambda|\|\vec v\|\).</p>
+  </li>
+  <li>
+  <p><strong>Triangle inequality.</strong> \(\|\vec v+\vec u\|\le\|\vec v\|+\|\vec u\|\). One side of a triangle is at most as long as the other two sides combined.</p>
+  </li>
+  </ol>
+  <h2 id="dot-product">Dot Product</h2>
+  <p>Given \(\vec v=(v_1,\ldots,v_n)\) and \(\vec u=(u_1,\ldots,u_n)\), their dot product is</p>
+  <div class="exercise-equation">
+\[
+\begin{aligned}
+\vec v\cdot\vec u&amp;=v_1\cdot u_1+\cdots+v_n\cdot u_n\\[.35em]
+&amp;=\sum_{i=1}^{n}v_i\cdot u_i.
+\end{aligned}
+\]
+  </div>
+  <p>Two vectors are orthogonal when their dot product vanishes. For nonzero vectors, the angle \(\varphi\in[0,\pi]\) satisfies \(\vec v\cdot\vec u=\|\vec v\|\|\vec u\|\cos\varphi\). The angle is right exactly when the dot product is zero. In particular,</p>
+  <div class="exercise-equation">
+\[
+\cos\varphi=\frac{\vec v\cdot\vec u}{\|\vec v\|\|\vec u\|}.
+\]
+  </div>
+  <p>The Cauchy–Schwarz inequality \(|\vec v\cdot\vec u|\le\|\vec v\|\|\vec u\|\) ensures that the ratio lies between \(-1\) and \(1\), so it defines an angle in \([0,\pi]\). To verify the inequality when \(\vec u\ne0\), expand \(\left\|\vec v-\frac{\vec v\cdot\vec u}{\|\vec u\|^2}\vec u\right\|^2\ge0\).</p>
+  <h2 id="unit-vectors">Unit Vectors</h2>
+  <p>A unit vector has norm \(1\). If \(\vec v\ne0\), the unit vector pointing in the same direction is \(\operatorname{vers}(\vec v)=\dfrac{\vec v}{\|\vec v\|}\). The standard basis vectors are unit vectors.</p>
+  <ol>
+  <li>
+  <p>Given \(\vec u=(0,1,3)\), \(\vec v=(-1,2,-4)\), and \(\vec w=(1,-3,1)\), compute their norms and pairwise dot products.</p>
+  </li>
+  <li>
+  <p>Find the unit vectors orthogonal to \(\vec v=(3,1)\).</p>
+  <p><strong>Note.</strong> \(3x+y=0\) and \(x^2+y^2=1\), so \(\displaystyle\pm\frac{(1,-3)}{\sqrt{10}}\).</p>
+  </li>
+  </ol>
+  <h2 id="orthonormal-bases-and-projections">Orthonormal Bases and Projections</h2>
+  <p>A basis is orthonormal if its vectors have norm \(1\) and are pairwise orthogonal. If \(e_1,\ldots,e_k\) is an orthonormal basis of \(U\), the orthogonal projection of \(v\) onto \(U\) is</p>
+  <div class="exercise-equation">
+\[
+\operatorname{proj}_U(v)=\sum_{i=1}^{k}(v\cdot e_i)e_i.
+\]
+  </div>
+  <p>Indeed, \(v-\operatorname{proj}_U(v)\) is orthogonal to each \(e_i\) and hence to \(U\). This gives \(V=U\oplus U^\perp\), where</p>
+  <div class="exercise-equation">
+\[U^\perp=\{w:w\cdot u=0\text{ for every }u\in U\}.
+
+\]
+  </div>
+  <p>In particular, projection onto a line through the origin with direction \(u\ne0\) is given by \(\operatorname{proj}_{\langle u\rangle}(v)=\frac{v\cdot u}{u\cdot u}u\).</p>
+  <h2 id="the-gram-schmidt-process">The Gram–Schmidt Process</h2>
+  <p>Given a basis \(v_1,\ldots,v_k\), normalize \(v_1\) to obtain \(e_1\). At step \(j\), subtract from \(v_j\) its projection onto the span of the preceding vectors, then normalize the remaining vector.</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+w_j=v_j-\sum_{i&lt;j}(v_j\cdot e_i)e_i,\\[.4em]
+e_j=\frac{w_j}{\|w_j\|}.
+\end{gathered}
+\]
+  </div>
+  <p>The vector \(w_j\) is nonzero because \(v_j\) is independent of the preceding vectors. For example, starting from \((1,1)\) and \((1,0)\) gives \(e_1=(1,1)/\sqrt2\) and \(e_2=(1,-1)/\sqrt2\).</p>
+  <h2 id="cross-product">Cross Product</h2>
+  <p>The cross product \(\vec u\times\vec v=\vec w\) is considered here in \(\mathbb{R}^3\) with its standard dot product and orientation. In physics it is described as a vector orthogonal to the plane of the two input vectors. Its direction is given by the right-hand rule and its magnitude by \(\|\vec u\times\vec v\|=\|\vec u\|\cdot\|\vec v\|\sin\theta\), where \(\theta\) is the angle between \(\vec u\) and \(\vec v\), in the range from \(0\) to \(\pi\). Thus, for nonzero vectors, the cross product vanishes exactly when the angle is \(0\) or \(\pi\). If one vector is zero, the cross product is also zero.</p>
+  <p>In linear algebra we can compute the cross product as follows. Given \(\vec u=(u_1,u_2,u_3)\) and \(\vec v=(v_1,v_2,v_3)\), the cross product is</p>
+  <div class="exercise-equation">
+\[
+\vec w=\vec u\times\vec v=
+\det\begin{pmatrix}\vec e_1&amp;\vec e_2&amp;\vec e_3\\u_1&amp;u_2&amp;u_3\\v_1&amp;v_2&amp;v_3\end{pmatrix}.
+\]
+  </div>
+  <p>This is a useful conventional abuse of notation. Some entries are vectors, so this “formal determinant” produces a vector. It follows that the cross product vanishes if and only if the two vectors are linearly dependent. The two descriptions are equivalent, and the algebraic one gives the coordinates directly.</p>
+  <ol>
+  <li>
+  <p>Given \(\vec v=(3,-1,2)\) and \(\vec u=(5,0,1)\), compute \(\vec w=\vec v\times\vec u\) and verify that \(\vec w\) is orthogonal to both \(\vec v\) and \(\vec u\).</p>
+  </li>
+  <li>
+  <p>Compute the cross product of \(\vec v=(1,-1,a)\) and \(\vec u=(-2,a,1)\). For which values of \(a\in\mathbb{R}\) are \(\vec v\) and \(\vec u\) orthogonal? [None.]</p>
+  </li>
+  </ol>
+  <h2 id="areas-and-volumes">Areas and Volumes</h2>
+  <p>In an orthonormal basis with the standard orientation, the determinant of the coordinates of the vectors forming a parallelogram or parallelepiped gives the signed area or volume. Taking the absolute value gives the geometric area or volume.</p>
+  <div class="exercise-equation">
+\[
+\operatorname{Area}P(\vec v,\vec u)
+=\left|\det\begin{pmatrix}v_1&amp;u_1\\v_2&amp;u_2\end{pmatrix}\right|.
+\]
+  </div>
+  <p>Similarly, in three dimensions,</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\operatorname{Volume}P(\vec v,\vec u,\vec w)\\[.4em]
+=\left|\det\begin{pmatrix}v_1&amp;u_1&amp;w_1\\v_2&amp;u_2&amp;w_2\\v_3&amp;u_3&amp;w_3\end{pmatrix}\right|.
+\end{gathered}
+\]
+  </div>
+  <h2 id="affine-spaces">Affine Spaces</h2>
+  <p>An affine space \(\mathcal A\) is a nonempty set of points with a direction vector space \(V\). Translating a point \(P\) by a vector \(v\) gives \(P+v\), with \(P+0=P\) and \((P+v)+w=P+(v+w)\). For every pair \(P,Q\) there is a unique vector \(Q-P\) such that \(Q=P+(Q-P)\). Choosing a point \(O\) as origin associates to each point \(P\) the vector \(P-O\).</p>
+  <p><strong>Example.</strong> \(P=(1,2)\), \(v=(-7,7)\),</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+Q=P+v=(1-7,2+7)=(-6,9).
+\end{gathered}
+\]
+  </div>
+  <ol>
+  <li>
+  <p>In \(\mathcal A^3\), find the volume of the parallelepiped whose three edges from \(P_4=(2,5,3)\) end at \(P_1=(2,5,1)\), \(P_2=(2,3,1)\), and \(P_3=(5,5,1)\).</p>
+  <p><strong>Hint.</strong> Compute the vectors \(\vec v=P_1-P_4\), \(\vec u=P_2-P_4\), and \(\vec w=P_3-P_4\).</p>
+  <p><strong>Note.</strong> \(V=12\).</p>
+  </li>
+  </ol>
+  <h2 id="a-line-in">A Line in \(\mathcal A^3\)</h2>
+  <p>A line in affine space is specified by a point \(P\) and a nonzero direction vector \(\vec v\). Given distinct points \(P,Q\), the unique line through \(P\) and both points has direction \(Q-P\). The points on the line are obtained by adding each scalar multiple of the direction vector \(v\) to \(P\). The equation is \(X=P+\lambda\vec v\) or \(X-P=\lambda\vec v\). In \(\mathcal A^3\) this gives three parametric equations, one for each coordinate.</p>
+  <div class="exercise-equation">
+\[
+\begin{cases}
+x-p_x=\lambda v_x\\
+y-p_y=\lambda v_y\\
+z-p_z=\lambda v_z.
+\end{cases}
+\]
+  </div>
+  <p>Eliminating the parameter gives two Cartesian equations.</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\begin{aligned}
+\frac{x-p_x}{v_x}&amp;=\frac{y-p_y}{v_y}\\
+&amp;=\frac{z-p_z}{v_z}
+\end{aligned}\\[.4em](v_xv_yv_z\ne0).
+\end{gathered}
+\]
+  </div>
+  <p>If one component of the direction vector vanishes, the corresponding coordinate is fixed. For example, when \(v_x=0\), set \(x=p_x\) and eliminate the parameter from the other two equations. The vector equation \((X-P)\times\vec v=0\) also works when some components vanish.</p>
+  <h2 id="a-line-as-an-intersection-of-planes">A Line as an Intersection of Planes</h2>
+  <p>In \(\mathcal A^3\) the two Cartesian equations defining a line can be viewed as the equations of two planes. The line is their intersection.</p>
+  <ol>
+  <li>
+  <p>Find the line through \(P=(1,0,-2)\) and \(Q=(0,-1,3)\).</p>
+  <p><strong>Note.</strong> Use the line defined by the point \(P\) and the direction vector \(Q-P\).</p>
+  </li>
+  </ol>
+  <h2 id="affine-subspaces">Affine Subspaces</h2>
+  <p>An affine subspace of \(\mathcal A=A+V\) has the form \(B=P+W\), where \(P\) is a point in \(B\) and \(W\) is a subspace of \(V\), called its direction subspace. For a line, this is the span of its direction vector. The dimension of an affine subspace is the dimension of its direction subspace. An affine subspace of dimension \(1\) is a line, one of dimension \(2\) is a plane, and one of dimension \(n-1\) is a hyperplane.</p>
+  <h2 id="relative-positions-of-affine-subspaces">Relative Positions of Affine Subspaces</h2>
+  <p>Let \(L=P+U\) and \(M=Q+W\) be affine subspaces. They intersect if and only if \(Q-P\in U+W\), since \(P+u=Q+w\) is equivalent to \(Q-P=u-w\). If \(X_0\in L\cap M\), then \(L\cap M=X_0+(U\cap W)\). Parallelism depends on the direction subspaces. One direction is contained in the other if \(U\subseteq W\) or \(W\subseteq U\).</p>
+  <p>Two lines in space with proportional direction vectors coincide or are distinct parallel lines. If their directions are independent, they intersect in one point when coplanar and are skew when they lie in no common plane.</p>
+  <h2 id="testing-three-points-for-collinearity">Testing Three Points for Collinearity</h2>
+  <p>To test whether \(P,Q,R\) are collinear, take two displacement vectors between them, for example \(\vec v=Q-P\) and \(\vec u=R-P\). The three points are collinear if and only if \(\vec u\) and \(\vec v\) are linearly dependent. Determine whether \(P=(1,1,0)\), \(Q=(1,2,0)\), and \(R=(2,1,1)\) are collinear.</p>
+  <h2 id="testing-two-lines-for-coplanarity">Testing Two Lines for Coplanarity</h2>
+  <p>Two lines are skew when no plane contains them both. Form the \(4\times4\) determinant of the matrix whose rows are the coefficients of the four Cartesian equations, including the constant terms. The determinant vanishes exactly when the lines are coplanar. Equivalently, for \(r=P+\mathbb{R} v\) and \(s=Q+\mathbb{R} w\), test whether \(\det(v,w,Q-P)=0\). In the coplanar case, the direction vectors distinguish intersecting, distinct parallel, and coincident lines. <strong>Example.</strong></p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+r:\begin{cases}x+y+z=0\\2x+3y-z+1=0\end{cases}\\[.4em]
+s:\begin{cases}x-y=0\\4x+7y+2z=0.\end{cases}
+\end{gathered}
+\]
+  </div>
+  <h2 id="a-plane-in">A Plane in \(\mathcal A^3\)</h2>
+  <p>Consider the plane \(\pi\) through \(P\) and parallel to the linearly independent vectors \(\vec v\) and \(\vec w\). It consists of the points \(X\) satisfying \(X-P\in\langle\vec v,\vec w\rangle\).</p>
+  <div class="exercise-equation">
+\[
+\begin{aligned}
+\pi=\{X\in\mathcal A^3:\; &amp;X-P=\lambda\vec v+\mu\vec w,\\[.35em]
+&amp;\lambda,\mu\in\mathbb R\}.
+\end{aligned}
+\]
+  </div>
+  <p>In coordinates, the parametric equations are</p>
+  <div class="exercise-equation">
+\[
+\begin{cases}
+x-p_x=\lambda v_x+\mu w_x\\
+y-p_y=\lambda v_y+\mu w_y\\
+z-p_z=\lambda v_z+\mu w_z.
+\end{cases}
+\]
+  </div>
+  <p>For a Cartesian equation, take \(\vec n=\vec v\times\vec w\) as a normal vector. The displacement \(X-P\) lies in the direction plane precisely when \((X-P)\cdot\vec n=0\). Writing \(\vec n=(a,b,c)\) gives</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+a(x-p_x)+b(y-p_y)+c(z-p_z)=0,
+\end{gathered}
+\]
+  </div>
+  <p>or \(ax+by+cz+d=0\).</p>
+  <ol>
+  <li>
+  <p>Find a Cartesian equation of the plane parallel to \(v=(2,0,1)\) and \(w=(1,-1,1)\) and passing through \(P=(1,0,1)\).</p>
+  <p><strong>Note.</strong> One normal vector is \((1,-1,-2)\). The plane has equation \(x-y-2z+1=0\).</p>
+  </li>
+  </ol>
+  <h2 id="the-pencil-of-planes-through-a-line">The Pencil of Planes Through a Line</h2>
+  <p>Let</p>
+  <div class="exercise-equation">
+\[r:\begin{cases}
+ax+by+cz+d=0\\a'x+b'y+c'z+d'=0.
+\end{cases}\]
+  </div>
+  <p>The line is the intersection of the planes \(\pi: ax+by+cz+d=0\) and \(\pi':a'x+b'y+c'z+d'=0\). Each point of \(r\) satisfies both equations and hence any linear combination of them. The pencil consists of the equations</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+\lambda(ax+by+cz+d)\\[.4em]
+{}+\mu(a^{\prime}x+b^{\prime}y+c^{\prime}z+d^{\prime})=0,\\[.4em]
+(\lambda,\mu)\ne(0,0).
+\end{gathered}
+\]
+  </div>
+  <p>It describes all planes containing \(r\).</p>
+  <ol>
+  <li>
+  <p>Find the equation of the plane \(\pi\) containing the two lines</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+r:\begin{cases}y+1=0\\2x+2z-3=0\end{cases}\\[.4em]
+s:\begin{cases}2x-3y+2z-1=0\\x-2y+z=0.\end{cases}
+\end{gathered}
+\]
+  </div>
+  <p><strong>Note.</strong> Take the pencil of planes through \(r\) given by \(\lambda(2x+2z-3)+\mu(y+1)=0\) and impose that the plane passes through any point on \(s\). Here \(r\) and \(s\) are parallel, so one such point suffices. The resulting equation is \(4x-y+4z-7=0\).</p>
+  </li>
+  </ol>
+  <h2 id="normal-vector-to-a-plane">Normal Vector \(\vec n\) to a Plane</h2>
+  <p>For a plane with equation \(ax+by+cz+d=0\), the coefficients of \(x,y,z\) form the vector \(\vec n=(a,b,c)\). This is the normal vector, orthogonal to every vector in the plane’s direction subspace.</p>
+  <p><strong>Proof.</strong> Let \(P_1=(x_1,y_1,z_1)\) and \(P_2=(x_2,y_2,z_2)\) be points in \(\pi\). Their difference is the vector \((x_2-x_1,y_2-y_1,z_2-z_1)\) in the direction subspace of \(\pi\). Both \(P_1\) and \(P_2\) satisfy the equation of \(\pi\).</p>
+  <div class="exercise-equation">
+\[\begin{aligned}
+ax_1+by_1+cz_1+d&amp;=0\\
+ax_2+by_2+cz_2+d&amp;=0.
+\end{aligned}\]
+  </div>
+  <p>Subtracting the equations gives</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+a(x_2-x_1)+b(y_2-y_1)+c(z_2-z_1)=0.
+\end{gathered}
+\]
+  </div>
+  <p>Thus the dot product of any displacement vector \(P_2-P_1\) in the plane and the normal vector \(n\) is zero.</p>
+  <p>It follows that two planes are perpendicular if their normal vectors are orthogonal.</p>
+  <ol>
+  <li>
+  <p>Determine whether the planes \(\pi_1:x+y+z=1\) and \(\pi_2:x-y-z=1\) are perpendicular.</p>
+  </li>
+  </ol>
+  <h2 id="distance-between-two-points">Distance Between Two Points</h2>
+  <p>Given \(P=(x_P,y_P,z_P)\) and \(Q=(x_Q,y_Q,z_Q)\), set \(\Delta x=x_Q-x_P\), \(\Delta y=y_Q-y_P\), and \(\Delta z=z_Q-z_P\). Their distance is</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+d(P,Q)=\sqrt{\Delta x^2+\Delta y^2+\Delta z^2}.
+\end{gathered}
+\]
+  </div>
+  <h2 id="distance-from-a-point-to-a-plane">Distance From a Point to a Plane</h2>
+  <p>The distance from a point \(P=(x,y,z)\) to a plane \(\pi\) is</p>
+  <div class="exercise-equation">
+\[
+d(P,\pi)=\frac{|ax_P+by_P+cz_P+d|}{\sqrt{a^2+b^2+c^2}},
+\]
+  </div>
+  <p>where \(a,b,c\) are the coefficients of the normal vector.</p>
+  <h2 id="closest-point-on-a-plane-to-an-external-point">Closest Point \(H\) on a Plane \(\pi\) to an External Point \(P\)</h2>
+  <p>Find the orthogonal projection \(H\) by intersecting \(\pi\) with the line through \(P\) perpendicular to the plane. Use the normal vector \(\vec n\) as the direction of the line, require it to pass through \(P\), and solve its equations together with the plane equation.</p>
+  <div class="exercise-equation">
+\[
+\begin{cases}
+x=x_P+at\\y=y_P+bt\\z=z_P+ct\\ax+by+cz+d=0.
+\end{cases}
+\]
+  </div>
+  <p>Substituting the expressions for \(x,y,z\) into the equation of the plane gives a linear equation in \(t\), from which we can find \(H\).</p>
+  <h2 id="from-cartesian-to-parametric-equations">From Cartesian to Parametric Equations</h2>
+  <p>Reduce the system and choose a free variable as the parameter. For example, if \(x\) is free, set \(x=t\) and write \(y\) and \(z\) in terms of \(t\). A line has one free variable among the three coordinates.</p>
+  <h2 id="distance-from-a-point-to-a-line">Distance From a Point to a Line</h2>
+  <p>Find the direction vector \(\vec v_r\) of the line. In parametric form, its entries are the coefficients of \(t\). In Cartesian form, either convert to parametric equations or take the cross product of the normal vectors of the two planes defining the line.</p>
+  <p>To find the point of the line closest to \(P\), construct the plane through \(P\) perpendicular to the line. Its normal vector is \(\vec v_r\). To determine \(\pi\), use the coordinates of \(\vec v_r\) as the coefficients in the general plane equation \(ax+by+cz+d=0\) and impose that it passes through \(P\) to find \(d\). The intersection of \(\pi\) and the line is the closest point \(H\), and the desired distance is \(d(P,H)\). Alternatively, write \(r=Q+\mathbb{R}\vec v_r\) and compute \(H=Q+\operatorname{proj}_{\langle\vec v_r\rangle}(P-Q)\).</p>
+  <h2 id="distance-between-parallel-lines-and">Distance Between Parallel Lines \(r\) and \(s\)</h2>
+  <p>Choose a point \(P\) on \(r\) and compute the distance from \(P\) to \(s\) as above.</p>
+  <h2 id="distance-between-skew-lines-and">Distance Between Skew Lines \(r\) and \(s\)</h2>
+  <p>Write a Cartesian equation for the plane \(\pi\) through \(r\) and parallel to \(s\). It contains a point defining \(r\) and has as direction vectors those of \(r\) and \(s\). Choose a point \(P\) on \(s\) and compute the distance between \(\pi\) and \(P\) as above.</p>
+  <h2 id="common-perpendicular-to-and">Common Perpendicular to \(r\) and \(s\)</h2>
+  <p>If \(r\) and \(s\) are skew, exactly one line is perpendicular to both and intersects both. Write \(r:P=P_0+t\vec v_r\) and \(s:Q=Q_0+u\vec v_s\). Impose</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+(Q-P)\cdot\vec v_r=0,\\[.4em]
+(Q-P)\cdot\vec v_s=0.
+\end{gathered}
+\]
+  </div>
+  <p>The system is linear in \(t,u\) and has a unique solution because the directions are independent and \(\|\vec v_r\|^2\|\vec v_s\|^2-(\vec v_r\cdot\vec v_s)^2&gt;0\). Once \(P\) and \(Q\) are known, the common perpendicular is</p>
+  <div class="exercise-equation">
+\[
+\begin{gathered}
+X=P+\tau(Q-P),\\[.4em]
+\tau\in\mathbb{R} .
+\end{gathered}
+\]
+  </div>
+  <p>The distance between the two lines is the length \(\|Q-P\|\) of this segment.</p>
+</article>
+<p><a href="{{ '/mathematics/linear-algebra/' | relative_url }}">← Back to Linear Algebra</a></p>
