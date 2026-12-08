@@ -142,7 +142,7 @@ B=M^{-1}AM\\[.4em]
   </div>
   </section>
   <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">A two-dimensional eigenspace</h3>
-  <p>Find the eigenvalues and eigenspaces of</p>
+  <p>Find the eigenvalues and eigenspaces of the following matrix.</p>
   <div class="exercise-equation">
 \[B=\begin{pmatrix}3&amp;-1&amp;1\\0&amp;2&amp;0\\1&amp;-1&amp;3\end{pmatrix}.
 
@@ -177,13 +177,13 @@ B=M^{-1}AM\\[.4em]
   <p>Given a square matrix \(A\), asking whether \(A\) is diagonalizable amounts to asking whether there exists a matrix \(B\) such that \(B^{-1}AB=D\), where \(D\) is diagonal. A basis of eigenvectors ensures that \(A\) is similar to a diagonal matrix \(D\). By definition, \(A\) and \(D\) are similar if there is an invertible matrix \(B\) such that \(AB=BD\), or equivalently \(B^{-1}AB=D\). In a diagonalization the columns of \(B\) are the eigenvectors chosen for the basis.</p>
   </section>
   <section class="content-box linear-algebra-exercise"><h3 class="exercise-title">Finding a diagonalization</h3>
-  <p>Given</p>
+  <p>Consider the following matrix.</p>
   <div class="exercise-equation">
-\[A=\begin{pmatrix}1&amp;4&amp;1\\-4&amp;-7&amp;2\\6&amp;6&amp;0\end{pmatrix},
+\[A=\begin{pmatrix}1&amp;4&amp;1\\-4&amp;-7&amp;2\\6&amp;6&amp;0\end{pmatrix}.
 
 \]
   </div>
-  <p>find a diagonal matrix \(D\) and an invertible matrix \(P\) such that \(A=PDP^{-1}\).</p>
+  <p>Find a diagonal matrix \(D\) and an invertible matrix \(P\) such that \(A=PDP^{-1}\).</p>
   <div class="exercise-solution"><p class="solution-heading"><strong>Solution</strong></p>
   <p>The characteristic polynomial is \(-(t+6)(t+3)(t-3)\). Solving \((A-\lambda I_3)v=0\) gives the following relations. For \(\lambda=-6\), \(y=-2x\) and \(z=x\). For \(\lambda=-3\), \(y=-x\) and \(z=0\). For \(\lambda=3\), \(y=0\) and \(z=2x\).</p>
   <p>Choose one eigenvector from each line and use them as columns of \(P\) in the same order as the diagonal entries of \(D\).</p>
